@@ -736,9 +736,17 @@ fn pbt5_pbt7_the_parallel_node_is_another_circuit_with_fewer_rows() {
 fn c8_the_step_is_in_node_main_only() {
 	let src = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("src");
 	let mut callers = Vec::new();
-	for entry in std::fs::read_dir(&src).unwrap() {
-		let path = entry.unwrap().path();
-		let name = path.file_name().unwrap().to_string_lossy().to_string();
+	let mut files = Vec::new();
+	let mut dirs = vec![src.clone()];
+	while let Some(dir) = dirs.pop() {
+		for entry in std::fs::read_dir(&dir).unwrap() {
+			let path = entry.unwrap().path();
+			if path.is_dir() { dirs.push(path) } else if path.is_file() { files.push(path) }
+		}
+	}
+	files.sort();
+	for path in files {
+		let name = path.strip_prefix(&src).unwrap().to_string_lossy().replace('\\', "/");
 		let text = std::fs::read_to_string(&path).unwrap();
 		if name != "pbatch.rs" && name != "lib.rs" && text.contains("pbatch::") {
 			callers.push(name.clone());

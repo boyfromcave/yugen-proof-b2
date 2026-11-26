@@ -463,7 +463,7 @@ and are testable with `recursion_end_to_end.rs`; 6 gives the leaf slot; 7 the no
 |---|---|
 | Housekeeping | done: tests after changes 14 and 15 and the layout switch pass (`tests-20261119-f.txt`); `bundle::SubBundle` and `bundle::Merge` removed with the `recbench` modes `sub` and `merge` (the stamped node circuits of `src/node.rs` replace them) |
 | A-1 | done: rows as data, row in the identifier (v2), a proof of one row refused under another |
-| A-2 | done here: `k` counted from the code, round list in 2a.4; the calculator's file is to be corrected by its owner (five items in 2a.4) |
+| A-2 | done here: `k` counted from the code, round list in 2a.4; the calculator's file is to be corrected by its maintainers (five items in 2a.4) |
 | A-3 | closed: lemma and call sites in 2a.3 |
 | A-4 | done for the native prover and verifier, transparent and zero knowledge (the pin's `GhashSq256b`, whole protocol); not for the recursion crate |
 | A-5 | done: 184 queries at rate 1/8 (368, 225, 168 at 1/2, 1/4, 1/16), certified (`soundness/cat1_row.py`); the leaf measured (2a.5) |
@@ -1399,7 +1399,7 @@ measured at 107.6 ms** for a level-3 root (47.7 ms for a level-0 root); the chai
    footprints to capacity 3).
 3. The chain timed again at a load under 5 for the N = 1,500 model (17.6 was taken at a load
    of 6 to 8 and is not comparable with 13.6): `bench/u-timed-20261120-p.sh`.
-4. Findings of 17.4 for the calculator's owner; the wrapper in the Frobenius form with the
+4. Findings of 17.4 for the calculator's maintainers; the wrapper in the Frobenius form with the
    wallet circuit's move (planned, lead decision); wallet memory d to f. Not this team's.
 5. Housekeeping: `target/release/examples/recbench-c1` is a copy of the `cat1t,blake3` build
    at `d56a05e` plus the final verifier's leaf shape (a `cargo test` with other features
@@ -2844,7 +2844,7 @@ functions (`tree_target(CAT1, proofs = 20,000)`, 600 challenges a proof, `querie
 Binius64 round model): **rate 1/4, 225 queries; the query round reaches 152.566 bits against
 152.519: a margin of +0.047 bits** (224 queries: -0.631); the weakest algebraic round of a node
 of 2^23 to 2^27 elements is the first fold, 231 to 227 bits. It is the count `src/params.rs`
-already carries. **For the calculator's owner: add the system B node row at rate 1/4**; the
+already carries. **For the calculator's maintainers: add the system B node row at rate 1/4**; the
 margin is a twentieth of a bit, so any growth of the tree bound or of the challenge budget
 (2a.2) moves it to 226.
 
@@ -3807,7 +3807,7 @@ calculator's.**
 
 Other rows by formula from the same code path (not run): rate 1/2 41,124 against 74,010; 1/4
 31,792 against 47,520; 1/16 25,992 against 37,896; candidates 16,192 against 24,378 and
-14,712 against 19,128. Findings for the calculator's owner and the lead (not acted on here):
+14,712 against 19,128. Findings for the calculator's maintainers and the lead (not acted on here):
 (1) `soundness/rev9_rows.py` now prints DIFFERS: calculator revision 10.1 counts padded
 places (74,940, 25,170, 19,536 where `params.rs` records 74,010, 24,378, 19,128); the query
 counts are unchanged, the recorded `k_q` and need are revision 9's; (2) `hashterm.check_report`
@@ -3892,7 +3892,7 @@ Decisions asked of the lead architect:
    E, at one more proof). Recommended: restate the target at 110 ms on four cores.
 3. **The record of `k_q` in `params.rs`** (17.4 finding 1): move `CAT1_KQ` / `JOHNSON_KQ` and
    the needs to revision 10.1's padded counts (identifiers of rates 1/2 and of the candidate
-   rows change; the certified row's does not). Recommended: yes, with the calculator's owner.
+   rows change; the certified row's does not). Recommended: yes, with the calculator's maintainers.
 4. **The identifier's `hash-suite` text and the unprefixed key digests** (17.4 finding 5):
    correct the text and add prefixes in one identifier change. Recommended: with decision 3.
 
@@ -4415,7 +4415,7 @@ node's: it has its own key `KI0`, and a top-0 node's slots accept that kind only
 keys, and is unchanged by the fourth key: per virtual sub-bundle one top-0 and at most two
 internal-0 nodes, each under its own key.
 
-**What the lemma needs (referee condition 2, for its owner):** B's reached nodes are bounded by
+**What the lemma needs (referee condition 2, for its maintainers):** B's reached nodes are bounded by
 shape and kind, not by the `proofs` cell: per published merge exactly one top and at most two
 internal nodes, per published sub-bundle (if virtual) one top-0 and at most two internal-0
 nodes; termination by kind (internal below its top) then published depth. At most `4,096 +

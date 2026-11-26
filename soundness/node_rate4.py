@@ -13,7 +13,7 @@ The calculator prints system B node rows at rates 1/8 (184 queries) and 1/16 (16
 target (`tree_target(CAT1, proofs=20,000)`, 600 challenges a proof on average, section 2a.2 of
 docs/parameters.md), the calculator's `queries_for` and its Binius64 round model, for node
 traces of 2^23 to 2^27 elements (one to sixteen blocks). To be added to the calculator by its
-owner; until then this count is "computed with the calculator's functions", not a printed row.
+maintainers; until then this count is "computed with the calculator's functions", not a printed row.
 """
 
 import math

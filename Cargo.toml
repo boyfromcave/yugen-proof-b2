@@ -1,0 +1,106 @@
+[package]
+name = "yugen-proof-b2"
+version = "0.0.0"
+edition = "2024"
+publish = false
+license = "MIT"
+description = "Yugen proof system B on Binius64: the mode-0 wallet statement."
+
+# Binius64 is the local copy in vendor/binius64 (pin and local changes: VENDOR.md).
+[dependencies]
+binius-circuits = { path = "vendor/binius64/crates/circuits" }
+binius-core = { path = "vendor/binius64/crates/core" }
+binius-field = { path = "vendor/binius64/crates/field" }
+binius-frontend = { path = "vendor/binius64/crates/frontend" }
+binius-compute = { path = "vendor/binius64/crates/compute" }
+binius-iop = { path = "vendor/binius64/crates/iop" }
+binius-ip = { path = "vendor/binius64/crates/ip" }
+binius-math = { path = "vendor/binius64/crates/math" }
+binius-hash = { path = "vendor/binius64/crates/hash" }
+binius-hash-prover = { path = "vendor/binius64/crates/hash-prover" }
+binius-spartan-frontend = { path = "vendor/binius64/crates/spartan-frontend" }
+binius-spartan-verifier = { path = "vendor/binius64/crates/spartan-verifier" }
+binius-spartan-prover = { path = "vendor/binius64/crates/spartan-prover" }
+binius-iop-prover = { path = "vendor/binius64/crates/iop-prover" }
+binius-ip-prover = { path = "vendor/binius64/crates/ip-prover" }
+binius-recursion = { path = "vendor/binius64/crates/recursion", optional = true }
+binius-prover = { path = "vendor/binius64/crates/prover" }
+binius-transcript = { path = "vendor/binius64/crates/transcript" }
+binius-utils = { path = "vendor/binius64/crates/utils" }
+binius-verifier = { path = "vendor/binius64/crates/verifier" }
+digest = "0.11"
+sha3 = "0.12"
+shake = "0.1"
+serde_json = "1"
+hex = "0.4"
+bytemuck = "1.18.0"
+tracing = "0.1.38"
+bytes = "1.7.2"
+smallvec = "1"
+rand = { version = "0.10.1", default-features = false, features = ["std", "std_rng", "thread_rng"] }
+
+# The package itself, for tests, examples and benches only: turns on the test-only features.
+[dev-dependencies]
+yugen-proof-b2 = { path = ".", features = ["differential", "test-switches", "programmed-transcript"] }
+
+[features]
+default = ["recursion"]
+# The node circuits (src/bundle.rs, src/node.rs) and everything that records a verifier in a
+# circuit. Off only for a leaf-only build.
+recursion = ["dep:binius-recursion"]
+# Tests and benches only (code referee MINOR-1, MINOR-3): the sequential batching step
+# (`NodeMain::build_sequential`) and the mutation switches of `pbatch::Rules` / `Ask::current`.
+# Enabled for tests, examples and benches by the self dev-dependency below; never in a
+# production build.
+differential = ["recursion"]
+test-switches = ["recursion"]
+# The category 1 build: the 256-bit challenge field (VENDOR.md change 16) and the category 1
+# parameter rows (src/params.rs). Without it the build is the pin's field and 96-bit rows.
+cat1 = ["binius-field/challenge256"]
+# The category 1 build in the mixed form T: 128-bit cells of the trace under 256-bit challenges
+# (VENDOR.md change 27; `Row::cat1_mixed`). `cat1` alone stays the all-256-bit build.
+cat1t = ["cat1", "binius-field/cell128"]
+# With cat1 or cat1t: the candidate Johnson row (107 queries at rate 1/8, m = 10;
+# `Level::Cat1Johnson`). Candidate, under review, not adopted.
+johnson = []
+# The proof-internal Merkle hash is BLAKE3 in place of SHA-256 (VENDOR.md change 28; the
+# transcript stays SHA-256, the statement stays Keccak). `Row::merkle_hash` is in the identifier.
+blake3 = ["binius-hash/merkle-blake3", "binius-recursion?/merkle-blake3"]
+# The tree shape is 4/4/5 since spec 0.4.9 (SPEC-201; BUNDLE_LEAVES_MAX 4, BUNDLE_ARITY_MAX 4,
+# BUNDLE_DEPTH_MAX 5, BC-3 child depth <= 4): the default. `shape16` is 0.4.8's 16/16/3, kept for
+# its node key pins and limit tests (parameters 29); since specification 0.5.1 the 0.4.8 bundle
+# vectors are not run under it (their attr rule is retired, parameters 32.2 S51-7). `shape445` is a no-op alias
+# kept so the parameters-28 scripts build unchanged.
+shape16 = []
+shape445 = []
+# No-op alias kept so the parameters-30 scripts build unchanged. Since specification 0.5.1 every
+# node carries a record per proof (SPEC-207, SPEC-208): the Top circuits open attr (BC-6).
+bundle-mining = []
+# The spBCS transcript's streams are counter-mode SHA-256 in place of SHAKE256 (VENDOR.md change
+# 31; `Row::stream` is in the identifier). Measured dearer in circuit: not the default.
+stream-ctr = ["binius-transcript/stream-sha256-ctr"]
+# Tests only (VENDOR.md change 48): the programmed challenger of the simulator tests SB-1, SB-2.
+# Enabled for tests by the self dev-dependency; never in a production build.
+programmed-transcript = ["binius-transcript/programmed-transcript"]
+
+[[bin]]
+name = "b2verify"
+path = "src/bin/b2verify.rs"
+required-features = ["recursion"]
+
+[[example]]
+name = "recbench"
+required-features = ["recursion"]
+
+[profile.release]
+lto = "thin"
+
+[profile.test]
+opt-level = 3
+
+[workspace]
+exclude = ["vendor"]
+
+[[example]]
+name = "merklecount"
+required-features = ["recursion"]

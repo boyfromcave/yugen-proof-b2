@@ -1,0 +1,39 @@
+=== 2026-11-19T12:23:43Z b2-sub1-node8: /usr/bin/time -l target/release/examples/recbench sub 1 3 3 (try 1, exit 0)
+heavy slot: b2-sub1-node8, load 5.98, free 83%
+PASSES off: none
+LEAVES 1 at rate 1/8, 969 MB
+BUILD sub-bundle circuit k=1: 8.18s wall 8.05s cpu, 8843 MB
+STAT sub-bundle k=1: gates 13095993 AND 3834596 IMUL 0 BMUL 601436 ZERO 1043520 rows(AND+BMUL+ZERO) 5479552 words: const 2089 inout 250 witness 44381 internal 5496276
+WITNESS 0.18s, 9081 MB; 250 public words
+DEFERRED 4 claims checked natively in 55.2 ms
+DROPPED the circuit builder state, 9558 MB
+OUTER sub-bundle k=1 setup 3.81s wall 3.48s cpu, 10055 MB
+OUTER sub-bundle k=1 rate 1/8: prove 1.14s wall, 2.37 core-seconds, proof 275488 bytes, 9841 MB resident after
+OUTER sub-bundle k=1 verify 759.3 ms (best of [759.315458, 855.044083, 967.924792]), 250 public words
+OUTER sub-bundle k=1 refusals: changed public word, another identifier, changed proof byte
+NODE files written to target/nodes
+         11460231168  maximum resident set size
+         12064171752  peak memory footprint
+heavy slot done: rc 0, peak 10806 MB, 24 s
+=== 2026-11-19T12:27:02Z b2-merge1-8: /usr/bin/time -l target/release/examples/recbench merge 1 1 3 3 (try 3, exit 0)
+heavy slot: b2-merge1-8, load 5.62, free 84%
+PASSES off: none
+CHILD verifier set up, 3740 MB
+BUILD merge circuit a=1 over sub-bundles k=1: 7.46s wall 6.88s cpu, 4516 MB
+STAT merge a=1: gates 9875803 AND 2803877 IMUL 0 BMUL 577668 ZERO 759481 rows(AND+BMUL+ZERO) 4141026 words: const 2712 inout 388 witness 34697 internal 4168408
+WITNESS 0.03s, 4616 MB; 388 public words
+REFUSED wrong depth cell, wrong count cell, changed carried claim, changed child proof
+DROPPED the circuit builder state and the child verifier, 2958 MB
+OUTER merge a=1 setup 1.72s wall 1.92s cpu, 5617 MB
+OUTER merge a=1 rate 1/8: prove 0.38s wall, 2.28 core-seconds, proof 275488 bytes, 6960 MB resident after
+OUTER merge a=1 verify 404.3 ms (best of [411.86962500000004, 410.457542, 404.25275]), 388 public words
+OUTER merge a=1 refusals: changed public word, another identifier, changed proof byte
+          7299186688  maximum resident set size
+         11045593752  peak memory footprint
+heavy slot done: rc 0, peak 6961 MB, 19 s
+=== 2026-11-19T12:27:13Z b2-merge2-8: /usr/bin/time -l target/release/examples/recbench merge 2 1 3 (try 1, exit 137)
+heavy slot: b2-merge2-8, load 6.11, free 79%
+PASSES off: none
+CHILD verifier set up, 3939 MB
+KILLED: 12319 MB over 12288 MB
+peak 12319 MB

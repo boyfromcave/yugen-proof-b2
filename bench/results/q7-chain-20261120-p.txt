@@ -1,0 +1,171 @@
+=== 2026-11-20T01:41:25Z light: target/release/examples/recbench-c1 proofs 2 3 target/q7 ; load averages: 4.46 5.23 6.79
+guard: 4.46 5.23 6.79 load before; limit 5800 MB
+FOOTPRINT at exit 0.01 GiB, largest of the process 1.04 GiB
+          1120011464  peak memory footprint
+guard: peak 1030 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-20T01:41:27Z light: target/release/examples/recbench-c1 qleaf target/q7 3 2 ; load averages: 4.27 5.18 6.77
+guard: 4.27 5.18 6.77 load before; limit 5800 MB
+QROW leaf rate 1/8: 192 queries, cap layer 5, unit 2
+BR-5 leaf slot with query groups: batched openings recorded [(2, [0, 0, 0, 1, 1])]
+QBUILD leaf slot with query groups: 1.57s wall 1.57s cpu, 724 MB
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): gates 3494409 AND 673570 IMUL 0 BMUL 96489 ZERO 229447 rows(AND+BMUL+ZERO) 999506 words: const 3556 inout 512 witness 8168 internal 1094627
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): operand terms AND 9585466 BMUL 2144246 ZERO 2917675: 14647387
+STAT leaf query group (2 queries): gates 96265 AND 29500 IMUL 0 BMUL 4842 ZERO 16807 rows(AND+BMUL+ZERO) 51149 words: const 224 inout 1362 witness 880 internal 52365
+STAT leaf query group (2 queries): operand terms AND 472036 BMUL 55224 ZERO 325350: 852610
+QCOUNT leaf rate 1/8 192 queries cap 5 unit 2: 96 groups; residue AND 673570 BMUL 96489 words 1102795; group AND 29500 (pad 32768) BMUL 4842 (pad 8192) words 54607 (pad 65536); slot AND 3816030 (2^22) BMUL 879571 (2^20) ZERO 3359214 words 7382474 (2^23), inout 512; terms group 852610 residue 14647387
+QSHAPE level-0 node k=1: 68 variables (words 2^23, rows 2^22); terms read 20790963 = group 852610 + residue 14647387 + main 5898792; main rows AND 267217 BMUL 1865 ZERO 62955
+QEVAL level-0 node shape, 3 threads: 37.3 ms best of [37.872041, 38.869667, 38.925209, 37.334083, 38.841541]
+SLOT with query groups written: target/q7/slot.cs, .res.cs, .grp.cs, .lay
+SLOT meta written: target/q7/slot.meta
+QWITNESS leaf slot 0 (residue replay and 96 group witnesses): 0.25s, 2540 MB; the slot's system holds
+QSLOT leaf: REFUSED a changed statement word, a changed proof byte, a changed opening byte
+QWITNESS leaf slot 1 (residue replay and 96 group witnesses): 0.24s, 2540 MB; the slot's system holds
+FOOTPRINT at exit 0.63 GiB, largest of the process 3.86 GiB
+          4140830536  peak memory footprint
+guard: peak 3885 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-20T01:41:41Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 node0 1 target/q7 3 2 ; load averages: 3.99 5.07 6.70
+heavy slot: b2-o-node0, load 4.16, free 74%
+BATCH families of the leaf key built in 0.43s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 177 MB
+KEYS of one slot, built once per slot shape: 0.96s wall, 1.18 core-seconds, 3655 MB
+KEYS of main and the stamp of 1 copies, per node: 0.20s wall, 0.23 core-seconds, 3781 MB
+BUILD node0 k=1: 1.99s, 5043 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 4083247 BMUL 881436 ZERO 3422169; public words 632
+BATCH main witness with the four batching sumchecks over 1 slots: 0.13s wall, 0.37 core-seconds, 2859 MB
+BATCH the four carried claims hold; checked natively in 22.8 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.25s wall 0.25s cpu, 2648 MB
+OUTER node0 k=1 rate 1/8: prove 1.49s wall, 4.03 core-seconds, proof 645216 bytes, 632 public words (5056 bytes); 202 MB resident after
+FOOTPRINT at exit 0.02 GiB, largest of the process 4.94 GiB
+          5304668528  peak memory footprint
+heavy slot done: rc 0, peak 2852 MB, 7 s
+=== 2026-11-20T01:41:53Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 node0 1 target/q7 3 2 verifyonly ; load averages: 4.58 5.16 6.71
+heavy slot: b2-o-verify0, load 3.99, free 73%
+BATCH families of the leaf key built in 0.49s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 179 MB
+BUILD node0 k=1: 0.94s, 3878 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 4083247 BMUL 881436 ZERO 3422169; public words 632
+VERIFY tables: one slot and main 100194813 terms, leaf families 3802287 terms; 4575 MB
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+VERIFY node0 k=1 as a final proof, 1 thread(s): 637.8 ms = reduction 1.0 + own wiring 562.0 + opening 2.9 + four carried claims 71.8
+VERIFY node0 k=1 as a final proof, 4 thread(s): 169.3 ms = reduction 1.1 + own wiring 146.6 + opening 2.9 + four carried claims 18.6
+VERIFY refused: a changed carried claim word
+FOOTPRINT at exit 0.50 GiB, largest of the process 5.91 GiB
+          6349460592  peak memory footprint
+heavy slot done: rc 0, peak 5262 MB, 12 s
+=== 2026-11-20T01:42:02Z UNTIMED heavy (rc 0, after 0 refusals): env RECBENCH_QWRITE_ONLY=1 target/release/examples/recbench-c1 qslot 1 target/q7 3 1 1 ; load averages: 4.34 5.09 6.67
+heavy slot: b2-o-qslot1, load 4.58, free 72%
+QROW rate 1/8: 192 queries, cap layer 5
+BR-4 node shape at rate 1/8: 192 queries, log_terminal_dim 7, fold arities [3, 3, 3, 2], index bits 21
+BR-5 level-1 slot with query groups: batched openings recorded [(1, [0])]
+QBUILD level-1 slot with query groups: 1.40s wall 1.40s cpu, 2895 MB
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 2745197 AND 527615 IMUL 0 BMUL 163246 ZERO 213219 rows(AND+BMUL+ZERO) 904080 words: const 7175 inout 908 witness 10235 internal 1065543
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): operand terms AND 8611281 BMUL 3096844 ZERO 2845831: 14553956
+STAT level-1 query group (5 queries): gates 213975 AND 62140 IMUL 0 BMUL 10913 ZERO 37052 rows(AND+BMUL+ZERO) 110105 words: const 233 inout 1245 witness 1900 internal 113193
+STAT level-1 query group (5 queries): operand terms AND 990217 BMUL 137273 ZERO 685978: 1813468
+QCONST level-1 slot: 7175 constants; the verified system has 3914, of which the slot holds 3914; the slot's others: 3261 (digest d656b1b72c44de82)
+QSLOT level-1: 192 queries in 39 groups; shared words 1240; group block 2^17 words, rows 2^[16, 16, 0, 14]; slot AND 3080123 BMUL 796751 ZERO 2740639 words 6171612 (inout 908); terms: group 1813468 residue 14553956
+QWITNESS level-1 slot (residue replay and 39 group witnesses): 0.04s wall, 0.04 core-seconds, 4086 MB
+QSLOT holds on the replayed child proof; REFUSED: a changed carried claim, a changed proof byte, a changed opening byte
+SLOT with query groups written: target/q7/gslot1.cs, .res.cs, .grp.cs, .lay
+FOOTPRINT at exit 1.03 GiB, largest of the process 3.68 GiB
+          3946009160  peak memory footprint
+heavy slot done: rc 0, peak 2397 MB, 9 s
+=== 2026-11-20T01:42:17Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 lnode 1 target/q7 3 1 1 ; load averages: 3.73 4.92 6.58
+heavy slot: b2-o-lnode1, load 4.34, free 72%
+BATCHPROF level 0: slot system read and main built 2.52 s wall, 2.50 core-seconds; family built 1.42 s wall, 1.55 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 20790963], variables [57, 29, 28, 36, 68]; 2594 MB
+BATCH main witness with 5 batching sumchecks over 1 slots: 0.61s wall, 1.36 core-seconds, 2664 MB
+BUILD level-1 node a=1: 3697 MB; main circuit rows AND 393007 BMUL 2693 ZERO 94405; whole AND 3473130 BMUL 799444 ZERO 2835044; public words 908
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+KEYS of one slot, built once per slot shape: 0.78s wall, 0.99 core-seconds, 4297 MB
+KEYS of main and the stamp of 1 copies, per node: 0.20s wall, 0.23 core-seconds, 4445 MB
+OUTER level-1 setup 0.23s wall 0.22s cpu, 3991 MB
+OUTER level-1 a=1 rate 1/8: prove 1.52s wall, 3.95 core-seconds, proof 647104 bytes, 908 public words (7264 bytes); 2492 MB resident after
+WROTE target/q7/g1.proof and .inout; verify with `recbench lverify`
+FOOTPRINT at exit 1.06 GiB, largest of the process 4.38 GiB
+          4703752776  peak memory footprint
+heavy slot done: rc 0, peak 3643 MB, 15 s
+=== 2026-11-20T01:42:30Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 lverify 1 target/q7 3 1 1 ; load averages: 4.01 4.94 6.57
+heavy slot: b2-o-lverify1, load 3.73, free 72%
+BR-1 node proof of level 1: batched openings [(1, [0])]
+VERIFY level-1 a=1 as a final proof: accepted (own proof 68.3 ms, 5 carried claims 4922.8 ms, tables built one at a time: not a timing); REFUSED a changed claim word, a changed proof byte; 1924 MB
+FOOTPRINT at exit 0.43 GiB, largest of the process 2.61 GiB
+          2804354120  peak memory footprint
+heavy slot done: rc 0, peak 1866 MB, 13 s
+=== 2026-11-20T01:42:43Z UNTIMED heavy (rc 0, after 0 refusals): env RECBENCH_QWRITE_ONLY=1 target/release/examples/recbench-c1 qslot 2 target/q7 3 1 1 1 ; load averages: 3.99 4.89 6.52
+heavy slot: b2-o-qslot2, load 4.01, free 72%
+QROW rate 1/8: 192 queries, cap layer 5
+BR-4 node shape at rate 1/8: 192 queries, log_terminal_dim 7, fold arities [3, 3, 3, 2], index bits 21
+BR-5 level-2 slot with query groups: batched openings recorded [(1, [0])]
+QBUILD level-2 slot with query groups: 1.44s wall 1.45s cpu, 3717 MB
+STAT level-2 residue (transcript, sumchecks, cap layers, terminal codeword): gates 2854682 AND 542830 IMUL 0 BMUL 170418 ZERO 215582 rows(AND+BMUL+ZERO) 928830 words: const 7693 inout 1184 witness 10519 internal 1097189
+STAT level-2 residue (transcript, sumchecks, cap layers, terminal codeword): operand terms AND 8793560 BMUL 3280527 ZERO 2889900: 14963987
+STAT level-2 query group (5 queries): gates 213975 AND 62140 IMUL 0 BMUL 10913 ZERO 37052 rows(AND+BMUL+ZERO) 110105 words: const 233 inout 1245 witness 1900 internal 113193
+STAT level-2 query group (5 queries): operand terms AND 990217 BMUL 137273 ZERO 685978: 1813468
+QCONST level-2 slot: 7693 constants; the verified system has 7475, of which the slot holds 7475; the slot's others: 218 (digest a0ddfbc808ef2012)
+QSLOT level-2: 192 queries in 39 groups; shared words 1240; group block 2^17 words, rows 2^[16, 16, 0, 14]; slot AND 3095338 BMUL 803923 ZERO 2743002 words 6203542 (inout 1184); terms: group 1813468 residue 14963987
+QWITNESS level-2 slot (residue replay and 39 group witnesses): 0.04s wall, 0.04 core-seconds, 4895 MB
+QSLOT holds on the replayed child proof; REFUSED: a changed carried claim, a changed proof byte, a changed opening byte
+SLOT with query groups written: target/q7/gslot2.cs, .res.cs, .grp.cs, .lay
+FOOTPRINT at exit 0.30 GiB, largest of the process 4.45 GiB
+          4777776384  peak memory footprint
+heavy slot done: rc 0, peak 3896 MB, 13 s
+=== 2026-11-20T01:43:06Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 lnode 2 target/q7 3 1 1 1 ; load averages: 4.05 4.84 6.46
+heavy slot: b2-o-lnode2, load 3.99, free 70%
+BATCHPROF level 0: slot system read and main built 2.54 s wall, 2.53 core-seconds; family built 1.51 s wall, 1.68 core-seconds
+BATCHPROF level 1: slot system read and main built 2.69 s wall, 2.68 core-seconds; family built 1.49 s wall, 1.63 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 20790963, 24167467], variables [57, 29, 28, 36, 68, 68]; 3250 MB
+BATCH main witness with 6 batching sumchecks over 1 slots: 1.14s wall, 2.40 core-seconds, 3324 MB
+BUILD level-2 node a=1: 4371 MB; main circuit rows AND 513446 BMUL 3509 ZERO 123454; whole AND 3608784 BMUL 807432 ZERO 2866456; public words 1184
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+KEYS of one slot, built once per slot shape: 0.90s wall, 1.14 core-seconds, 4586 MB
+KEYS of main and the stamp of 1 copies, per node: 0.29s wall, 0.33 core-seconds, 4765 MB
+OUTER level-2 setup 0.24s wall 0.24s cpu, 4277 MB
+OUTER level-2 a=1 rate 1/8: prove 1.95s wall, 4.93 core-seconds, proof 647104 bytes, 1184 public words (9472 bytes); 2734 MB resident after
+WROTE target/q7/g2.proof and .inout; verify with `recbench lverify`
+FOOTPRINT at exit 0.12 GiB, largest of the process 4.30 GiB
+          4620325736  peak memory footprint
+heavy slot done: rc 0, peak 3406 MB, 23 s
+=== 2026-11-20T01:43:27Z UNTIMED heavy (rc 0, after 0 refusals): env RECBENCH_QWRITE_ONLY=1 target/release/examples/recbench-c1 qslot 3 target/q7 3 1 1 1 1 ; load averages: 5.70 5.14 6.52
+heavy slot: b2-o-qslot3, load 4.05, free 72%
+QROW rate 1/8: 192 queries, cap layer 5
+BR-4 node shape at rate 1/8: 192 queries, log_terminal_dim 7, fold arities [3, 3, 3, 2], index bits 21
+BR-5 level-3 slot with query groups: batched openings recorded [(1, [0])]
+QBUILD level-3 slot with query groups: 2.16s wall 2.13s cpu, 3613 MB
+STAT level-3 residue (transcript, sumchecks, cap layers, terminal codeword): gates 2931710 AND 556310 IMUL 0 BMUL 176562 ZERO 232626 rows(AND+BMUL+ZERO) 965498 words: const 8185 inout 1460 witness 10795 internal 1139725
+STAT level-3 residue (transcript, sumchecks, cap layers, terminal codeword): operand terms AND 8942424 BMUL 3289735 ZERO 3007528: 15239687
+STAT level-3 query group (5 queries): gates 213975 AND 62140 IMUL 0 BMUL 10913 ZERO 37052 rows(AND+BMUL+ZERO) 110105 words: const 233 inout 1245 witness 1900 internal 113193
+STAT level-3 query group (5 queries): operand terms AND 990217 BMUL 137273 ZERO 685978: 1813468
+QCONST level-3 slot: 8185 constants; the verified system has 7969, of which the slot holds 7969; the slot's others: 216 (digest cf3cbdfa65630ba9)
+QSLOT level-3: 192 queries in 39 groups; shared words 1240; group block 2^17 words, rows 2^[16, 16, 0, 14]; slot AND 3108818 BMUL 810067 ZERO 2760046 words 6246354 (inout 1460); terms: group 1813468 residue 15239687
+QWITNESS level-3 slot (residue replay and 39 group witnesses): 0.05s wall, 0.05 core-seconds, 4771 MB
+QSLOT holds on the replayed child proof; REFUSED: a changed carried claim, a changed proof byte, a changed opening byte
+SLOT with query groups written: target/q7/gslot3.cs, .res.cs, .grp.cs, .lay
+FOOTPRINT at exit 0.96 GiB, largest of the process 3.69 GiB
+          3957280968  peak memory footprint
+heavy slot done: rc 0, peak 3398 MB, 21 s
+=== 2026-11-20T01:44:09Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 lnode 3 target/q7 3 1 1 1 1 ; load averages: 8.83 5.97 6.76
+heavy slot: b2-o-lnode3, load 5.70, free 69%
+BATCHPROF level 0: slot system read and main built 4.04 s wall, 3.58 core-seconds; family built 1.87 s wall, 2.03 core-seconds
+BATCHPROF level 1: slot system read and main built 4.00 s wall, 3.30 core-seconds; family built 2.11 s wall, 2.29 core-seconds
+BATCHPROF level 2: slot system read and main built 4.28 s wall, 3.83 core-seconds; family built 2.67 s wall, 2.69 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 20790963, 24167467, 27138280], variables [57, 29, 28, 36, 68, 68, 68]; 3970 MB
+BATCH main witness with 7 batching sumchecks over 1 slots: 2.80s wall, 5.59 core-seconds, 4043 MB
+BUILD level-3 node a=1: 5107 MB; main circuit rows AND 634249 BMUL 4325 ZERO 152623; whole AND 3743067 BMUL 814392 ZERO 2912669; public words 1460
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+KEYS of one slot, built once per slot shape: 1.18s wall, 1.41 core-seconds, 4869 MB
+KEYS of main and the stamp of 1 copies, per node: 0.48s wall, 0.54 core-seconds, 5075 MB
+OUTER level-3 setup 0.29s wall 0.27s cpu, 4553 MB
+OUTER level-3 a=1 rate 1/8: prove 2.29s wall, 5.66 core-seconds, proof 646336 bytes, 1460 public words (11680 bytes); 2965 MB resident after
+WROTE target/q7/g3.proof and .inout; verify with `recbench lverify`
+FOOTPRINT at exit 0.22 GiB, largest of the process 4.58 GiB
+          4915123240  peak memory footprint
+heavy slot done: rc 0, peak 4203 MB, 42 s
+=== 2026-11-20T01:44:44Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 lverify 3 target/q7 3 1 1 1 1 ; load averages: 7.38 5.92 6.71
+heavy slot: b2-o-lverify3, load 8.83, free 69%
+BR-1 node proof of level 3: batched openings [(1, [0])]
+VERIFY level-3 a=1 as a final proof: accepted (own proof 83.2 ms, 7 carried claims 16495.8 ms, tables built one at a time: not a timing); REFUSED a changed claim word, a changed proof byte; 2189 MB
+FOOTPRINT at exit 1.01 GiB, largest of the process 2.90 GiB
+          3115585016  peak memory footprint
+heavy slot done: rc 0, peak 2427 MB, 35 s
+DONE proofs qleaf node0 verify0 qslot1 lnode1 lverify1 qslot2 lnode2 qslot3 lnode3 lverify3 2026-11-20T01:44:44Z

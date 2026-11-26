@@ -1,0 +1,273 @@
+=== 2026-11-19T23:48:24Z UNTIMED meta-rate3 (rc 0): target/release/examples/recbench-j slotmeta 3 target/j8
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: meta-rate3, load 13.57, free 68%
+          1108509968  peak memory footprint
+heavy slot done: rc 0, peak 0 MB, 2 s
+=== 2026-11-19T23:48:33Z UNTIMED node0-rate3 (rc 0): env RECBENCH_KEYS=slot target/release/examples/recbench-j node0 1 target/j8 3 2
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate3, load 13.57, free 68%
+BUILD node0 k=1: 2.13s, 3131 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 2373623 BMUL 567942 ZERO 1118878; public words 632
+BATCH the four carried claims hold; checked natively in 43.1 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.22s wall 0.19s cpu, 1662 MB
+OUTER node0 k=1 rate 1/8: prove 2.23s wall, 4.42 core-seconds, proof 364960 bytes, 632 public words (5056 bytes); 180 MB resident after
+          3294465000  peak memory footprint
+heavy slot done: rc 0, peak 1976 MB, 9 s
+=== 2026-11-19T23:48:41Z UNTIMED node0-rate3-verify (rc 0): target/release/examples/recbench-j node0 1 target/j8 3 2 verifyonly
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate3-verify, load 13.82, free 68%
+BUILD node0 k=1: 0.94s, 2412 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 2373623 BMUL 567942 ZERO 1118878; public words 632
+VERIFY tables: one slot and main 61244728 terms, leaf families 3802287 terms; 3070 MB
+VERIFY node0 k=1 as a final proof, 1 thread(s): 406.6 ms = reduction 0.6 + own wiring 337.0 + opening 1.3 + four carried claims 67.6
+VERIFY node0 k=1 as a final proof, 4 thread(s): 110.4 ms = reduction 0.7 + own wiring 89.5 + opening 1.3 + four carried claims 18.9
+VERIFY refused: a changed carried claim word
+          3819375952  peak memory footprint
+heavy slot done: rc 0, peak 2954 MB, 8 s
+=== 2026-11-19T23:48:54Z UNTIMED qslot1-rate3 (rc 0): target/release/examples/recbench-j qslot 1 target/j8 3 1 1
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: qslot1-rate3, load 13.68, free 68%
+QROW rate 1/8: 107 queries, cap layer 7
+BR-4 node shape at rate 1/8: 107 queries, log_terminal_dim 6, fold arities [3, 3, 3, 3], index bits 21
+BR-5 level-1 slot with query groups: batched openings recorded [(1, [0])]
+QBUILD level-1 slot with query groups: 2.27s wall 2.18s cpu, 2065 MB
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4634934 AND 880810 IMUL 0 BMUL 130262 ZERO 309812 rows(AND+BMUL+ZERO) 1320884 words: const 5124 inout 908 witness 9756 internal 1449706
+STAT level-1 query group (2 queries): gates 74256 AND 21348 IMUL 0 BMUL 7744 ZERO 12213 rows(AND+BMUL+ZERO) 41305 words: const 158 inout 2906 witness 704 internal 42233
+QSLOT level-1: 107 queries in 54 groups; shared words 2904; group block 2^16 words, rows 2^[14, 15, 0, 13]; slot AND 2638862 BMUL 572182 ZERO 1190377 words 4975809 (inout 908); terms: group 642160 residue 18403467
+QWITNESS level-1 slot (residue replay and 54 group witnesses): 0.03s wall, 0.04 core-seconds, 3047 MB
+QSLOT holds on the replayed child proof; REFUSED: a changed carried claim, a changed proof byte, a changed opening byte
+QSHAPE level-1 node a=1: built 1.39s wall 1.63 core-seconds; 68 variables (words 2^23, rows 2^22); terms read 26827230 = group 642160 + residue 18403467 + main 8565381; block 2^23 words, rows 2^[21, 22, 0, 20]; main rows AND 393007 BMUL 2693 ZERO 94405
+QEVAL level-1 node shape, 3 threads: 91.8 ms best of [100.8585, 97.02366699999999, 94.745958, 91.799959, 104.730583]
+QBATCH level-1 node shape, 1 claims: 0.856s wall, 1.380 core-seconds (1.380 a claim)
+QBATCH level-1 node shape, 4 claims: 2.296s wall, 3.970 core-seconds (0.993 a claim)
+          4223258512  peak memory footprint
+heavy slot done: rc 0, peak 2911 MB, 13 s
+=== 2026-11-19T23:49:07Z UNTIMED qslot1-rate3-unit6 (rc 0): env RECBENCH_UNIT=6 target/release/examples/recbench-j qslot 1 target/j8 3 1 1
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: qslot1-rate3-unit6, load 12.69, free 65%
+QROW rate 1/8: 107 queries, cap layer 7
+BR-4 node shape at rate 1/8: 107 queries, log_terminal_dim 6, fold arities [3, 3, 3, 3], index bits 21
+BR-5 level-1 slot with query groups: batched openings recorded [(1, [0])]
+QBUILD level-1 slot with query groups: 2.42s wall 2.28s cpu, 2085 MB
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4634934 AND 880810 IMUL 0 BMUL 130262 ZERO 309812 rows(AND+BMUL+ZERO) 1320884 words: const 5124 inout 908 witness 9756 internal 1449706
+STAT level-1 query group (6 queries): gates 222416 AND 64036 IMUL 0 BMUL 23104 ZERO 36625 rows(AND+BMUL+ZERO) 123765 words: const 158 inout 2910 witness 2112 internal 126421
+QSLOT level-1: 107 queries in 18 groups; shared words 2904; group block 2^17 words, rows 2^[16, 16, 0, 15]; slot AND 2058958 BMUL 710422 ZERO 1460549 words 3816225 (inout 908); terms: group 1925688 residue 18403467
+QWITNESS level-1 slot (residue replay and 18 group witnesses): 0.03s wall, 0.03 core-seconds, 3044 MB
+QSLOT holds on the replayed child proof; REFUSED: a changed carried claim, a changed proof byte, a changed opening byte
+QSHAPE level-1 node a=1: built 1.37s wall 1.61 core-seconds; 68 variables (words 2^23, rows 2^22); terms read 28084790 = group 1925688 + residue 18403467 + main 8565381; block 2^22 words, rows 2^[21, 21, 0, 20]; main rows AND 393007 BMUL 2693 ZERO 94405
+QEVAL level-1 node shape, 3 threads: 76.0 ms best of [76.01791700000001, 92.400833, 90.65883299999999, 88.082833, 82.857208]
+QBATCH level-1 node shape, 1 claims: 0.564s wall, 1.090 core-seconds (1.090 a claim)
+QBATCH level-1 node shape, 4 claims: 1.969s wall, 3.660 core-seconds (0.915 a claim)
+          3857813248  peak memory footprint
+heavy slot done: rc 0, peak 3193 MB, 13 s
+=== 2026-11-19T23:49:09Z UNTIMED meta-rate4 (rc 0): target/release/examples/recbench-j slotmeta 4 target/j16
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: meta-rate4, load 11.71, free 66%
+          1080345848  peak memory footprint
+heavy slot done: rc 0, peak 0 MB, 2 s
+=== 2026-11-19T23:49:13Z UNTIMED node0-rate4 (rc 101): env RECBENCH_KEYS=slot target/release/examples/recbench-j node0 1 target/j16 4 2
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate4, load 11.71, free 67%
+BUILD node0 k=1: 1.50s, 2813 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 2157258 BMUL 485794 ZERO 990554; public words 632
+thread 'main' (17668002) panicked at examples/recbench.rs:786:127:
+called `Result::unwrap()` on an `Err` value: Unsatisfied(PopulateError { failures: [AssertionFailure { path: ".assert_zero[121].0", detail: "Word(0x4e101d575514ee2c) != 0" }, AssertionFailure { path: ".assert_zero[121].1", detail: "Word(0x1c3c7125d170bc08) != 0" }, AssertionFailure { path: ".assert_zero[121].2", detail: "Word(0xb64bf828974adfae) != 0" }, AssertionFailure { path: ".assert_zero[121].3", detail: "Word(0x9cb2033c7d417d6e) != 0" }, AssertionFailure { path: ".assert_zero[122].0", detail: "Word(0x651bf55ca8f67a33) != 0" }, AssertionFailure { path: ".assert_zero[122].1", detail: "Word(0x15780bc9591d69e5) != 0" }, AssertionFailure { path: ".assert_zero[122].2", detail: "Word(0x1f307ef70d3aa449) != 0" }, AssertionFailure { path: ".assert_zero[122].3", detail: "Word(0x7464bc06fed2d4d9) != 0" }], total: 8 })
+          2962934448  peak memory footprint
+heavy slot done: rc 101, peak 2018 MB, 4 s
+=== 2026-11-19T23:49:13Z DONE
+    Finished `release` profile [optimized] target(s) in 38.92s
+=== 2026-11-19T23:42:01Z test opening_once (cat1t,blake3,johnson)
+test a_root_taken_from_another_proof_is_refused ... ok
+test lift_levels_are_fixed_by_the_circuit_shape ... BR-4 leaf shape at rate 1/8: 107 queries, log_terminal_dim 6, fold arities [3, 3, 3, 3]
+BR-4 leaf shape at rate 1/16: 80 queries, log_terminal_dim 4, fold arities [3, 3, 3, 3, 2]
+BR-4 leaf at rate 1/16: 80 queries, proof 342048 bytes, verified
+test one_batched_opening_a_proof_over_every_commitment ... ok
+test the_recorded_leaf_verifier_opens_once ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.68s
+=== 2026-11-19T23:42:52Z test query_groups (cat1t,blake3,johnson)
+test a_nested_system_holds_exactly_when_its_parts_do_on_the_shared_words ... ok
+test recorded::a_proof_verifies_as_a_residue_and_query_groups ... rate 1/8: 107 queries; residue 410882 AND rows, a group of 2 queries 1008; slot 466162 AND rows
+rate 1/8: 107 queries; residue 410882 AND rows, a group of 6 queries 3016; slot 483530 AND rows
+rate 1/16: 80 queries; residue 411613 AND rows, a group of 2 queries 1680; slot 493165 AND rows
+rate 1/16: 80 queries; residue 411613 AND rows, a group of 1 queries 864; slot 493373 AND rows
+test the_nested_shape_is_the_wiring_of_the_whole ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.34s
+=== 2026-11-19T23:45:10Z UNTIMED node0-rate3 (rc 101): env RECBENCH_KEYS=slot target/release/examples/recbench-j node0 1 target/cj8 3 2
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate3, load 25.89, free 68%
+BUILD node0 k=1: 2.75s, 4034 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 3383503 BMUL 940338 ZERO 1699644; public words 632
+thread 'main' (17616735) panicked at examples/recbench.rs:786:127:
+called `Result::unwrap()` on an `Err` value: Unsatisfied(PopulateError { failures: [AssertionFailure { path: ".assert_zero[121].0", detail: "Word(0x2d5a75711f9b0868) != 0" }, AssertionFailure { path: ".assert_zero[121].1", detail: "Word(0x70410a25e9650910) != 0" }, AssertionFailure { path: ".assert_zero[121].2", detail: "Word(0xcb7f02db2d35a046) != 0" }, AssertionFailure { path: ".assert_zero[121].3", detail: "Word(0x647d7f5459e4e1ec) != 0" }, AssertionFailure { path: ".assert_zero[122].0", detail: "Word(0xbc1f7a3daec89eae) != 0" }, AssertionFailure { path: ".assert_zero[122].1", detail: "Word(0xe2cd0d1f6c69b41f) != 0" }, AssertionFailure { path: ".assert_zero[122].2", detail: "Word(0xc295bf
+          4777676760  peak memory footprint
+heavy slot done: rc 101, peak 4056 MB, 8 s
+=== 2026-11-19T23:45:14Z UNTIMED node0-rate3-verify (rc 101): target/release/examples/recbench-j node0 1 target/cj8 3 2 verifyonly
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate3-verify, load 24.61, free 64%
+BUILD node0 k=1: 0.95s, 3486 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 3383503 BMUL 940338 ZERO 1699644; public words 632
+thread 'main' (17618535) panicked at examples/recbench.rs:768:77:
+          3668151416  peak memory footprint
+heavy slot done: rc 101, peak 2275 MB, 4 s
+=== 2026-11-19T23:45:25Z UNTIMED qslot1-rate3 (rc 101): target/release/examples/recbench-j qslot 1 target/cj8 3 1 1
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: qslot1-rate3, load 23.84, free 65%
+QROW rate 1/8: 107 queries, cap layer 7
+BR-4 node shape at rate 1/8: 107 queries, log_terminal_dim 6, fold arities [3, 3, 3, 3], index bits 21
+BR-5 level-1 slot with query groups: batched openings recorded [(1, [0])]
+QBUILD level-1 slot with query groups: 3.08s wall 2.65s cpu, 2800 MB
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4637674 AND 876401 IMUL 0 BMUL 134878 ZERO 308805 rows(AND+BMUL+ZERO) 1320084 words: const 4316 inout 908 witness 9764 internal 1453522
+STAT level-1 query group (2 queries): gates 74256 AND 21348 IMUL 0 BMUL 7744 ZERO 12213 rows(AND+BMUL+ZERO) 41305 words: const 158 inout 2906 witness 704 internal 42233
+QSLOT level-1: 107 queries in 54 groups; shared words 2904; group block 2^16 words, rows 2^[14, 15, 0, 13]; slot AND 2634453 BMUL 576798 ZERO 1189370 words 4979633 (inout 908); terms: group 642160 residue 18497226
+thread 'main' (17619367) panicked at examples/recbench.rs:190:25:
+          3906129184  peak memory footprint
+heavy slot done: rc 101, peak 2680 MB, 10 s
+=== 2026-11-19T23:45:34Z UNTIMED node0-rate4 (rc 101): env RECBENCH_KEYS=slot target/release/examples/recbench-j node0 1 target/cj16 4 2
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate4, load 22.79, free 64%
+BUILD node0 k=1: 3.16s, 4096 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 3383503 BMUL 940338 ZERO 1699644; public words 632
+thread 'main' (17621837) panicked at examples/recbench.rs:786:127:
+called `Result::unwrap()` on an `Err` value: Unsatisfied(PopulateError { failures: [AssertionFailure { path: ".assert_zero[121].0", detail: "Word(0x2d5a75711f9b0868) != 0" }, AssertionFailure { path: ".assert_zero[121].1", detail: "Word(0x70410a25e9650910) != 0" }, AssertionFailure { path: ".assert_zero[121].2", detail: "Word(0xcb7f02db2d35a046) != 0" }, AssertionFailure { path: ".assert_zero[121].3", detail: "Word(0x647d7f5459e4e1ec) != 0" }, AssertionFailure { path: ".assert_zero[122].0", detail: "Word(0xbc1f7a3daec89eae) != 0" }, AssertionFailure { path: ".assert_zero[122].1", detail: "Word(0xe2cd0d1f6c69b41f) != 0" }, AssertionFailure { path: ".assert_zero[122].2", detail: "Word(0xc295bf
+          4775333848  peak memory footprint
+heavy slot done: rc 101, peak 3312 MB, 9 s
+=== 2026-11-19T23:45:39Z UNTIMED node0-rate4-verify (rc 101): target/release/examples/recbench-j node0 1 target/cj16 4 2 verifyonly
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate4-verify, load 21.79, free 65%
+BUILD node0 k=1: 1.15s, 3486 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 3383503 BMUL 940338 ZERO 1699644; public words 632
+thread 'main' (17627411) panicked at examples/recbench.rs:768:77:
+          3668593832  peak memory footprint
+heavy slot done: rc 101, peak 2300 MB, 5 s
+=== 2026-11-19T23:45:49Z UNTIMED qslot1-rate4 (rc 101): target/release/examples/recbench-j qslot 1 target/cj16 4 1 1
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: qslot1-rate4, load 21.41, free 65%
+QROW rate 1/16: 80 queries, cap layer 7
+BR-4 node shape at rate 1/16: 80 queries, log_terminal_dim 4, fold arities [3, 3, 3, 3, 2], index bits 22
+BR-5 level-1 slot with query groups: batched openings recorded [(1, [0])]
+QBUILD level-1 slot with query groups: 2.95s wall 2.62s cpu, 2801 MB
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4617733 AND 875216 IMUL 0 BMUL 132774 ZERO 307333 rows(AND+BMUL+ZERO) 1315323 words: const 4316 inout 908 witness 9036 internal 1446841
+STAT level-1 query group (2 queries): gates 81024 AND 24012 IMUL 0 BMUL 8656 ZERO 13663 rows(AND+BMUL+ZERO) 46331 words: const 116 inout 3226 witness 784 internal 46955
+QSLOT level-1: 80 queries in 40 groups; shared words 3224; group block 2^16 words, rows 2^[14, 15, 0, 14]; slot AND 2177180 BMUL 780406 ZERO 959972 words 4059522 (inout 908); terms: group 713054 residue 18409514
+thread 'main' (17628251) panicked at examples/recbench.rs:190:25:
+          3906096344  peak memory footprint
+heavy slot done: rc 101, peak 2858 MB, 10 s
+=== 2026-11-19T23:45:49Z DONE
+=== 2026-11-19T23:46:09Z UNTIMED proofs-rate3 (rc 0): target/release/examples/recbench-j proofs 2 3 target/j8
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: proofs-rate3, load 18.43, free 67%
+PROOFS 2 written
+          1122567392  peak memory footprint
+heavy slot done: rc 0, peak 805 MB, 2 s
+=== 2026-11-19T23:46:19Z UNTIMED slot-rate3 (rc 0): target/release/examples/recbench-j slot 3 target/j8 2
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: slot-rate3, load 18.43, free 67%
+LEAF verifier set up, 215 MB
+BUILD slot circuit 6.12s wall 5.58s cpu, 2274 MB
+STAT slot (leaf verifier, pin's wrapper layout, four claims deferred): gates 8328774 AND 2106406 IMUL 0 BMUL 566077 ZERO 1055923 rows(AND+BMUL+ZERO) 3728406 words: const 3068 inout 512 witness 50868 internal 3863331
+DEFERRED 476 public words after the 36 statement words
+DEFERRED claims checked natively in 77.3 ms
+          4362292896  peak memory footprint
+heavy slot done: rc 0, peak 3600 MB, 10 s
+=== 2026-11-19T23:46:21Z UNTIMED node0-rate3 (rc 101): env RECBENCH_KEYS=slot target/release/examples/recbench-j node0 1 target/j8 3 2
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate3, load 17.83, free 67%
+thread 'main' (17636590) panicked at examples/recbench.rs:720:66:
+             1097992  peak memory footprint
+heavy slot done: rc 101, peak 0 MB, 2 s
+=== 2026-11-19T23:46:25Z UNTIMED proofs-rate4 (rc 0): target/release/examples/recbench-j proofs 2 4 target/j16
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: proofs-rate4, load 17.83, free 67%
+PROOFS 2 written
+          1889502936  peak memory footprint
+heavy slot done: rc 0, peak 0 MB, 4 s
+=== 2026-11-19T23:46:35Z UNTIMED slot-rate4 (rc 0): target/release/examples/recbench-j slot 4 target/j16 2
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: slot-rate4, load 17.68, free 67%
+LEAF verifier set up, 217 MB
+BUILD slot circuit 5.32s wall 4.54s cpu, 2020 MB
+STAT slot (leaf verifier, pin's wrapper layout, four claims deferred): gates 7467881 AND 1890041 IMUL 0 BMUL 483929 ZERO 927599 rows(AND+BMUL+ZERO) 3301569 words: const 2821 inout 512 witness 43612 internal 3413678
+DEFERRED 476 public words after the 36 statement words
+DEFERRED claims checked natively in 64.3 ms
+          4157820432  peak memory footprint
+heavy slot done: rc 0, peak 2616 MB, 10 s
+=== 2026-11-19T23:46:37Z UNTIMED node0-rate4 (rc 101): env RECBENCH_KEYS=slot target/release/examples/recbench-j node0 1 target/j16 4 2
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate4, load 16.57, free 68%
+thread 'main' (17639421) panicked at examples/recbench.rs:720:66:
+             1097992  peak memory footprint
+heavy slot done: rc 101, peak 0 MB, 2 s
+=== 2026-11-19T23:46:37Z DONE
+=== node0 verifyonly rate 3 j8 (johnson build, outside the slot, load 11.53 17.65 24.93)
+thread 'main' (17694804) panicked at examples/recbench.rs:717:50:
+called `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }
+=== node0 verifyonly rate 4 j16 (johnson build, outside the slot, load 11.53 17.65 24.93)
+thread 'main' (17694851) panicked at examples/recbench.rs:717:50:
+called `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }
+=== 2026-11-19T23:50:21Z UNTIMED node0-rate4 (rc 0): env RECBENCH_KEYS=slot target/release/examples/recbench-j node0 1 target/j16 4 2
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate4, load 11.24, free 68%
+BUILD node0 k=1: 1.48s, 2813 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 2157258 BMUL 485794 ZERO 990554; public words 632
+BATCH the four carried claims hold; checked natively in 34.4 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.13s wall 0.13s cpu, 1503 MB
+OUTER node0 k=1 rate 1/16: prove 1.17s wall, 3.14 core-seconds, proof 292768 bytes, 632 public words (5056 bytes); 182 MB resident after
+          2963376792  peak memory footprint
+heavy slot done: rc 0, peak 2371 MB, 6 s
+=== 2026-11-19T23:50:28Z UNTIMED node0-rate4-verify (rc 0): target/release/examples/recbench-j node0 1 target/j16 4 2 verifyonly
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: node0-rate4-verify, load 10.90, free 68%
+BUILD node0 k=1: 0.80s, 2173 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 2157258 BMUL 485794 ZERO 990554; public words 632
+VERIFY tables: one slot and main 54585334 terms, leaf families 3802287 terms; 2759 MB
+VERIFY node0 k=1 as a final proof, 1 thread(s): 365.3 ms = reduction 0.6 + own wiring 295.0 + opening 1.0 + four carried claims 68.6
+VERIFY node0 k=1 as a final proof, 4 thread(s): 114.5 ms = reduction 0.6 + own wiring 90.7 + opening 1.1 + four carried claims 22.0
+VERIFY refused: a changed carried claim word
+          3415673832  peak memory footprint
+heavy slot done: rc 0, peak 2644 MB, 7 s
+=== 2026-11-19T23:50:42Z UNTIMED qslot1-rate4 (rc 0): target/release/examples/recbench-j qslot 1 target/j16 4 1 1
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: qslot1-rate4, load 10.98, free 68%
+QROW rate 1/16: 80 queries, cap layer 7
+BR-4 node shape at rate 1/16: 80 queries, log_terminal_dim 5, fold arities [3, 3, 3, 3], index bits 21
+BR-5 level-1 slot with query groups: batched openings recorded [(1, [0])]
+QBUILD level-1 slot with query groups: 2.21s wall 2.15s cpu, 1899 MB
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4516311 AND 863236 IMUL 0 BMUL 126078 ZERO 304137 rows(AND+BMUL+ZERO) 1293451 words: const 4899 inout 904 witness 9572 internal 1418221
+STAT level-1 query group (2 queries): gates 72690 AND 21348 IMUL 0 BMUL 7506 ZERO 12179 rows(AND+BMUL+ZERO) 41033 words: const 128 inout 2774 witness 704 internal 41737
+QSLOT level-1: 80 queries in 40 groups; shared words 2772; group block 2^16 words, rows 2^[14, 15, 0, 13]; slot AND 2162536 BMUL 453072 ZERO 955292 words 4026140 (inout 904); terms: group 635962 residue 18100287
+QWITNESS level-1 slot (residue replay and 40 group witnesses): 0.03s wall, 0.03 core-seconds, 2734 MB
+QSLOT holds on the replayed child proof; REFUSED: a changed carried claim, a changed proof byte, a changed opening byte
+QSHAPE level-1 node a=1: built 1.41s wall 1.69 core-seconds; 68 variables (words 2^23, rows 2^22); terms read 26501389 = group 635962 + residue 18100287 + main 8527416; block 2^22 words, rows 2^[20, 22, 0, 19]; main rows AND 391256 BMUL 2681 ZERO 94004
+QEVAL level-1 node shape, 3 threads: 129.8 ms best of [156.827292, 153.50275, 149.034042, 136.179208, 129.821416]
+QBATCH level-1 node shape, 1 claims: 0.766s wall, 1.450 core-seconds (1.450 a claim)
+QBATCH level-1 node shape, 4 claims: 2.699s wall, 5.020 core-seconds (1.255 a claim)
+          3606334992  peak memory footprint
+heavy slot done: rc 0, peak 3034 MB, 14 s
+=== 2026-11-19T23:50:56Z UNTIMED qslot1-rate4-unit6 (rc 0): env RECBENCH_UNIT=6 target/release/examples/recbench-j qslot 1 target/j16 4 1 1
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: qslot1-rate4-unit6, load 10.80, free 68%
+QROW rate 1/16: 80 queries, cap layer 7
+BR-4 node shape at rate 1/16: 80 queries, log_terminal_dim 5, fold arities [3, 3, 3, 3], index bits 21
+BR-5 level-1 slot with query groups: batched openings recorded [(1, [0])]
+QBUILD level-1 slot with query groups: 2.70s wall 2.54s cpu, 1921 MB
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4516315 AND 863236 IMUL 0 BMUL 126078 ZERO 304141 rows(AND+BMUL+ZERO) 1293455 words: const 4899 inout 904 witness 9576 internal 1418221
+STAT level-1 query group (6 queries): gates 217718 AND 64036 IMUL 0 BMUL 22454 ZERO 36523 rows(AND+BMUL+ZERO) 123013 words: const 128 inout 2778 witness 2112 internal 125061
+QSLOT level-1: 80 queries in 14 groups; shared words 2772; group block 2^17 words, rows 2^[16, 16, 0, 15]; slot AND 1779240 BMUL 574516 ZERO 1192632 words 3258912 (inout 904); terms: group 1907446 residue 18100295
+QWITNESS level-1 slot (residue replay and 14 group witnesses): 0.04s wall, 0.03 core-seconds, 2771 MB
+QSLOT holds on the replayed child proof; REFUSED: a changed carried claim, a changed proof byte, a changed opening byte
+QSHAPE level-1 node a=1: built 1.14s wall 1.44 core-seconds; 67 variables (words 2^22, rows 2^22); terms read 27748321 = group 1907446 + residue 18100295 + main 8527416; block 2^22 words, rows 2^[21, 21, 0, 20]; main rows AND 391256 BMUL 2681 ZERO 94004
+QEVAL level-1 node shape, 3 threads: 89.6 ms best of [89.862084, 106.015667, 89.59608300000001, 92.689875, 104.70504199999999]
+QBATCH level-1 node shape, 1 claims: 0.654s wall, 1.320 core-seconds (1.320 a claim)
+QBATCH level-1 node shape, 4 claims: 2.318s wall, 4.500 core-seconds (1.125 a claim)
+          3538964008  peak memory footprint
+heavy slot done: rc 0, peak 3250 MB, 14 s
+=== 2026-11-19T23:50:56Z DONE
+=== node0 verifyonly rate 3 target/j8 (johnson build, load 11.16 17.47 24.82)
+thread 'main' (17695805) panicked at examples/recbench.rs:862:25:
+=== node0 verifyonly rate 4 target/j16 (johnson build, load 10.51 17.23 24.69)
+thread 'main' (17696736) panicked at examples/recbench.rs:862:25:
+=== node0 verifyonly rate 3 target/j8 (johnson build, load 10.07 16.03 23.86)
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+VERIFY refused: a changed carried claim word
+=== node0 verifyonly rate 4 target/j16 (johnson build, load 9.83 15.88 23.76)
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+BR-1 node proof of level 0: batched openings [(1, [0])]
+VERIFY refused: a changed carried claim word

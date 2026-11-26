@@ -1,0 +1,10 @@
+=== 2026-11-19T10:59:27Z leafbench stat (threads all); load averages: 5.36 4.98 4.48
+guard: 5.36 4.98 4.48 load before; limit 5600 MB
+STAT falcon (C8, C9 with hash-to-point, without H_sig): AND 72294 IMUL 0 BMUL 0 ZERO 18499 rows(AND+BMUL+ZERO) 90793 words: const 845 inout 8 witness 773 internal 89255
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+FRI rate 1/2: plain oracles 2 index_bits 13 queries 232; zk oracles 3 index_bits 18 queries 232; log_witness_words 17
+FRI rate 1/4: plain oracles 2 index_bits 14 queries 142; zk oracles 4 index_bits 19 queries 142; log_witness_words 17
+FRI rate 1/8: plain oracles 3 index_bits 15 queries 116; zk oracles 4 index_bits 20 queries 116; log_witness_words 17
+           757858304  maximum resident set size
+           673154056  peak memory footprint
+guard: peak 710 MB (largest single process, sampled 10/s); exit 0

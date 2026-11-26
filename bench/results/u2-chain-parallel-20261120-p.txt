@@ -1,0 +1,161 @@
+=== 2026-11-20T02:06:42Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 uplan target/u2 3 1 1 ; load averages: 11.86 11.82 10.83
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-uplan, load 12.78, free 75%
+UPLAN level-0 system, main built for 64 wiring variables: natural rows ZERO 3402027 AND 3972555 IMUL 0 BMUL 881428, private words 7586105; stated rows [4194304, 4194304, 0, 1048576], private words 7602176; wiring variables 68
+UPLAN level-0 system, main built for 68 wiring variables: natural rows ZERO 3402059 AND 3972555 IMUL 0 BMUL 881428, private words 7586105; stated rows [4194304, 4194304, 0, 1048576], private words 7602176; wiring variables 68
+UPLAN level-0 main k=1: rows AND 156525 BMUL 1857 ZERO 42845, private words 203631
+UPLAN merge main a=1: rows AND 271251 BMUL 3816 ZERO 80210, private words 361682, public words 1194 (level-0 main: 1194)
+UPLAN round 1: table 3841 of 8192 words; merge slot recorded in 2.17s wall 2.16s cpu, 7091 constants, 3250 not in the table; 4253 MB
+UPLAN round 2: table 7091 of 8192 words; merge slot recorded in 2.23s wall 2.16s cpu, 7091 constants, 0 not in the table; 4258 MB
+STAT merge residue (transcript, sumchecks, cap layers, terminal codeword): gates 2699483 AND 556740 IMUL 0 BMUL 140649 ZERO 207392 rows(AND+BMUL+ZERO) 904781 words: const 7091 inout 1471 witness 10809 internal 1043079
+STAT merge residue (transcript, sumchecks, cap layers, terminal codeword): operand terms AND 8942911 BMUL 2557946 ZERO 2904247: 14405104
+STAT merge query group (5 queries): gates 213975 AND 62140 IMUL 0 BMUL 10913 ZERO 37052 rows(AND+BMUL+ZERO) 110105 words: const 233 inout 1245 witness 1900 internal 113193
+STAT merge query group (5 queries): operand terms AND 990217 BMUL 137273 ZERO 685978: 1813468
+USLOT merge slot: 192 queries in 39 groups of 5; AND 3109248 BMUL 774154 ZERO 2734812 words 6149722 (inout 1471)
+UPLAN merge system a=1: natural rows ZERO 2815022 AND 3380499 BMUL 777970, private words 6512875; both systems: rows 2^[22, 22, 0, 20], 7602176 private words, 1194 public words, 8192 constants (7091 in use): THE SAME VERIFIER INPUTS
+SLOT with query groups written: target/u2/uslot.cs, .res.cs, .grp.cs, .lay
+UPLAN keys: level 0 65b256272f92f46ac6600eef3b6fd616820e305085204a62c577b9cdede9ce5b, merge b1557195a5d5ed67dd556553966fc42dc697f01a5251e69f0262bde7ebeea4cf; wiring variables 68; WROTE target/u2/upad.bin and target/u2/uslot.*
+FOOTPRINT at exit 0.34 GiB, largest of the process 6.68 GiB
+          7173183392  peak memory footprint
+heavy slot done: rc 0, peak 6514 MB, 18 s
+=== 2026-11-20T02:06:52Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 unode0 target/u2 3 ; load averages: 10.82 11.59 10.76
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-unode0, load 11.86, free 74%
+BATCH level-0 main witness with 4 batching sumchecks over 1 slots: 0.20s wall, 0.55 core-seconds, 2123 MB
+BUILD uniform level-0 node k=1: main rows AND 156525 BMUL 1857 ZERO 42845; whole AND 4194304 BMUL 1048576 ZERO 4194304 private words 7602176; public words 1194
+KEYS of one slot, built once per slot shape: 1.33s wall, 1.53 core-seconds, 4031 MB
+KEYS of main and the stamp of 1 copies, per node: 0.28s wall, 0.26 core-seconds, 4128 MB
+OUTER uniform level-0 k=1 setup 0.32s wall 0.31s cpu, 4458 MB
+OUTER uniform level-0 k=1 rate 1/8: prove 2.05s wall, 5.13 core-seconds, proof 647200 bytes, 1194 public words (9552 bytes); 2719 MB resident after
+WROTE target/u2/unode0.proof and .inout
+FOOTPRINT at exit 0.30 GiB, largest of the process 5.43 GiB
+          5825827520  peak memory footprint
+heavy slot done: rc 0, peak 4425 MB, 10 s
+=== 2026-11-20T02:07:00Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 ufinal target/u2 3 0 ; load averages: 11.38 11.69 10.81
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-ufinal0, load 10.82, free 70%
+FINAL shape level 0: 18021747 terms, 68 variables, 374 parts of 9 table widths, 1324 copies; 2655 MB
+FINAL level-0 root verified on the one merge shape, 3 threads, 18021747 terms in 1 shapes, flags f0 false fM false: 79.3 ms best of [91.3, 83.6, 82.1, 82.2, 79.3] = reduction 1.3 + own wiring 37.3 + opening 2.8 + keys and four leaf claims 37.8 + carried wiring claims 0.0; proof 647200 bytes, 1194 public words; 3185 MB
+FINAL REFUSED: a changed digest word, level-0 key word, merge key word, flag f0, flag fM, carried leaf claim, last claim word, proof byte; the other kind's identifier
+FOOTPRINT at exit 0.71 GiB, largest of the process 3.04 GiB
+          3266906944  peak memory footprint
+heavy slot done: rc 0, peak 2914 MB, 8 s
+=== 2026-11-20T02:07:15Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 uwit target/u2 3 1 ; load averages: 11.27 11.65 10.81
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-uwit1, load 11.38, free 70%
+UWITNESS merge slot on the level-0 proof (kind 0): 0.05s wall, 0.04 core-seconds, 4087 MB
+USLOT holds on the level-0 proof; REFUSED: the other kind, the other key, a changed carried claim, a changed key word, a changed proof byte, a changed opening byte
+FOOTPRINT at exit 0.21 GiB, largest of the process 6.41 GiB
+          6881859872  peak memory footprint
+heavy slot done: rc 0, peak 5312 MB, 15 s
+=== 2026-11-20T02:07:34Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 unode target/u2 3 1 ; load averages: 11.32 11.63 10.82
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-unode1, load 11.27, free 69%
+BATCH families built in 1.64s wall 1.64 core-seconds: terms [2882692, 328033, 995, 590567, 18021747, 0], variables [57, 29, 28, 36, 68, 68]; 4051 MB
+BATCH merge main witness (level 1) with 6 batching sumchecks over 1 slots: 1.58s wall, 3.00 core-seconds, 4084 MB
+REFUSED by main: a changed proof-count cell, a false wiring claim of the child proof, a child stating another level-0 key
+BUILD merge node level 1 a=1: main rows AND 271251 BMUL 3816 ZERO 80210; whole AND 4194304 BMUL 1048576 ZERO 4194304 private words 7602176; public words 1194; flags f0 1 fM 0
+KEYS of one slot, built once per slot shape: 0.90s wall, 1.12 core-seconds, 5927 MB
+KEYS of main and the stamp of 1 copies, per node: 0.24s wall, 0.27 core-seconds, 6039 MB
+OUTER merge level 1 a=1 setup 0.24s wall 0.23s cpu, 6071 MB
+OUTER merge level 1 a=1 rate 1/8: prove 1.86s wall, 4.71 core-seconds, proof 647296 bytes, 1194 public words (9552 bytes); 4492 MB resident after
+WROTE target/u2/ug1.proof and .inout
+FOOTPRINT at exit 1.29 GiB, largest of the process 6.67 GiB
+          7163303696  peak memory footprint
+heavy slot done: rc 0, peak 6448 MB, 19 s
+=== 2026-11-20T02:07:46Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 ufinal target/u2 3 1 ; load averages: 11.22 11.59 10.81
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-ufinal1, load 11.32, free 68%
+FINAL shape level 0: 18021747 terms, 68 variables, 374 parts of 9 table widths, 1324 copies; 4145 MB
+FINAL shape merge: 20532198 terms, 68 variables, 189 parts of 9 table widths, 569 copies; 4145 MB
+FINAL level-1 root verified on the one merge shape, 3 threads, 38553945 terms in 2 shapes, flags f0 true fM false: 123.8 ms best of [146.5, 150.2, 152.0, 133.6, 123.8] = reduction 1.3 + own wiring 41.8 + opening 2.4 + keys and four leaf claims 39.4 + carried wiring claims 38.9; proof 647296 bytes, 1194 public words; 4675 MB
+FINAL REFUSED: a changed digest word, level-0 key word, merge key word, flag f0, flag fM, carried leaf claim, last claim word, proof byte; the other kind's identifier
+FOOTPRINT at exit 0.72 GiB, largest of the process 4.87 GiB
+          5229793576  peak memory footprint
+heavy slot done: rc 0, peak 3861 MB, 12 s
+=== 2026-11-20T02:08:01Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 uwit target/u2 3 2 ; load averages: 11.14 11.55 10.81
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-uwit2, load 11.22, free 68%
+UWITNESS merge slot on the level-1 proof (kind 1): 0.05s wall, 0.04 core-seconds, 4066 MB
+USLOT holds on the level-1 proof; REFUSED: the other kind, the other key, a changed carried claim, a changed key word, a changed proof byte, a changed opening byte
+FOOTPRINT at exit 0.21 GiB, largest of the process 6.40 GiB
+          6875617592  peak memory footprint
+heavy slot done: rc 0, peak 5312 MB, 15 s
+=== 2026-11-20T02:08:26Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 unode target/u2 3 2 ; load averages: 10.88 11.45 10.80
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-unode2, load 11.14, free 69%
+BATCH families built in 3.12s wall 3.23 core-seconds: terms [2882692, 328033, 995, 590567, 18021747, 20532198], variables [57, 29, 28, 36, 68, 68]; 4601 MB
+BATCH merge main witness (level 2) with 6 batching sumchecks over 1 slots: 2.63s wall, 5.05 core-seconds, 4571 MB
+REFUSED by main: a changed proof-count cell, a false wiring claim of the child proof, a child stating another level-0 key
+BUILD merge node level 2 a=1: main rows AND 271251 BMUL 3816 ZERO 80210; whole AND 4194304 BMUL 1048576 ZERO 4194304 private words 7602176; public words 1194; flags f0 1 fM 1
+KEYS of one slot, built once per slot shape: 1.03s wall, 1.20 core-seconds, 6009 MB
+KEYS of main and the stamp of 1 copies, per node: 0.28s wall, 0.30 core-seconds, 6124 MB
+OUTER merge level 2 a=1 setup 0.23s wall 0.22s cpu, 6156 MB
+OUTER merge level 2 a=1 rate 1/8: prove 1.94s wall, 4.77 core-seconds, proof 647104 bytes, 1194 public words (9552 bytes); 4577 MB resident after
+WROTE target/u2/ug2.proof and .inout
+FOOTPRINT at exit 1.35 GiB, largest of the process 6.80 GiB
+          7300208448  peak memory footprint
+heavy slot done: rc 0, peak 5994 MB, 25 s
+=== 2026-11-20T02:08:41Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 ufinal target/u2 3 2 ; load averages: 11.13 11.48 10.82
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-ufinal2, load 10.88, free 69%
+FINAL shape level 0: 18021747 terms, 68 variables, 374 parts of 9 table widths, 1324 copies; 4144 MB
+FINAL shape merge: 20532198 terms, 68 variables, 189 parts of 9 table widths, 569 copies; 4144 MB
+FINAL level-2 root verified on the one merge shape, 3 threads, 38553945 terms in 2 shapes, flags f0 true fM true: 169.7 ms best of [189.0, 169.7, 177.7, 187.7, 188.8] = reduction 1.4 + own wiring 44.1 + opening 2.4 + keys and four leaf claims 36.8 + carried wiring claims 85.0; proof 647104 bytes, 1194 public words; 4673 MB
+FINAL REFUSED: a changed digest word, level-0 key word, merge key word, flag f0, flag fM, carried leaf claim, last claim word, proof byte; the other kind's identifier
+FOOTPRINT at exit 0.72 GiB, largest of the process 4.87 GiB
+          5225976128  peak memory footprint
+heavy slot done: rc 0, peak 3435 MB, 14 s
+=== 2026-11-20T02:08:54Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 uwit target/u2 3 3 ; load averages: 10.54 11.34 10.78
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-uwit3, load 11.13, free 69%
+UWITNESS merge slot on the level-2 proof (kind 1): 0.05s wall, 0.05 core-seconds, 5000 MB
+USLOT holds on the level-2 proof; REFUSED: the other kind, the other key, a changed carried claim, a changed key word, a changed proof byte, a changed opening byte
+FOOTPRINT at exit 0.21 GiB, largest of the process 6.34 GiB
+          6805805392  peak memory footprint
+heavy slot done: rc 0, peak 5495 MB, 13 s
+=== 2026-11-20T02:09:24Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 unode target/u2 3 3 ; load averages: 10.80 11.31 10.79
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-unode3, load 10.54, free 68%
+BATCH families built in 3.59s wall 3.75 core-seconds: terms [2882692, 328033, 995, 590567, 18021747, 20532198], variables [57, 29, 28, 36, 68, 68]; 4602 MB
+BATCH merge main witness (level 3) with 6 batching sumchecks over 1 slots: 3.51s wall, 6.22 core-seconds, 4389 MB
+REFUSED by main: a changed proof-count cell, a false wiring claim of the child proof, a child stating another level-0 key
+BUILD merge node level 3 a=1: main rows AND 271251 BMUL 3816 ZERO 80210; whole AND 4194304 BMUL 1048576 ZERO 4194304 private words 7602176; public words 1194; flags f0 1 fM 1
+KEYS of one slot, built once per slot shape: 1.06s wall, 1.23 core-seconds, 5830 MB
+KEYS of main and the stamp of 1 copies, per node: 0.25s wall, 0.27 core-seconds, 5945 MB
+OUTER merge level 3 a=1 setup 0.30s wall 0.28s cpu, 5977 MB
+OUTER merge level 3 a=1 rate 1/8: prove 2.41s wall, 5.40 core-seconds, proof 649984 bytes, 1194 public words (9552 bytes); 3883 MB resident after
+WROTE target/u2/ug3.proof and .inout
+FOOTPRINT at exit 1.35 GiB, largest of the process 6.82 GiB
+          7323670456  peak memory footprint
+heavy slot done: rc 0, peak 5886 MB, 30 s
+=== 2026-11-20T02:09:42Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 ufinal target/u2 3 3 ; load averages: 11.52 11.43 10.84
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-ufinal3, load 10.80, free 68%
+FINAL shape level 0: 18021747 terms, 68 variables, 374 parts of 9 table widths, 1324 copies; 3172 MB
+FINAL shape merge: 20532198 terms, 68 variables, 189 parts of 9 table widths, 569 copies; 3172 MB
+FINAL level-3 root verified on the one merge shape, 3 threads, 38553945 terms in 2 shapes, flags f0 true fM true: 261.8 ms best of [367.7, 274.2, 341.7, 261.8, 271.7] = reduction 2.0 + own wiring 54.1 + opening 4.6 + keys and four leaf claims 67.4 + carried wiring claims 133.7; proof 649984 bytes, 1194 public words; 3760 MB
+FINAL REFUSED: a changed digest word, level-0 key word, merge key word, flag f0, flag fM, carried leaf claim, last claim word, proof byte; the other kind's identifier
+FOOTPRINT at exit 0.72 GiB, largest of the process 4.94 GiB
+          5307634008  peak memory footprint
+heavy slot done: rc 0, peak 4714 MB, 18 s
+=== 2026-11-20T02:10:10Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 ucross target/u2 target/u1 3 3 ; load averages: 15.54 12.42 11.22
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-ucross3, load 11.52, free 67%
+UCROSS level-3: each chain's verifier accepts its own root and REFUSED the other's; merge keys b1557195a5d5ed67 and fb2e7b66c45bb631
+FOOTPRINT at exit 0.17 GiB, largest of the process 4.42 GiB
+          4745432904  peak memory footprint
+heavy slot done: rc 0, peak 3142 MB, 28 s
+DONE plan node0 final0 wit1 node1 final1 wit2 node2 final2 wit3 node3 final3 cross3 2026-11-20T02:10:10Z
+=== 2026-11-20T02:11:24Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 ufinal target/u2 3 3 ; load averages: 15.56 13.06 11.55
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-ufinal3, load 15.05, free 70%
+FINAL leaf families: terms [2882692, 328033, 995, 590567]; the leaf circuit's wiring as a shape of 2882692 terms
+FINAL shape level 0: 18021747 terms, 68 variables, 374 parts of 9 table widths, 1324 copies; 3680 MB
+FINAL shape merge: 20532198 terms, 68 variables, 189 parts of 9 table widths, 569 copies; 3680 MB
+FINAL level-3 root verified on the one merge shape, 3 threads, 38553945 terms in 2 shapes, flags f0 true fM true: 230.3 ms best of [285.0, 363.2, 358.5, 230.3, 265.7] = reduction 2.0 + own wiring 43.2 + opening 4.6 + keys and four leaf claims 37.7 + carried wiring claims 142.8; proof 649984 bytes, 1194 public words; 4209 MB
+FINAL REFUSED: a changed digest word, level-0 key word, merge key word, flag f0, flag fM, carried leaf claim, last claim word, proof byte; the other kind's identifier
+FOOTPRINT at exit 0.96 GiB, largest of the process 4.79 GiB
+          5140795712  peak memory footprint
+heavy slot done: rc 0, peak 4292 MB, 19 s
+DONE final3 2026-11-20T02:11:24Z

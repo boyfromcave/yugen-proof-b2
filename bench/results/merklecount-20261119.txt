@@ -1,0 +1,33 @@
+# examples/merklecount.rs, builds target/release/examples/merklecount-{sha,b3} (default build; --features blake3)
+# spec = <leaf bytes>:<tree depth>[:<layer depth>]; v<bytes>:<leaf bytes> = whole vector. Counts are compiled AND / BMUL constraints.
+# Validation against the leaf-verifier slot of the pin's row (recbench census 3 pub, ZKREC_TRACE_MERKLE=1):
+#   census gates, SHA-256:  709460 709460 670948 494628 270516 56260 (sum 2,911,272); BLAKE3: 294192 294192 274704 196752 99312 22704 (sum 1,181,856)
+merklecount 116 64:20 64:20 256:16 256:12 128:9 v8192:1024      [sha] AND 2847258 BMUL 333616   [b3] AND 1170400 BMUL 333616
+# Category 1, form T, zero-knowledge leaf. "as built": 32-byte salts on the two round oracles, fold trees unsalted.
+# "route S": spBCS leaves (tag byte, 64-byte salt) on the two round oracles and the four fold trees.
+184 r1/8  as built  96:20 96:21 256:18 256:15 256:12 128:10 v32768:2048      [sha] AND 5627555 BMUL 1196736   [b3] AND 2368296 BMUL 1196736
+184 r1/8  route S   144:20 144:21 336:18 336:15 336:12 208:10 v32768:2048    [sha] AND 6109567 BMUL 1196736   [b3] AND 2674472 BMUL 1196736
+107 r1/8  as built  96:20 96:21 256:18 256:15 256:12 256:9 v16384:2048       [sha] AND 3494075 BMUL 371504    [b3] AND 1474692 BMUL 371504
+107 r1/8  route S   144:20 144:21 336:18 336:15 336:12 336:9 v16384:2048     [sha] AND 3773963 BMUL 371504    [b3] AND 1652740 BMUL 371504
+168 r1/16 as built  96:21 96:22 256:19 256:16 256:13 256:10 v32768:2048      [sha] AND 5656667 BMUL 1099392   [b3] AND 2388312 BMUL 1099392
+168 r1/16 route S   144:21 144:22 336:19 336:16 336:13 336:10 v32768:2048    [sha] AND 6096727 BMUL 1099392   [b3] AND 2667864 BMUL 1099392
+80  r1/16 as built  (same specs as 168)                                      [sha] AND 2999083 BMUL 281600    [b3] AND 1270600 BMUL 281600
+80  r1/16 route S   (same specs as 168; fold arities assumed those of the 168-query shape)  [sha] AND 3208407 BMUL 281600    [b3] AND 1403720 BMUL 281600
+# 184 route S by oracle, native layer depth 8:
+#  [sha] 1138786 1208154 | 1218642 1010538 802434 517970 | vector 213043     [b3] 500152 530696 | 533272 441640 350008 227096 | vector 91608
+# Layer (cap) depth L, route S:
+184  L=5 [sha] AND 6851503 BMUL 234048   [b3] AND 3001160 BMUL 234048
+184  L=6 [sha] AND 6507679 BMUL 366528   [b3] AND 2849768 BMUL 366528
+184  L=7 [sha] AND 6236239 BMUL 640320   [b3] AND 2730248 BMUL 640320
+184  L=8 [sha] AND 6109567 BMUL 1196736  [b3] AND 2674472 BMUL 1196736   (native rule)
+107  L=5 [sha] AND 4040915 BMUL 135248   [b3] AND 1770580 BMUL 135248
+107  L=6 [sha] AND 3871247 BMUL 212288   [b3] AND 1695724 BMUL 212288
+107  L=7 [sha] AND 3773963 BMUL 371504   [b3] AND 1652740 BMUL 371504    (native rule)
+# A merge slot (verifier of a transparent node proof, no salts), ASSUMED shape 256:23 256:20 256:17 256:14 256:11 v16384:2048, 184 queries:
+node L=6 [sha] AND 5757730 BMUL 312800   [b3] AND 2396336 BMUL 312800
+node L=7 [sha] AND 5531530 BMUL 540960   [b3] AND 2296736 BMUL 540960
+node L=8 [sha] AND 5425970 BMUL 1004640
+# Shapes (leafbench shape; zk = pin's wrapper layout with W-1):
+#  Pin96 1/8: 116 q, arities [4,4,3], index bits 20; 1/16: 106 q, [4,4,3], 21
+#  Cat1 form T 1/8: 184 q, [3,3,3,2], index bits 21, input oracles log_lift 1 and 0; 1/16: 168 q, [3,3,3,3], 22
+#  Cat1Johnson form T 1/8: 107 q, [3,3,3,3], 21.  Cat1 all-256 1/8: 184 q, [3,3,3,3], 22

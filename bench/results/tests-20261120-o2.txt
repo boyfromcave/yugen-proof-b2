@@ -1,0 +1,167 @@
+=== 2026-11-20T01:23:05Z light: cargo test -j 3 --release --no-fail-fast --features cat1t,blake3 --lib --tests -- --test-threads 2 ; load averages: 5.39 8.28 9.35
+guard: 5.39 8.28 9.35 load before; limit 5800 MB
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-fd3b1bc62756d252)
+test params::tests::a_row_of_another_field_is_refused ... ok
+test params::tests::a_row_of_other_cells_or_another_salt_is_refused ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/batch.rs (target/release/deps/batch-799686a725efa7a9)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+     Running tests/bundle_statement.rs (target/release/deps/bundle_statement-bbde7f469e366910)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+     Running tests/falcon.rs (target/release/deps/falcon-a2dbb01b90e696a0)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+     Running tests/field256.rs (target/release/deps/field256-851295515aae2b9c)
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+     Running tests/formt.rs (target/release/deps/formt-38c3dd103d1cf202)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/memprof.rs (target/release/deps/memprof-3fa7e970bafd5f46)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+     Running tests/node_main.rs (target/release/deps/node_main-522b9d74a91487ef)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.93s
+     Running tests/node_mode1.rs (target/release/deps/node_mode1-3d696f463bb27201)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.05s
+     Running tests/ntt.rs (target/release/deps/ntt-a63f098b63e4afbe)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+     Running tests/opening_once.rs (target/release/deps/opening_once-d0c428af709e745c)
+test a_root_taken_from_another_proof_is_refused ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.80s
+     Running tests/query_groups.rs (target/release/deps/query_groups-699114b6b2860369)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.68s
+     Running tests/referee_conditions.rs (target/release/deps/referee_conditions-c6f44abd3a0f1114)
+test a_public_word_vector_of_another_length_is_refused ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/spbcs_vectors.rs (target/release/deps/spbcs_vectors-57ad17694b38846d)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.43s
+     Running tests/stamp.rs (target/release/deps/stamp-cbca6764a38fe37c)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-59de560dc24b8167)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.58s
+     Running tests/wallet_key.rs (target/release/deps/wallet_key-9b63f616d499f7f3)
+test a_proof_from_the_stored_key_verifies_and_wrong_keys_are_refused ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.42s
+     Running tests/wallet_mode1_mutation.rs (target/release/deps/wallet_mode1_mutation-46c09b576234cf51)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.05s
+     Running tests/wallet_mode1_vectors.rs (target/release/deps/wallet_mode1_vectors-5de75b9f714699ba)
+test negative_mode1_vectors_are_refused ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.77s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-d08178c9d4c3d482)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.35s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-c937baeb660fe8ab)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.89s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-fb7b9abc79a8a776)
+test negative_vectors_are_refused ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.00s
+     Running tests/wallet_witness_gen.rs (target/release/deps/wallet_witness_gen-93ffdf4c70f34613)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.64s
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-23424ecde3e49686)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.81s
+     Running tests/zk_recursion_leaf.rs (target/release/deps/zk_recursion_leaf-7ea1d3f22973d7a2)
+test a_zero_knowledge_leaf_proof_verifies_as_a_residue_and_query_groups ... ignored, about 4.5 GB; run under bench/guard.sh
+test the_bundle_side_circuit_accepts_a_real_zero_knowledge_leaf_proof ... ignored, about 5 GB resident; run under bench/guard.sh with ZKREC_PASSES=fusion,cse
+test result: ok. 0 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-eb605923f6ed396d)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 24.42s
+guard: peak 4276 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-20T01:28:59Z light: cargo test -j 3 --release --no-fail-fast --lib --tests -- --test-threads 2 ; load averages: 5.60 7.46 8.66
+guard: 5.60 7.46 8.66 load before; limit 5800 MB
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-9d4aa63c8f2b934e)
+test params::tests::a_row_of_another_field_is_refused ... ok
+test params::tests::a_row_of_other_cells_or_another_salt_is_refused ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/batch.rs (target/release/deps/batch-c27c77777a24065a)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+     Running tests/bundle_statement.rs (target/release/deps/bundle_statement-8b04d0157b51e7a7)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+     Running tests/falcon.rs (target/release/deps/falcon-ac6a76f56f46ed6a)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+     Running tests/field256.rs (target/release/deps/field256-867dac1ee2c9b830)
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+     Running tests/formt.rs (target/release/deps/formt-85570c0bf3e0640b)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/memprof.rs (target/release/deps/memprof-31a7b4760fddaef1)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+     Running tests/node_main.rs (target/release/deps/node_main-0e116b03707334ce)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.74s
+     Running tests/node_mode1.rs (target/release/deps/node_mode1-362fc3c74e39484c)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.98s
+     Running tests/ntt.rs (target/release/deps/ntt-e7615fefee798558)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+     Running tests/opening_once.rs (target/release/deps/opening_once-233b384234113bca)
+test a_root_taken_from_another_proof_is_refused ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.59s
+     Running tests/query_groups.rs (target/release/deps/query_groups-ddbcc0688b604306)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.14s
+     Running tests/referee_conditions.rs (target/release/deps/referee_conditions-4b46c4c36028051d)
+test a_public_word_vector_of_another_length_is_refused ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/spbcs_vectors.rs (target/release/deps/spbcs_vectors-34281409654592d6)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.50s
+     Running tests/stamp.rs (target/release/deps/stamp-d7026b350b234e70)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-cb6dca0576f61f3b)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.14s
+     Running tests/wallet_key.rs (target/release/deps/wallet_key-c4eb130fe483c3f4)
+test a_proof_from_the_stored_key_verifies_and_wrong_keys_are_refused ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.84s
+     Running tests/wallet_mode1_mutation.rs (target/release/deps/wallet_mode1_mutation-e7de615357ce0316)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.48s
+     Running tests/wallet_mode1_vectors.rs (target/release/deps/wallet_mode1_vectors-3b62a4589277b0aa)
+test negative_mode1_vectors_are_refused ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.21s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-deaa465b8ff915c2)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.68s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-bcedfa4f61f85677)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.68s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-a61c3d68b9f77039)
+test negative_vectors_are_refused ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.20s
+     Running tests/wallet_witness_gen.rs (target/release/deps/wallet_witness_gen-18741c6e2c9c7db0)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.60s
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-55f0ba170bc16439)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.97s
+     Running tests/zk_recursion_leaf.rs (target/release/deps/zk_recursion_leaf-25e9fd970a08004d)
+test a_zero_knowledge_leaf_proof_verifies_as_a_residue_and_query_groups ... ignored, about 4.5 GB; run under bench/guard.sh
+test the_bundle_side_circuit_accepts_a_real_zero_knowledge_leaf_proof ... ignored, about 5 GB resident; run under bench/guard.sh with ZKREC_PASSES=fusion,cse
+test result: ok. 0 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-bd72158fe4276333)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.17s
+guard: peak 3459 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-20T01:35:19Z UNTIMED heavy (rc 0, after 0 refusals): ../yugen-proof-b2/target/release/deps/prove_verify-8f42439fe99b00b2 --test-threads 1 ; load averages: 5.81 6.68 7.88
+heavy slot: b2-o-prove-verify-256, load 5.87, free 73%
+test keys_of_a_consumed_system_are_the_same_keys ... ok
+test test_padded_constraint_lists_produce_an_identical_proof ... ok
+test test_plain_proof_rejects_message ... ok
+test test_prove_verify_binmul_seventh_power ... ok
+test test_prove_verify_fewer_zero_than_and_constraints ... ok
+test test_prove_verify_non_power_of_two_constraint_counts ... ok
+test test_prove_verify_public_wider_than_hidden ... ok
+test test_prove_verify_rejects_violated_zero_constraint ... ok
+test test_prove_verify_sha256_preimage ... ok
+test test_prove_verify_zero_constraints ... ok
+test test_prove_verify_zero_imul_constraints ... ok
+test test_signature_of_knowledge_missing_message_fails ... ok
+test test_signature_of_knowledge_roundtrip ... ok
+test test_signature_of_knowledge_wrong_message_fails ... ok
+test test_zk_prove_verify_aggregate_public_segment_at_power_of_two ... ok
+test test_zk_prove_verify_aggregate_public_segment_over_power_of_two ... ok
+test test_zk_prove_verify_serialized ... ok
+test test_zk_prove_verify_sha256_preimage ... ok
+test the_consuming_provers_write_the_same_proof ... ok
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 37.22s
+          7331288776  peak memory footprint
+heavy slot done: rc 0, peak 6922 MB, 39 s
+=== 2026-11-20T01:35:28Z UNTIMED heavy (rc 0, after 0 refusals): target/release/deps/zk_recursion_leaf-25e9fd970a08004d --test-threads 1 --include-ignored ; load averages: 5.70 6.63 7.84
+heavy slot: b2-o-c1-zk_recursion_leaf, load 5.81, free 73%
+test a_zero_knowledge_leaf_proof_verifies_as_a_residue_and_query_groups ... ok
+test the_bundle_side_circuit_accepts_a_real_zero_knowledge_leaf_proof ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.09s
+          4209103000  peak memory footprint
+heavy slot done: rc 0, peak 3712 MB, 9 s
+=== 2026-11-20T01:35:43Z UNTIMED heavy (rc 0, after 0 refusals): target/release/deps/zk_statistics-bd72158fe4276333 --test-threads 1 --include-ignored ; load averages: 5.69 6.58 7.80
+heavy slot: b2-o-c1-zk_statistics, load 5.70, free 72%
+test proof_bits_do_not_depend_on_the_witness ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.43s
+           719455168  peak memory footprint
+heavy slot done: rc 0, peak 669 MB, 15 s
+=== zk_pad_rank runs in the light steps since 2026-11-20 (one codeword at a time)
+ALLDONE own-c1 own heavy 2026-11-20T01:35:43Z

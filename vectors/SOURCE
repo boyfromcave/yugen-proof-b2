@@ -1,0 +1,6 @@
+yugen-spec commit 01058da (specification 0.3.2): vectors/statement.json, prechecks.json, falcon_coverage.json, falcon.json, bundle.json
+copied with `git show 01058da:vectors/<file>`. Leaf constraints C0 to C11 are those of 0.2.2 (CHANGELOG 0.3, 0.3.1, 0.3.2: no change in either circuit).
+H_leaf-pi and BC-1 are those of 0.3. H_bundle-node, BC-2 to BC-5 are those of 0.3.2 (SPEC-109): the 72-byte body with the proof-count cell.
+yugen-spec tag spec-0.4.9 (30740bf): vectors/bundle.json copied to vectors/0.4.9/ byte for byte (SPEC-201, 4/4/5, tree-shape vectors).
+yugen-spec tag spec-0.5.0 (62fab6c): vectors/bundle.json, bundle_rules.json copied to vectors/0.5.0/ byte for byte (SPEC-202..206).
+yugen-spec tag spec-0.5.1 (d25a89c): vectors/bundle.json, bundle_rules.json, hash.json copied to vectors/0.5.1/ byte for byte (SPEC-207..213: a record per proof, the payee table, node-recs).

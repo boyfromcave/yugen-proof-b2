@@ -1,0 +1,30 @@
+[package]
+name = "binius-transcript"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+auto_impl.workspace = true
+binius-field = { path = "../field" }
+binius-utils = { path = "../utils" }
+bytes.workspace = true
+digest.workspace = true
+sha2.workspace = true
+shake = "0.1"
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+rand.workspace = true
+
+[features]
+# Yugen local change (VENDOR.md change 31): the spBCS stream is counter-mode SHA-256 in place of
+# SHAKE256 (`fiat_shamir::spbcs::StreamKind::of_build`).
+stream-sha256-ctr = []
+# Yugen local change (VENDOR.md change 48): the programmed challenger of the simulator tests
+# SB-1 and SB-2 (`fiat_shamir::programmed`). Test-only; no production build enables it.
+programmed-transcript = []

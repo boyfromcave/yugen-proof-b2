@@ -1,0 +1,57 @@
+=== 2026-11-20T05:26:51Z leafbench prove 3 zk 3 (threads 4); load averages: 7.22 9.88 12.31
+guard: 7.22 9.88 12.31 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+WRAPPER derive_public false: mul constraints 4194304 (log 22), public 2^11 (constants 383, inout 1077, derived 0), precommit 503 (2^10), private 3533465 (2^22)
+guard: KILLED at 5794 MB (limit 5600 MB)
+=== 2026-11-20T05:26:55Z leafbench prove 3 zk 3 (threads 4); load averages: 7.28 9.85 12.28
+guard: 7.28 9.85 12.28 load before; limit 5600 MB
+STAT wallet/mode0/0.4: AND 137134 IMUL 0 BMUL 0 ZERO 18704 rows(AND+BMUL+ZERO) 155838 words: const 878 inout 44 witness 1821 internal 153291
+WRAPPER derive_public false: mul constraints 4194304 (log 22), public 2^11 (constants 383, inout 1089, derived 0), precommit 508 (2^10), private 3533474 (2^22)
+guard: KILLED at 5852 MB (limit 5600 MB)
+ALLDONE 2026-11-20T05:26:59Z
+=== 2026-11-20T05:27:54Z TIMED heavy statement 0.3 (rc 137): load averages: 6.17 9.07 11.83
+heavy slot: b2-r-leaf0.3, load 5.83, free 69%
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+KILLED: 13312 MB over 12288 MB
+=== 2026-11-20T05:28:04Z TIMED heavy statement 0.4 (rc 137): load averages: 6.36 9.01 11.78
+heavy slot: b2-r-leaf0.4, load 6.17, free 68%
+STAT wallet/mode0/0.4: AND 137134 IMUL 0 BMUL 0 ZERO 18704 rows(AND+BMUL+ZERO) 155838 words: const 878 inout 44 witness 1821 internal 153291
+KILLED: 13312 MB over 12288 MB
+ALLDONE heavy 2026-11-20T05:28:04Z
+=== 2026-11-20T05:28:34Z TIMED heavy statement 0.3 (rc 0): load averages: 6.08 8.68 11.56
+heavy slot: b2-r-leaf0.3, load 6.08, free 73%
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+SETUP build 0.224s fill 0.007s setup 0.274s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 17 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 8 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 38 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 19 elements, 192 indices
+ROW Cat1 queries 192 field 256 bits; verifier sampled 175 field elements and 192 query indices
+PROVE rate 1/8 zk threads 4: prove median 0.504s (first 0.545s, min 0.477s) verify median 73.35ms proof 761424 B rss-end 754 MB
+          1353614752  peak memory footprint
+heavy slot done: rc 0, peak 1158 MB, 4 s
+=== 2026-11-20T05:28:38Z TIMED heavy statement 0.4 (rc 0): load averages: 6.07 8.63 11.53
+heavy slot: b2-r-leaf0.4, load 6.08, free 73%
+STAT wallet/mode0/0.4: AND 137134 IMUL 0 BMUL 0 ZERO 18704 rows(AND+BMUL+ZERO) 155838 words: const 878 inout 44 witness 1821 internal 153291
+SETUP build 0.282s fill 0.009s setup 0.328s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 35 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 59 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 17 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 8 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 38 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 19 elements, 192 indices
+ROW Cat1 queries 192 field 256 bits; verifier sampled 178 field elements and 192 query indices
+PROVE rate 1/8 zk threads 4: prove median 0.485s (first 0.535s, min 0.468s) verify median 83.36ms proof 763120 B rss-end 780 MB
+          1449739752  peak memory footprint
+heavy slot done: rc 0, peak 1035 MB, 4 s
+ALLDONE heavy2 2026-11-20T05:28:38Z

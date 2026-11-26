@@ -1,0 +1,226 @@
+=== 2026-11-19T21:39:09Z TIMED leaf-t1 (rc 0, after 0 refusals):RAYON_NUM_THREADS=1 target/release/examples/leafbench prove 3 zkpub 5 ; load averages: 7.17 10.58 13.21
+heavy slot: leaf-t1, load 7.62, free 79%
+SETUP build 0.210s fill 0.006s setup 0.271s
+PROVE rate 1/8 zk threads 1: prove median 0.777s (first 0.803s, min 0.763s) verify median 66.57ms proof 648096 B rss-end 1233 MB
+        5.12 real         4.54 user         0.13 sys
+          1293795328  maximum resident set size
+          1233782128  peak memory footprint
+heavy slot done: rc 0, peak 1177 MB, 6 s
+=== 2026-11-19T21:39:13Z TIMED leaf-t4 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 target/release/examples/leafbench prove 3 zkpub 5 ; load averages: 7.08 10.50 13.17
+heavy slot: leaf-t4, load 7.17, free 79%
+SETUP build 0.204s fill 0.006s setup 0.270s
+PROVE rate 1/8 zk threads 4: prove median 0.381s (first 0.381s, min 0.321s) verify median 80.30ms proof 644736 B rss-end 1236 MB
+        2.80 real         5.20 user         0.21 sys
+          1296187392  maximum resident set size
+          1236092248  peak memory footprint
+heavy slot done: rc 0, peak 988 MB, 4 s
+=== 2026-11-19T21:39:17Z TIMED leaf-t10 (rc 0, after 0 refusals):RAYON_NUM_THREADS=10 target/release/examples/leafbench prove 3 zkpub 5 ; load averages: 8.43 10.73 13.23
+heavy slot: leaf-t10, load 7.08, free 79%
+SETUP build 0.238s fill 0.008s setup 0.298s
+PROVE rate 1/8 zk threads 10: prove median 0.307s (first 0.384s, min 0.296s) verify median 73.86ms proof 649824 B rss-end 1238 MB
+        2.57 real         6.35 user         0.49 sys
+          1298350080  maximum resident set size
+          1235567960  peak memory footprint
+heavy slot done: rc 0, peak 0 MB, 3 s
+=== 2026-11-19T21:40:02Z TIMED slot-t1 (rc 0, after 1 refusals):RAYON_NUM_THREADS=1 CSBENCH_SPANS=1 CSBENCH_DIRECT=1 target/release/examples/csbench target/c1/slot.cs target/c1/slot-0.wit 3 ; load averages: 7.45 10.14 12.89
+heavy slot: slot-t1, load 7.64, free 79%
+CS AND 3116286 BMUL 938473 IMUL 0 ZERO (padded) 2097152; 2002 MB after load
+SETUP 1.02s wall 1.00s cpu, 4139 MB
+PROVE Cat1 field 256 bits, rate 1/8, 184 queries, threads 1: 3.61s wall, 3.50 core-seconds, proof 579104 bytes, 6701 MB resident after
+SPAN   [phase] Verify BinMul Reduction: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN   [phase] Verify BitAnd Reduction: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN   [phase] Verify Shift Reduction: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN   [phase] Verify Public Input: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN   [phase] Verify PCS Opening: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN Verify: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN   count_references: calls 1, wall 0.165 s, cpu 0.162 s
+SPAN   scatter_references: calls 1, wall 0.212 s, cpu 0.203 s
+SPAN   build_key_segment: calls 2, wall 0.440 s, cpu 0.426 s
+SPAN build_key_collection: calls 1, wall 0.822 s, cpu 0.796 s
+SPAN   Prepare witness: calls 1, wall 0.007 s, cpu 0.007 s
+SPAN       Reed-Solomon encode: calls 1, wall 1.027 s, cpu 0.998 s
+SPAN     Reed–Solomon Encode: calls 1, wall 1.027 s, cpu 0.998 s
+SPAN       hash_leaves: calls 6, wall 0.389 s, cpu 0.378 s
+SPAN     Merkle commit: calls 1, wall 0.433 s, cpu 0.424 s
+SPAN   Commit witness: calls 1, wall 1.468 s, cpu 1.431 s
+SPAN     Assemble columns: calls 2, wall 0.155 s, cpu 0.149 s
+SPAN   [phase] BinMul check: calls 1, wall 0.134 s, cpu 0.132 s
+SPAN       Compute univariate LDE table: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN     Compute univariate round message: calls 1, wall 0.064 s, cpu 0.062 s
+SPAN     Fold univariate round: calls 1, wall 0.039 s, cpu 0.038 s
+SPAN     BitAnd batched sumcheck: calls 1, wall 0.127 s, cpu 0.127 s
+SPAN   [phase] BitAnd check: calls 1, wall 0.320 s, cpu 0.312 s
+SPAN     Expand tensor queries: calls 1, wall 0.017 s, cpu 0.017 s
+SPAN       build_g: calls 2, wall 0.813 s, cpu 0.795 s
+SPAN         shift_operator_table: calls 2, wall 0.000 s, cpu 0.000 s
+SPAN       run_sumcheck: calls 2, wall 0.182 s, cpu 0.179 s
+SPAN     prover_phase_1: calls 1, wall 0.816 s, cpu 0.798 s
+SPAN       build_monster_segments: calls 1, wall 0.171 s, cpu 0.161 s
+SPAN     prove_phase_2: calls 1, wall 0.381 s, cpu 0.367 s
+SPAN   [phase] Shift Reduction: calls 1, wall 1.216 s, cpu 1.184 s
+SPAN   Expand evaluation suffix query: calls 2, wall 0.000 s, cpu 0.000 s
+SPAN   Compute ring-switching partial evaluations: calls 2, wall 0.155 s, cpu 0.150 s
+SPAN   Compute ring-switching equality indicator: calls 2, wall 0.094 s, cpu 0.089 s
+SPAN   [phase] PCS Opening: calls 1, wall 0.248 s, cpu 0.239 s
+SPAN       Merkle Tree: calls 5, wall 0.043 s, cpu 0.040 s
+SPAN     FRI Initial Fold: calls 1, wall 0.127 s, cpu 0.124 s
+SPAN         fold_codeword: calls 4, wall 0.021 s, cpu 0.020 s
+SPAN       FRI Fold: calls 4, wall 0.021 s, cpu 0.020 s
+SPAN     FRI Round Fold: calls 4, wall 0.028 s, cpu 0.025 s
+SPAN     fri::FRIFolder::finalize: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN     fri::FRIQueryProver::prove_queries: calls 1, wall 0.001 s, cpu 0.001 s
+SPAN   Basefold sumcheck ZK (batched): calls 1, wall 0.201 s, cpu 0.193 s
+SPAN Prove: calls 1, wall 3.604 s, cpu 3.506 s
+FOOTPRINT after the proof 6.55 GiB, largest so far 6.65 GiB
+VERIFY whole 469.7 ms = reduction 0.9 + wiring evaluation 466.1 (85463713 terms) + opening 2.6 (best of 5; all: [478.7, 469.7, 502.5, 471.5, 471.7])
+       13.43 real        11.20 user         0.93 sys
+          7142014976  maximum resident set size
+          7143151064  peak memory footprint
+heavy slot done: rc 0, peak 6649 MB, 15 s
+=== 2026-11-19T21:40:09Z TIMED slot-t4 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 CSBENCH_SPANS=1 CSBENCH_DIRECT=1 target/release/examples/csbench target/c1/slot.cs target/c1/slot-0.wit 3 ; load averages: 8.14 10.20 12.88
+heavy slot: slot-t4, load 7.45, free 79%
+CS AND 3116286 BMUL 938473 IMUL 0 ZERO (padded) 2097152; 2002 MB after load
+SETUP 0.78s wall 1.04s cpu, 4142 MB
+PROVE Cat1 field 256 bits, rate 1/8, 184 queries, threads 4: 1.26s wall, 4.49 core-seconds, proof 579104 bytes, 6708 MB resident after
+SPAN   [phase] Verify BinMul Reduction: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN   [phase] Verify BitAnd Reduction: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN   [phase] Verify Shift Reduction: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN   [phase] Verify Public Input: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN   [phase] Verify PCS Opening: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN Verify: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN   count_references: calls 1, wall 0.167 s, cpu 0.163 s
+SPAN   scatter_references: calls 1, wall 0.222 s, cpu 0.210 s
+SPAN   build_key_segment: calls 2, wall 0.175 s, cpu 0.455 s
+SPAN build_key_collection: calls 1, wall 0.571 s, cpu 0.836 s
+SPAN   Prepare witness: calls 1, wall 0.008 s, cpu 0.022 s
+SPAN       Reed-Solomon encode: calls 1, wall 0.354 s, cpu 1.250 s
+SPAN     Reed–Solomon Encode: calls 1, wall 0.354 s, cpu 1.250 s
+SPAN       hash_leaves: calls 6, wall 0.138 s, cpu 0.526 s
+SPAN     Merkle commit: calls 1, wall 0.150 s, cpu 0.570 s
+SPAN   Commit witness: calls 1, wall 0.511 s, cpu 1.847 s
+SPAN     Assemble columns: calls 2, wall 0.056 s, cpu 0.217 s
+SPAN   [phase] BinMul check: calls 1, wall 0.056 s, cpu 0.194 s
+SPAN       Compute univariate LDE table: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN     Compute univariate round message: calls 1, wall 0.021 s, cpu 0.085 s
+SPAN     Fold univariate round: calls 1, wall 0.020 s, cpu 0.060 s
+SPAN     BitAnd batched sumcheck: calls 1, wall 0.053 s, cpu 0.185 s
+SPAN   [phase] BitAnd check: calls 1, wall 0.125 s, cpu 0.449 s
+SPAN     Expand tensor queries: calls 1, wall 0.006 s, cpu 0.025 s
+SPAN       build_g: calls 2, wall 0.256 s, cpu 0.928 s
+SPAN         shift_operator_table: calls 2, wall 0.000 s, cpu 0.000 s
+SPAN       run_sumcheck: calls 2, wall 0.067 s, cpu 0.230 s
+SPAN     prover_phase_1: calls 1, wall 0.260 s, cpu 0.931 s
+SPAN       build_monster_segments: calls 1, wall 0.063 s, cpu 0.204 s
+SPAN     prove_phase_2: calls 1, wall 0.147 s, cpu 0.473 s
+SPAN   [phase] Shift Reduction: calls 1, wall 0.414 s, cpu 1.430 s
+SPAN   Expand evaluation suffix query: calls 2, wall 0.000 s, cpu 0.000 s
+SPAN   Compute ring-switching partial evaluations: calls 2, wall 0.048 s, cpu 0.183 s
+SPAN   Compute ring-switching equality indicator: calls 2, wall 0.027 s, cpu 0.104 s
+SPAN   [phase] PCS Opening: calls 1, wall 0.075 s, cpu 0.286 s
+SPAN       Merkle Tree: calls 5, wall 0.015 s, cpu 0.061 s
+SPAN     FRI Initial Fold: calls 1, wall 0.038 s, cpu 0.151 s
+SPAN         fold_codeword: calls 4, wall 0.006 s, cpu 0.023 s
+SPAN       FRI Fold: calls 4, wall 0.006 s, cpu 0.023 s
+SPAN     FRI Round Fold: calls 4, wall 0.010 s, cpu 0.039 s
+SPAN     fri::FRIFolder::finalize: calls 1, wall 0.000 s, cpu 0.000 s
+SPAN     fri::FRIQueryProver::prove_queries: calls 1, wall 0.001 s, cpu 0.001 s
+SPAN   Basefold sumcheck ZK (batched): calls 1, wall 0.066 s, cpu 0.249 s
+SPAN Prove: calls 1, wall 1.259 s, cpu 4.490 s
+FOOTPRINT after the proof 6.55 GiB, largest so far 6.66 GiB
+VERIFY whole 138.0 ms = reduction 1.0 + wiring evaluation 134.3 (85463713 terms) + opening 2.7 (best of 5; all: [151.3, 138.0, 150.7, 177.4, 162.0])
+        6.35 real        13.00 user         0.93 sys
+          7148699648  maximum resident set size
+          7149786608  peak memory footprint
+heavy slot done: rc 0, peak 6076 MB, 7 s
+=== 2026-11-19T21:42:47Z TIMED node0-1 (rc 0, after 5 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_ONCE=1 target/release/examples/recbench node0 1 target/c1 3 2 ; load averages: 7.44 9.26 12.05
+heavy slot: node0-1, load 7.66, free 79%
+BATCH families of the leaf key built in 0.46s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+BUILD node0 k=1: 0.85s, 3485 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 3383503 BMUL 940338 ZERO 1699644; public words 632
+BATCH main witness with the four batching sumchecks over 1 slots: 0.12s wall, 0.45 core-seconds, 1538 MB
+BATCH the four carried claims hold; checked natively in 29.2 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.74s wall 1.05s cpu, 2331 MB
+OUTER node0 k=1 rate 1/8: prove 1.20s wall, 4.42 core-seconds, proof 579328 bytes, 632 public words (5056 bytes); 210 MB resident after
+FOOTPRINT at exit 0.04 GiB, largest of the process 3.42 GiB
+        5.53 real         8.52 user         0.94 sys
+          3788636160  maximum resident set size
+          3668233384  peak memory footprint
+heavy slot done: rc 0, peak 2394 MB, 8 s
+=== 2026-11-19T21:43:18Z TIMED lnode1 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_ONCE=1 target/release/examples/recbench lnode 1 target/c1 3 1 1 ; load averages: 7.05 8.98 11.85
+heavy slot: lnode1, load 7.44, free 79%
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519], variables [57, 29, 28, 36, 68]; 3251 MB
+BUILD level-1 node a=1: 4328 MB; main circuit rows AND 393007 BMUL 2693 ZERO 94405; whole AND 3248648 BMUL 877113 ZERO 1536579; public words 908
+BATCH main witness with 5 batching sumchecks over 1 slots: 5.29s wall, 20.77 core-seconds, 4380 MB
+OUTER level-1 setup 0.75s wall 1.02s cpu, 3743 MB
+OUTER level-1 a=1 rate 1/8: prove 1.40s wall, 4.82 core-seconds, proof 581888 bytes, 908 public words (7264 bytes); 2400 MB resident after
+WROTE target/c1/g1.proof and .inout; verify with `recbench lverify`
+FOOTPRINT at exit 1.19 GiB, largest of the process 4.22 GiB
+       30.75 real        94.43 user         1.70 sys
+          5683068928  maximum resident set size
+          4533129704  peak memory footprint
+heavy slot done: rc 0, peak 4296 MB, 31 s
+=== 2026-11-19T21:44:13Z TIMED lnode2 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_ONCE=1 target/release/examples/recbench lnode 2 target/c1 3 1 1 1 ; load averages: 6.97 8.60 11.52
+heavy slot: lnode2, load 7.05, free 79%
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519, 87462937], variables [57, 29, 28, 36, 68, 68]; 4708 MB
+BUILD level-2 node a=1: 5375 MB; main circuit rows AND 513446 BMUL 3509 ZERO 123454; whole AND 3394855 BMUL 881507 ZERO 1574496; public words 1184
+BATCH main witness with 6 batching sumchecks over 1 slots: 10.31s wall, 40.51 core-seconds, 5839 MB
+OUTER level-2 setup 0.77s wall 1.06s cpu, 3880 MB
+OUTER level-2 a=1 rate 1/8: prove 1.56s wall, 5.04 core-seconds, proof 582112 bytes, 1184 public words (9472 bytes); 2493 MB resident after
+WROTE target/c1/g2.proof and .inout; verify with `recbench lverify`
+FOOTPRINT at exit 0.04 GiB, largest of the process 5.17 GiB
+       54.74 real       175.45 user         2.80 sys
+          6222544896  maximum resident set size
+          5550347232  peak memory footprint
+heavy slot done: rc 0, peak 5204 MB, 55 s
+=== 2026-11-19T21:45:37Z TIMED lnode3 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_ONCE=1 target/release/examples/recbench lnode 3 target/c1 3 1 1 1 1 ; load averages: 8.04 8.45 11.18
+heavy slot: lnode3, load 6.97, free 77%
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519, 87462937, 90497437], variables [57, 29, 28, 36, 68, 68, 68]; 4410 MB
+BUILD level-3 node a=1: 4752 MB; main circuit rows AND 634249 BMUL 4325 ZERO 152623; whole AND 3529502 BMUL 882329 ZERO 1608487; public words 1460
+BATCH main witness with 7 batching sumchecks over 1 slots: 15.04s wall, 59.26 core-seconds, 7366 MB
+OUTER level-3 setup 0.83s wall 1.12s cpu, 4037 MB
+OUTER level-3 a=1 rate 1/8: prove 1.48s wall, 4.86 core-seconds, proof 580320 bytes, 1460 public words (11680 bytes); 2606 MB resident after
+WROTE target/c1/g3.proof and .inout; verify with `recbench lverify`
+FOOTPRINT at exit 0.15 GiB, largest of the process 6.76 GiB
+       83.45 real       266.25 user         4.04 sys
+          7827718144  maximum resident set size
+          7254038768  peak memory footprint
+heavy slot done: rc 0, peak 6827 MB, 84 s
+=== 2026-11-19T21:46:17Z TIMED node0-2 (rc 0, after 1 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_ONCE=1 target/release/examples/recbench node0 2 target/c1 3 2 ; load averages: 6.12 7.87 10.84
+heavy slot: node0-2, load 5.94, free 77%
+BATCH families of the leaf key built in 0.46s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+BUILD node0 k=2: 1.06s, 4652 MB; main circuit rows AND 292762 BMUL 2526 ZERO 71259; whole AND 7603352 BMUL 1989575 ZERO 3805100; public words 632
+BATCH main witness with the four batching sumchecks over 2 slots: 0.20s wall, 0.73 core-seconds, 2757 MB
+BATCH the four carried claims hold; checked natively in 26.7 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 1.47s wall 2.07s cpu, 4542 MB
+OUTER node0 k=2 rate 1/8: prove 2.42s wall, 9.03 core-seconds, proof 629824 bytes, 632 public words (5056 bytes); 273 MB resident after
+FOOTPRINT at exit 0.04 GiB, largest of the process 6.75 GiB
+        8.39 real        14.35 user         1.64 sys
+          7362576384  maximum resident set size
+          7243404952  peak memory footprint
+heavy slot done: rc 0, peak 4932 MB, 10 s
+=== 2026-11-19T21:46:30Z TIMED node0-3 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_ONCE=1 target/release/examples/recbench node0 3 target/c1 3 2 ; load averages: 5.63 7.68 10.72
+heavy slot: node0-3, load 6.12, free 78%
+BATCH families of the leaf key built in 0.46s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+BUILD node0 k=3: 1.31s, 5815 MB; main circuit rows AND 317935 BMUL 3203 ZERO 79517; whole AND 11822829 BMUL 3038828 ZERO 5910510; public words 632
+BATCH main witness with the four batching sumchecks over 3 slots: 0.24s wall, 0.89 core-seconds, 3925 MB
+BATCH the four carried claims hold; checked natively in 32.6 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 2.79s wall 3.97s cpu, 4441 MB
+OUTER node0 k=3 rate 1/8: prove 5.17s wall, 17.53 core-seconds, proof 678432 bytes, 632 public words (5056 bytes); 214 MB resident after
+FOOTPRINT at exit 0.04 GiB, largest of the process 11.19 GiB
+       11.96 real        22.87 user         4.08 sys
+          9956327424  maximum resident set size
+         12012528640  peak memory footprint
+heavy slot done: rc 0, peak 9549 MB, 13 s
+=== 2026-11-19T21:46:43Z TIMED node0-4-r4 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=build target/release/examples/recbench node0 4 target/c1r2 2 2 ; load averages: 5.77 7.64 10.67
+heavy slot: node0-4-r4, load 5.63, free 71%
+BATCH families of the leaf key built in 0.43s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+BUILD node0 k=4: 1.52s, 6990 MB; main circuit rows AND 344076 BMUL 3880 ZERO 87837; whole AND 16043274 BMUL 4088081 ZERO 8015982; public words 632
+BATCH main witness with the four batching sumchecks over 4 slots: 0.31s wall, 1.17 core-seconds, 5105 MB
+BATCH the four carried claims hold; checked natively in 28.7 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.86s wall 0.85s cpu, 5035 MB
+OUTER node0 k=4 rate 1/4: prove 6.56s wall, 18.66 core-seconds, proof 744800 bytes, 632 public words (5056 bytes); 283 MB resident after
+FOOTPRINT at exit 0.05 GiB, largest of the process 9.88 GiB
+       12.22 real        22.39 user         3.24 sys
+          9670311936  maximum resident set size
+         10612269072  peak memory footprint
+heavy slot done: rc 0, peak 8071 MB, 13 s
+ALLDONE 2026-11-19T21:46:43Z

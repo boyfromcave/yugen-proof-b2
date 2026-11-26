@@ -1,0 +1,58 @@
+== vendored lib tests  3:30  up 2 days,  5:30, 9 users, load averages: 4.28 6.47 6.23
+guard: 4.28 6.47 6.23 load before; limit 5400 MB
+test result: ok. 23 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 65 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 118 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+test result: ok. 92 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.92s
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.50s
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 33 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+guard: peak 1308 MB (largest single process, sampled 10/s); exit 0
+== recursion integration tests  3:33  up 2 days,  5:33, 9 users, load averages: 7.87 8.04 6.97
+guard: 7.87 8.04 6.97 load before; limit 5400 MB
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_recursion-6c1ec2d4bfc44ce6)
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.86s
+     Running tests/basefold_opening.rs (../yugen-proof-b2/target/release/deps/basefold_opening-35e4b6e81e3fdbd8)
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.06s
+     Running tests/channel_builds.rs (../yugen-proof-b2/target/release/deps/channel_builds-bb2204f4915cbcea)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/claim_fold_in_circuit.rs (../yugen-proof-b2/target/release/deps/claim_fold_in_circuit-d6840d2df6fcf549)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/fri_profile.rs (../yugen-proof-b2/target/release/deps/fri_profile-a11b99d486c7f346)
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 12.26s
+     Running tests/recursion_end_to_end.rs (../yugen-proof-b2/target/release/deps/recursion_end_to_end-750c18dcfd9bfdd9)
+test result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 15.34s
+     Running tests/zk_recursion.rs (../yugen-proof-b2/target/release/deps/zk_recursion-ed5479ef61c531f2)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.20s
+guard: peak 4451 MB (largest single process, sampled 10/s); exit 0
+== repository tests  3:36  up 2 days,  5:37, 9 users, load averages: 6.86 10.21 8.37
+guard: 6.86 10.21 8.37 load before; limit 5400 MB
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-840cde2ab8dee794)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/falcon.rs (target/release/deps/falcon-f967cbc5c2e21bb4)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+     Running tests/ntt.rs (target/release/deps/ntt-a43d96271c102edd)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-5a6506af234628c3)
+test a_proof_is_bound_to_every_public_word_and_to_its_bytes ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.67s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-3de7e814a2da7ebb)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.09s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-6bd53f61012bb132)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.99s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-f3eb76cf3e2f4210)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.10s
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-10cc977e0d8688ee)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.69s
+     Running tests/zk_recursion_leaf.rs (target/release/deps/zk_recursion_leaf-9fd4b477a8c20f4c)
+test the_bundle_side_circuit_accepts_a_real_zero_knowledge_leaf_proof ... ignored, about 5 GB resident; run under bench/guard.sh with ZKREC_PASSES=fusion,cse
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-c6ae8ca5391e87ab)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.37s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+guard: peak 5128 MB (largest single process, sampled 10/s); exit 0
+finished

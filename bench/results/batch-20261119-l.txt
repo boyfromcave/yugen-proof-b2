@@ -1,0 +1,951 @@
+=== 2026-11-19T21:58:48Z TIMED old-lnode1 (rc 0, after 1 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 RECBENCH_BATCH_OLD=1 target/release/examples/recbench lnode 1 target/c1 3 1 1 ; load averages: 7.37 6.58 8.38
+heavy slot: old-lnode1, load 7.81, free 79%
+BATCHPROF level 0: slot system read and main built 2.75 s wall, 2.54 core-seconds; family built 0.91 s wall, 0.84 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519], variables [57, 29, 28, 36, 68]; 3048 MB
+BUILD level-1 node a=1: 4009 MB; main circuit rows AND 393007 BMUL 2693 ZERO 94405; whole AND 3248648 BMUL 877113 ZERO 1536579; public words 908
+BATCH main witness with 5 batching sumchecks over 1 slots: 5.91s wall, 23.09 core-seconds, 4358 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.022 s wall, 0.080 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.019 s wall, 0.077 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.017 s wall, 0.066 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.017 s wall, 0.068 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.018 s wall, 0.071 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.027 s wall, 0.109 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.002 s wall, 0.005 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.002 s wall, 0.005 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.002 s wall, 0.008 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.003 s wall, 0.012 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.003 s wall, 0.009 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.003 s wall, 0.010 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.003 s wall, 0.011 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 0: 0.855 s wall, 3.214 core-seconds
+BATCHPROF n=68 terms=93391519: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 1: 0.761 s wall, 2.986 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 2: 0.699 s wall, 2.748 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 3: 0.711 s wall, 2.802 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 4: 0.754 s wall, 2.944 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 5: 0.767 s wall, 3.031 core-seconds
+BATCHPROF n=68 terms=93391519: final evaluation: 1.211 s wall, 4.821 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 5.901 s wall, 23.088 core-seconds
+BATCHPROF main: witness population: 0.005 s wall, 0.005 core-seconds
+FOOTPRINT at exit 0.29 GiB, largest of the process 3.75 GiB
+       14.99 real        28.99 user         1.78 sys
+          4569874432  maximum resident set size
+          4022750496  peak memory footprint
+heavy slot done: rc 0, peak 3583 MB, 16 s
+=== 2026-11-19T21:59:12Z TIMED old-lnode2 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 RECBENCH_BATCH_OLD=1 target/release/examples/recbench lnode 2 target/c1 3 1 1 1 ; load averages: 7.36 6.63 8.34
+heavy slot: old-lnode2, load 7.37, free 73%
+BATCHPROF level 0: slot system read and main built 2.94 s wall, 2.43 core-seconds; family built 0.56 s wall, 0.56 core-seconds
+BATCHPROF level 1: slot system read and main built 2.47 s wall, 2.47 core-seconds; family built 0.56 s wall, 0.56 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519, 87462937], variables [57, 29, 28, 36, 68, 68]; 4708 MB
+BUILD level-2 node a=1: 5771 MB; main circuit rows AND 513446 BMUL 3509 ZERO 123454; whole AND 3394855 BMUL 881507 ZERO 1574496; public words 1184
+BATCH main witness with 6 batching sumchecks over 1 slots: 10.91s wall, 42.87 core-seconds, 5852 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.024 s wall, 0.080 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.031 s wall, 0.081 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.019 s wall, 0.076 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.018 s wall, 0.070 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.025 s wall, 0.099 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.033 s wall, 0.131 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.003 s wall, 0.008 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.002 s wall, 0.008 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.002 s wall, 0.009 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.004 s wall, 0.014 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.004 s wall, 0.013 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.005 s wall, 0.013 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.006 s wall, 0.020 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 0: 0.827 s wall, 3.170 core-seconds
+BATCHPROF n=68 terms=93391519: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 1: 0.733 s wall, 2.898 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 2: 0.743 s wall, 2.928 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 3: 0.693 s wall, 2.741 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 4: 0.722 s wall, 2.869 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 5: 0.802 s wall, 3.186 core-seconds
+BATCHPROF n=68 terms=93391519: final evaluation: 1.181 s wall, 4.645 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 0: 0.794 s wall, 3.107 core-seconds
+BATCHPROF n=68 terms=87462937: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 1: 0.607 s wall, 2.387 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 2: 0.607 s wall, 2.416 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 3: 0.648 s wall, 2.568 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 4: 0.618 s wall, 2.437 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 5: 0.667 s wall, 2.646 core-seconds
+BATCHPROF n=68 terms=87462937: final evaluation: 1.078 s wall, 4.227 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 10.901 s wall, 42.859 core-seconds
+BATCHPROF main: witness population: 0.006 s wall, 0.006 core-seconds
+FOOTPRINT at exit 0.02 GiB, largest of the process 4.72 GiB
+       23.19 real        51.81 user         2.05 sys
+          6137315328  maximum resident set size
+          5068493720  peak memory footprint
+heavy slot done: rc 0, peak 4827 MB, 24 s
+=== 2026-11-19T21:59:44Z TIMED old-lnode3 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 RECBENCH_BATCH_OLD=1 target/release/examples/recbench lnode 3 target/c1 3 1 1 1 1 ; load averages: 6.92 6.58 8.27
+heavy slot: old-lnode3, load 7.36, free 71%
+BATCHPROF level 0: slot system read and main built 2.66 s wall, 2.44 core-seconds; family built 0.56 s wall, 0.55 core-seconds
+BATCHPROF level 1: slot system read and main built 2.46 s wall, 2.46 core-seconds; family built 0.54 s wall, 0.54 core-seconds
+BATCHPROF level 2: slot system read and main built 2.82 s wall, 2.82 core-seconds; family built 0.76 s wall, 0.71 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519, 87462937, 90497437], variables [57, 29, 28, 36, 68, 68, 68]; 5583 MB
+BUILD level-3 node a=1: 6306 MB; main circuit rows AND 634249 BMUL 4325 ZERO 152623; whole AND 3529502 BMUL 882329 ZERO 1608487; public words 1460
+BATCH main witness with 7 batching sumchecks over 1 slots: 15.73s wall, 60.94 core-seconds, 7367 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.023 s wall, 0.089 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.021 s wall, 0.082 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.020 s wall, 0.079 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.021 s wall, 0.075 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.018 s wall, 0.070 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.029 s wall, 0.111 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.002 s wall, 0.006 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.002 s wall, 0.005 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.002 s wall, 0.008 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.004 s wall, 0.013 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.003 s wall, 0.010 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.003 s wall, 0.011 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.004 s wall, 0.014 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 0: 0.744 s wall, 2.926 core-seconds
+BATCHPROF n=68 terms=93391519: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 1: 0.653 s wall, 2.554 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 2: 0.688 s wall, 2.702 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 3: 0.630 s wall, 2.503 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 4: 0.645 s wall, 2.539 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 5: 0.792 s wall, 2.989 core-seconds
+BATCHPROF n=68 terms=93391519: final evaluation: 1.129 s wall, 3.978 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 0: 0.767 s wall, 2.775 core-seconds
+BATCHPROF n=68 terms=87462937: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 1: 0.625 s wall, 2.470 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 2: 0.586 s wall, 2.328 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 3: 0.654 s wall, 2.569 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 4: 0.689 s wall, 2.722 core-seconds
+BATCHPROF n=68 terms=87462937: marginal pass, chunk 5: 0.738 s wall, 2.857 core-seconds
+BATCHPROF n=68 terms=87462937: final evaluation: 1.148 s wall, 4.543 core-seconds
+BATCHPROF n=68 terms=90497437: marginal pass, chunk 0: 0.698 s wall, 2.733 core-seconds
+BATCHPROF n=68 terms=90497437: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=68 terms=90497437: marginal pass, chunk 1: 0.669 s wall, 2.613 core-seconds
+BATCHPROF n=68 terms=90497437: marginal pass, chunk 2: 0.682 s wall, 2.615 core-seconds
+BATCHPROF n=68 terms=90497437: marginal pass, chunk 3: 0.612 s wall, 2.419 core-seconds
+BATCHPROF n=68 terms=90497437: marginal pass, chunk 4: 0.649 s wall, 2.556 core-seconds
+BATCHPROF n=68 terms=90497437: marginal pass, chunk 5: 0.740 s wall, 2.894 core-seconds
+BATCHPROF n=68 terms=90497437: final evaluation: 1.034 s wall, 4.066 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 15.725 s wall, 60.937 core-seconds
+BATCHPROF main: witness population: 0.006 s wall, 0.006 core-seconds
+FOOTPRINT at exit 0.13 GiB, largest of the process 6.65 GiB
+       31.30 real        73.07 user         2.48 sys
+          7725072384  maximum resident set size
+          7135893600  peak memory footprint
+heavy slot done: rc 0, peak 6776 MB, 32 s
+DONE old1 old2 old3 2026-11-19T21:59:44Z
+=== 2026-11-19T22:07:06Z TIMED new-lnode1 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 1 target/c1 3 1 1 ; load averages: 6.80 5.78 7.00
+heavy slot: new-lnode1, load 7.43, free 77%
+BATCHPROF level 0: slot system read and main built 3.45 s wall, 2.68 core-seconds; family built 2.38 s wall, 3.90 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873], variables [57, 29, 28, 36, 68]; 3418 MB
+BUILD level-1 node a=1: 4496 MB; main circuit rows AND 393007 BMUL 2693 ZERO 94405; whole AND 3248648 BMUL 877113 ZERO 1536579; public words 908
+BATCH main witness with 5 batching sumchecks over 1 slots: 1.23s wall, 3.60 core-seconds, 4478 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.020 s wall, 0.078 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.018 s wall, 0.071 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.016 s wall, 0.064 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.017 s wall, 0.068 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.018 s wall, 0.072 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.020 s wall, 0.078 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.002 s wall, 0.006 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.002 s wall, 0.005 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.002 s wall, 0.005 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.002 s wall, 0.005 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.003 s wall, 0.012 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.003 s wall, 0.010 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.003 s wall, 0.010 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.003 s wall, 0.010 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.156 s wall, 0.616 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.118 s wall, 0.197 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.050 s wall, 0.130 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 0.488 s wall, 1.299 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.288 s wall, 0.850 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 1.228 s wall, 3.589 core-seconds
+BATCHPROF main: witness population: 0.005 s wall, 0.005 core-seconds
+FOOTPRINT at exit 0.62 GiB, largest of the process 5.25 GiB
+       12.50 real        12.54 user         1.87 sys
+          6073663488  maximum resident set size
+          5642408928  peak memory footprint
+heavy slot done: rc 0, peak 3586 MB, 13 s
+=== 2026-11-19T22:07:26Z TIMED new-lnode2 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 2 target/c1 3 1 1 1 ; load averages: 7.18 5.95 7.04
+heavy slot: new-lnode2, load 6.80, free 76%
+BATCHPROF level 0: slot system read and main built 2.51 s wall, 2.50 core-seconds; family built 2.37 s wall, 3.88 core-seconds
+BATCHPROF level 1: slot system read and main built 2.58 s wall, 2.54 core-seconds; family built 2.52 s wall, 3.98 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873, 85330663], variables [57, 29, 28, 36, 68, 68]; 5028 MB
+BUILD level-2 node a=1: 6126 MB; main circuit rows AND 513446 BMUL 3509 ZERO 123454; whole AND 3394855 BMUL 881507 ZERO 1574496; public words 1184
+BATCH main witness with 6 batching sumchecks over 1 slots: 2.74s wall, 6.81 core-seconds, 5926 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.028 s wall, 0.094 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.035 s wall, 0.097 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.021 s wall, 0.074 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.019 s wall, 0.073 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.025 s wall, 0.099 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.024 s wall, 0.092 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.003 s wall, 0.010 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.003 s wall, 0.009 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.003 s wall, 0.010 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.002 s wall, 0.009 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.007 s wall, 0.020 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.001 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.006 s wall, 0.016 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.007 s wall, 0.017 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.005 s wall, 0.016 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.214 s wall, 0.723 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.155 s wall, 0.229 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.065 s wall, 0.135 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 0.597 s wall, 1.317 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.405 s wall, 0.852 core-seconds
+BATCHPROF phased terms=85330663: phase A (pass by low address, a claim): 0.205 s wall, 0.660 core-seconds
+BATCHPROF phased terms=85330663: round messages: 0.130 s wall, 0.198 core-seconds
+BATCHPROF phased terms=85330663: folds: 0.056 s wall, 0.138 core-seconds
+BATCHPROF phased terms=85330663: phase B (pass by word, a claim): 0.390 s wall, 1.087 core-seconds
+BATCHPROF phased terms=85330663: phase C (pass by row, once): 0.314 s wall, 0.821 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 2.723 s wall, 6.802 core-seconds
+BATCHPROF main: witness population: 0.007 s wall, 0.007 core-seconds
+FOOTPRINT at exit 0.04 GiB, largest of the process 6.64 GiB
+       18.87 real        21.99 user         3.07 sys
+          7708901376  maximum resident set size
+          7131781360  peak memory footprint
+heavy slot done: rc 0, peak 5875 MB, 20 s
+=== 2026-11-19T22:08:02Z TIMED new-lnode3 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 3 target/c1 3 1 1 1 1 ; load averages: 8.30 6.36 7.14
+heavy slot: new-lnode3, load 7.18, free 76%
+BATCHPROF level 0: slot system read and main built 4.14 s wall, 3.32 core-seconds; family built 2.96 s wall, 4.55 core-seconds
+BATCHPROF level 1: slot system read and main built 3.31 s wall, 3.22 core-seconds; family built 2.75 s wall, 4.26 core-seconds
+BATCHPROF level 2: slot system read and main built 4.60 s wall, 3.62 core-seconds; family built 3.33 s wall, 4.72 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873, 85330663, 88363547], variables [57, 29, 28, 36, 68, 68, 68]; 4210 MB
+BUILD level-3 node a=1: 5338 MB; main circuit rows AND 634249 BMUL 4325 ZERO 152623; whole AND 3529502 BMUL 882329 ZERO 1608487; public words 1460
+BATCH main witness with 7 batching sumchecks over 1 slots: 4.27s wall, 10.93 core-seconds, 7030 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.026 s wall, 0.097 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.020 s wall, 0.077 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.022 s wall, 0.084 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.022 s wall, 0.085 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.026 s wall, 0.097 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.022 s wall, 0.084 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.003 s wall, 0.010 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.003 s wall, 0.008 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.002 s wall, 0.009 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.005 s wall, 0.016 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.004 s wall, 0.015 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.005 s wall, 0.015 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.010 s wall, 0.012 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.212 s wall, 0.774 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.167 s wall, 0.241 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.065 s wall, 0.142 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 0.555 s wall, 1.459 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.336 s wall, 0.939 core-seconds
+BATCHPROF phased terms=85330663: phase A (pass by low address, a claim): 0.186 s wall, 0.720 core-seconds
+BATCHPROF phased terms=85330663: round messages: 0.164 s wall, 0.235 core-seconds
+BATCHPROF phased terms=85330663: folds: 0.065 s wall, 0.142 core-seconds
+BATCHPROF phased terms=85330663: phase B (pass by word, a claim): 0.492 s wall, 1.323 core-seconds
+BATCHPROF phased terms=85330663: phase C (pass by row, once): 0.353 s wall, 0.920 core-seconds
+BATCHPROF phased terms=88363547: phase A (pass by low address, a claim): 0.222 s wall, 0.702 core-seconds
+BATCHPROF phased terms=88363547: round messages: 0.168 s wall, 0.237 core-seconds
+BATCHPROF phased terms=88363547: folds: 0.080 s wall, 0.150 core-seconds
+BATCHPROF phased terms=88363547: phase B (pass by word, a claim): 0.646 s wall, 1.367 core-seconds
+BATCHPROF phased terms=88363547: phase C (pass by row, once): 0.369 s wall, 0.940 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 4.259 s wall, 10.913 core-seconds
+BATCHPROF main: witness population: 0.011 s wall, 0.011 core-seconds
+FOOTPRINT at exit 0.17 GiB, largest of the process 8.94 GiB
+       33.07 real        35.41 user         5.76 sys
+          8615133184  maximum resident set size
+          9599016472  peak memory footprint
+heavy slot done: rc 0, peak 8214 MB, 35 s
+DONE new1 new2 new3 2026-11-19T22:08:02Z
+=== 2026-11-19T22:12:05Z TIMED new-lnode1 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 1 target/c1 3 1 1 ; load averages: 7.57 6.83 7.15
+heavy slot: new-lnode1, load 7.30, free 76%
+BATCHPROF level 0: slot system read and main built 3.43 s wall, 2.71 core-seconds; family built 2.70 s wall, 4.30 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873], variables [57, 29, 28, 36, 68]; 3417 MB
+BUILD level-1 node a=1: 4494 MB; main circuit rows AND 393007 BMUL 2693 ZERO 94405; whole AND 3248648 BMUL 877113 ZERO 1536579; public words 908
+BATCH main witness with 5 batching sumchecks over 1 slots: 1.23s wall, 3.54 core-seconds, 4530 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.021 s wall, 0.085 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.022 s wall, 0.086 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.018 s wall, 0.071 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.020 s wall, 0.077 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.022 s wall, 0.086 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.020 s wall, 0.079 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.002 s wall, 0.008 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.004 s wall, 0.015 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.004 s wall, 0.013 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.004 s wall, 0.013 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.003 s wall, 0.013 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.168 s wall, 0.636 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.132 s wall, 0.204 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.050 s wall, 0.134 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 0.427 s wall, 1.154 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.294 s wall, 0.824 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 1.219 s wall, 3.521 core-seconds
+BATCHPROF main: witness population: 0.009 s wall, 0.009 core-seconds
+FOOTPRINT at exit 0.49 GiB, largest of the process 5.02 GiB
+       12.68 real        12.88 user         1.96 sys
+          6129303552  maximum resident set size
+          5388702568  peak memory footprint
+heavy slot done: rc 0, peak 3479 MB, 14 s
+=== 2026-11-19T22:12:32Z TIMED new-lnode3 (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 3 target/c1 3 1 1 1 1 ; load averages: 7.30 6.84 7.14
+heavy slot: new-lnode3, load 7.57, free 76%
+BATCHPROF level 0: slot system read and main built 2.59 s wall, 2.58 core-seconds; family built 2.50 s wall, 4.11 core-seconds
+BATCHPROF level 1: slot system read and main built 2.69 s wall, 2.66 core-seconds; family built 2.38 s wall, 3.84 core-seconds
+BATCHPROF level 2: slot system read and main built 4.06 s wall, 3.13 core-seconds; family built 2.81 s wall, 4.21 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873, 85330663, 88363547], variables [57, 29, 28, 36, 68, 68, 68]; 4613 MB
+BUILD level-3 node a=1: 5741 MB; main circuit rows AND 634249 BMUL 4325 ZERO 152623; whole AND 3529502 BMUL 882329 ZERO 1608487; public words 1460
+BATCH main witness with 7 batching sumchecks over 1 slots: 3.49s wall, 9.63 core-seconds, 7020 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.026 s wall, 0.103 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.020 s wall, 0.077 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.019 s wall, 0.076 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.018 s wall, 0.071 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.022 s wall, 0.085 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.021 s wall, 0.083 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.002 s wall, 0.008 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.005 s wall, 0.016 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.004 s wall, 0.017 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.004 s wall, 0.013 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.003 s wall, 0.013 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.176 s wall, 0.679 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.135 s wall, 0.208 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.051 s wall, 0.133 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 0.573 s wall, 1.350 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.289 s wall, 0.824 core-seconds
+BATCHPROF phased terms=85330663: phase A (pass by low address, a claim): 0.160 s wall, 0.616 core-seconds
+BATCHPROF phased terms=85330663: round messages: 0.123 s wall, 0.192 core-seconds
+BATCHPROF phased terms=85330663: folds: 0.056 s wall, 0.129 core-seconds
+BATCHPROF phased terms=85330663: phase B (pass by word, a claim): 0.372 s wall, 1.117 core-seconds
+BATCHPROF phased terms=85330663: phase C (pass by row, once): 0.270 s wall, 0.752 core-seconds
+BATCHPROF phased terms=88363547: phase A (pass by low address, a claim): 0.188 s wall, 0.656 core-seconds
+BATCHPROF phased terms=88363547: round messages: 0.138 s wall, 0.211 core-seconds
+BATCHPROF phased terms=88363547: folds: 0.061 s wall, 0.145 core-seconds
+BATCHPROF phased terms=88363547: phase B (pass by word, a claim): 0.434 s wall, 1.218 core-seconds
+BATCHPROF phased terms=88363547: phase C (pass by row, once): 0.304 s wall, 0.811 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 3.481 s wall, 9.626 core-seconds
+BATCHPROF main: witness population: 0.008 s wall, 0.008 core-seconds
+FOOTPRINT at exit 0.17 GiB, largest of the process 8.94 GiB
+       27.22 real        30.91 user         4.99 sys
+          8486125568  maximum resident set size
+          9599163928  peak memory footprint
+heavy slot done: rc 0, peak 8119 MB, 27 s
+=== 2026-11-19T22:12:50Z TIMED new-lnode1-4children (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 1 target/c1 3 1 4 ; load averages: 7.35 6.87 7.15
+heavy slot: new-lnode1-4children, load 7.30, free 70%
+BATCHPROF level 0: slot system read and main built 3.30 s wall, 2.61 core-seconds; family built 2.46 s wall, 4.03 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873], variables [57, 29, 28, 36, 68]; 3481 MB
+BUILD level-1 node a=4: 6028 MB; main circuit rows AND 529664 BMUL 5589 ZERO 141433; whole AND 15968217 BMUL 4025737 ZERO 7875063; public words 908
+BATCH main witness with 5 batching sumchecks over 4 slots: 4.05s wall, 11.50 core-seconds, 3091 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.081 s wall, 0.321 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.080 s wall, 0.298 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.051 s wall, 0.195 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.040 s wall, 0.157 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.031 s wall, 0.123 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.021 s wall, 0.082 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.011 s wall, 0.039 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.008 s wall, 0.029 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.004 s wall, 0.014 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.003 s wall, 0.009 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.018 s wall, 0.066 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.012 s wall, 0.043 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.007 s wall, 0.026 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.004 s wall, 0.016 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.730 s wall, 2.788 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.465 s wall, 0.760 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.112 s wall, 0.321 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 2.079 s wall, 5.391 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.273 s wall, 0.801 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 4.038 s wall, 11.490 core-seconds
+BATCHPROF main: witness population: 0.009 s wall, 0.009 core-seconds
+FOOTPRINT at exit 0.89 GiB, largest of the process 12.40 GiB
+       17.29 real        20.36 user         4.54 sys
+          7177682944  maximum resident set size
+         13312272512  peak memory footprint
+heavy slot done: rc 0, peak 10240 MB, 18 s
+=== 2026-11-19T22:13:15Z TIMED old-lnode1-4children (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 RECBENCH_BATCH_OLD=1 target/release/examples/recbench lnode 1 target/c1 3 1 4 ; load averages: 7.70 6.98 7.18
+heavy slot: old-lnode1-4children, load 7.35, free 69%
+BATCHPROF level 0: slot system read and main built 3.36 s wall, 2.67 core-seconds; family built 0.52 s wall, 0.52 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519], variables [57, 29, 28, 36, 68]; 3332 MB
+BUILD level-1 node a=4: 7367 MB; main circuit rows AND 529664 BMUL 5589 ZERO 141433; whole AND 15968217 BMUL 4025737 ZERO 7875063; public words 908
+BATCH main witness with 5 batching sumchecks over 4 slots: 13.72s wall, 53.55 core-seconds, 6836 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.077 s wall, 0.300 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.071 s wall, 0.268 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.053 s wall, 0.202 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.041 s wall, 0.161 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.034 s wall, 0.132 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.020 s wall, 0.079 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.009 s wall, 0.028 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.006 s wall, 0.020 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.004 s wall, 0.012 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.003 s wall, 0.007 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.014 s wall, 0.047 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.010 s wall, 0.035 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.007 s wall, 0.025 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.003 s wall, 0.011 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 0: 3.260 s wall, 12.642 core-seconds
+BATCHPROF n=68 terms=93391519: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 1: 2.646 s wall, 10.430 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 2: 2.197 s wall, 8.650 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 3: 1.766 s wall, 6.985 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 4: 1.396 s wall, 5.376 core-seconds
+BATCHPROF n=68 terms=93391519: marginal pass, chunk 5: 1.238 s wall, 4.854 core-seconds
+BATCHPROF n=68 terms=93391519: final evaluation: 0.849 s wall, 3.274 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 13.712 s wall, 53.546 core-seconds
+BATCHPROF main: witness population: 0.008 s wall, 0.008 core-seconds
+FOOTPRINT at exit 0.30 GiB, largest of the process 6.87 GiB
+       24.02 real        61.25 user         1.69 sys
+          8123678720  maximum resident set size
+          7378377064  peak memory footprint
+heavy slot done: rc 0, peak 7036 MB, 25 s
+DONE new1 new3 new1x4 old1x4 2026-11-19T22:13:15Z
+=== 2026-11-19T22:15:00Z TIMED new-lnode1-4children (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 1 target/c1 3 1 4 ; load averages: 6.89 6.84 7.09
+heavy slot: new-lnode1-4children, load 7.06, free 73%
+BATCHPROF level 0: slot system read and main built 3.25 s wall, 2.65 core-seconds; family built 2.52 s wall, 4.06 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873], variables [57, 29, 28, 36, 68]; 3497 MB
+BATCH main witness with 5 batching sumchecks over 4 slots: 3.30s wall, 10.35 core-seconds, 3573 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.085 s wall, 0.324 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.001 s wall, 0.002 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.075 s wall, 0.291 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.055 s wall, 0.216 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.041 s wall, 0.159 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.038 s wall, 0.145 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.026 s wall, 0.101 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.011 s wall, 0.041 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.008 s wall, 0.029 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.004 s wall, 0.015 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.002 s wall, 0.009 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.021 s wall, 0.081 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.014 s wall, 0.053 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.009 s wall, 0.032 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.004 s wall, 0.017 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.748 s wall, 2.895 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.472 s wall, 0.736 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.097 s wall, 0.298 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 1.303 s wall, 4.085 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.273 s wall, 0.812 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 3.295 s wall, 10.349 core-seconds
+BATCHPROF main: witness population: 0.005 s wall, 0.005 core-seconds
+FOOTPRINT at exit 0.27 GiB, largest of the process 3.72 GiB
+       13.34 real        18.83 user         2.13 sys
+          4957077504  maximum resident set size
+          3991785528  peak memory footprint
+heavy slot done: rc 0, peak 3159 MB, 14 s
+DONE new1x4 2026-11-19T22:15:00Z
+=== 2026-11-19T22:16:11Z TIMED full-lnode1-4children (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 YUGEN_FULL_TABLES=1 target/release/examples/recbench lnode 1 target/c1 3 1 4 ; load averages: 6.89 6.88 7.08
+heavy slot: full-lnode1-4children, load 7.04, free 74%
+BATCHPROF level 0: slot system read and main built 2.40 s wall, 2.40 core-seconds; family built 2.26 s wall, 3.63 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873], variables [57, 29, 28, 36, 68]; 3496 MB
+BATCH main witness with 5 batching sumchecks over 4 slots: 3.58s wall, 8.56 core-seconds, 3564 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.058 s wall, 0.224 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.048 s wall, 0.188 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.038 s wall, 0.150 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.030 s wall, 0.117 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.025 s wall, 0.097 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.018 s wall, 0.072 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.007 s wall, 0.022 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.004 s wall, 0.012 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.003 s wall, 0.008 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.009 s wall, 0.030 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.006 s wall, 0.021 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.005 s wall, 0.016 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.002 s wall, 0.008 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 1.404 s wall, 2.318 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.398 s wall, 0.624 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.090 s wall, 0.283 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 1.174 s wall, 3.636 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.247 s wall, 0.721 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 3.569 s wall, 8.557 core-seconds
+BATCHPROF main: witness population: 0.004 s wall, 0.004 core-seconds
+FOOTPRINT at exit 0.27 GiB, largest of the process 3.71 GiB
+       12.34 real        16.02 user         2.24 sys
+          4948164608  maximum resident set size
+          3982676000  peak memory footprint
+heavy slot done: rc 0, peak 3243 MB, 13 s
+=== 2026-11-19T22:16:24Z TIMED new-lnode1-4children (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_BATCH_ONLY=1 RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 1 target/c1 3 1 4 ; load averages: 6.48 6.79 7.05
+heavy slot: new-lnode1-4children, load 6.89, free 74%
+BATCHPROF level 0: slot system read and main built 2.38 s wall, 2.37 core-seconds; family built 2.28 s wall, 3.73 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873], variables [57, 29, 28, 36, 68]; 3496 MB
+BATCH main witness with 5 batching sumchecks over 4 slots: 2.76s wall, 8.56 core-seconds, 3568 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.068 s wall, 0.271 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.052 s wall, 0.204 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.039 s wall, 0.156 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.032 s wall, 0.128 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.027 s wall, 0.108 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.016 s wall, 0.064 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.006 s wall, 0.018 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.004 s wall, 0.012 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.003 s wall, 0.009 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.001 s wall, 0.005 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.009 s wall, 0.032 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.001 s wall, 0.001 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.006 s wall, 0.021 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.005 s wall, 0.017 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.002 s wall, 0.008 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.546 s wall, 2.149 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.389 s wall, 0.610 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.086 s wall, 0.265 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 1.215 s wall, 3.770 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.244 s wall, 0.709 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 2.754 s wall, 8.558 core-seconds
+BATCHPROF main: witness population: 0.005 s wall, 0.005 core-seconds
+FOOTPRINT at exit 0.27 GiB, largest of the process 3.71 GiB
+       11.08 real        16.37 user         1.95 sys
+          4951851008  maximum resident set size
+          3986608184  peak memory footprint
+heavy slot done: rc 0, peak 3440 MB, 13 s
+DONE full1x4 new1x4 2026-11-19T22:16:24Z
+(full-lnode1-4children: an experiment, a full eq tensor over the words in phase A in place of two half tensors; no gain, 2.32 against 2.15 core-seconds; removed)
+=== 2026-11-19T22:21:37Z TIMED node0-2-slotkeys (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=slot target/release/examples/recbench node0 2 target/c1 3 2 ; load averages: 5.33 5.23 6.16
+heavy slot: node0-2-slotkeys, load 5.24, free 75%
+BATCH families of the leaf key built in 0.52s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+KEYS of one slot, built once per slot shape: 0.90s wall, 1.16 core-seconds, 3326 MB
+KEYS of main and the stamp of 2 copies, per node: 0.39s wall, 0.45 core-seconds, 3510 MB
+BUILD node0 k=2: 2.51s, 5777 MB; main circuit rows AND 292762 BMUL 2526 ZERO 71259; whole AND 7603352 BMUL 1989575 ZERO 3805100; public words 632
+BATCH main witness with the four batching sumchecks over 2 slots: 0.21s wall, 0.75 core-seconds, 3885 MB
+BATCH the four carried claims hold; checked natively in 26.4 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.51s wall 0.50s cpu, 3711 MB
+OUTER node0 k=2 rate 1/8: prove 2.97s wall, 10.84 core-seconds, proof 629376 bytes, 632 public words (5056 bytes); 268 MB resident after
+FOOTPRINT at exit 0.03 GiB, largest of the process 5.66 GiB
+        9.21 real        16.67 user         1.62 sys
+          6192447488  maximum resident set size
+          6072243096  peak memory footprint
+heavy slot done: rc 0, peak 5220 MB, 10 s
+=== 2026-11-19T22:21:51Z TIMED node0-2-verify (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 target/release/examples/recbench node0 2 target/c1 3 2 verifyonly ; load averages: 5.50 5.27 6.16
+heavy slot: node0-2-verify, load 5.33, free 76%
+BATCH families of the leaf key built in 0.50s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 183 MB
+BUILD node0 k=2: 1.21s, 4653 MB; main circuit rows AND 292762 BMUL 2526 ZERO 71259; whole AND 7603352 BMUL 1989575 ZERO 3805100; public words 632
+VERIFY tables: one slot and main 91790215 terms, leaf families 3802287 terms; 5707 MB
+VERIFY node0 k=2 as a final proof, 1 thread(s): 631.6 ms = reduction 1.4 + own wiring 550.5 + opening 2.8 + four carried claims 76.8
+VERIFY node0 k=2 as a final proof, 4 thread(s): 183.8 ms = reduction 1.1 + own wiring 155.3 + opening 3.0 + four carried claims 24.4
+VERIFY refused: a changed carried claim word
+FOOTPRINT at exit 0.66 GiB, largest of the process 6.94 GiB
+       12.00 real        15.43 user         1.04 sys
+          7576272896  maximum resident set size
+          7456020288  peak memory footprint
+heavy slot done: rc 0, peak 6745 MB, 14 s
+=== 2026-11-19T22:22:02Z TIMED node0-2-keys-built (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=build target/release/examples/recbench node0 2 target/c1 3 2 ; load averages: 5.96 5.39 6.19
+heavy slot: node0-2-keys-built, load 5.50, free 74%
+BATCH families of the leaf key built in 0.61s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 183 MB
+BUILD node0 k=2: 1.44s, 4653 MB; main circuit rows AND 292762 BMUL 2526 ZERO 71259; whole AND 7603352 BMUL 1989575 ZERO 3805100; public words 632
+BATCH main witness with the four batching sumchecks over 2 slots: 0.23s wall, 0.85 core-seconds, 2758 MB
+BATCH the four carried claims hold; checked natively in 31.0 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.52s wall 0.51s cpu, 2585 MB
+OUTER node0 k=2 rate 1/8: prove 4.66s wall, 13.83 core-seconds, proof 626720 bytes, 632 public words (5056 bytes); 207 MB resident after
+FOOTPRINT at exit 0.04 GiB, largest of the process 6.13 GiB
+        9.80 real        17.73 user         2.47 sys
+          6185582592  maximum resident set size
+          6582850744  peak memory footprint
+heavy slot done: rc 0, peak 5135 MB, 11 s
+DONE keys2 built2 2026-11-19T22:22:02Z
+=== 2026-11-19T22:22:30Z TIMED node0-4-slotkeys (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=slot target/release/examples/recbench node0 4 target/c1 3 2 ; load averages: 6.05 5.45 6.18
+heavy slot: node0-4-slotkeys, load 5.81, free 78%
+BATCH families of the leaf key built in 0.54s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+KEYS of one slot, built once per slot shape: 0.89s wall, 1.20 core-seconds, 3358 MB
+KEYS of main and the stamp of 4 copies, per node: 0.75s wall, 0.86 core-seconds, 3680 MB
+BUILD node0 k=4: 3.46s, 7564 MB; main circuit rows AND 344076 BMUL 3880 ZERO 87837; whole AND 16043274 BMUL 4088081 ZERO 8015982; public words 632
+BATCH main witness with the four batching sumchecks over 4 slots: 0.32s wall, 1.15 core-seconds, 5755 MB
+BATCH the four carried claims hold; checked natively in 24.5 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.98s wall 0.96s cpu, 5767 MB
+OUTER node0 k=4 rate 1/8: prove 6.11s wall, 21.30 core-seconds, proof 678240 bytes, 632 public words (5056 bytes); 275 MB resident after
+FOOTPRINT at exit 0.05 GiB, largest of the process 9.65 GiB
+       13.70 real        27.13 user         3.82 sys
+          8305295360  maximum resident set size
+         10361905096  peak memory footprint
+heavy slot done: rc 0, peak 7833 MB, 14 s
+=== 2026-11-19T22:22:45Z TIMED node0-4-verify (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 target/release/examples/recbench node0 4 target/c1 3 2 verifyonly ; load averages: 6.10 5.49 6.19
+heavy slot: node0-4-verify, load 6.05, free 75%
+BATCH families of the leaf key built in 0.47s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+BUILD node0 k=4: 1.61s, 6990 MB; main circuit rows AND 344076 BMUL 3880 ZERO 87837; whole AND 16043274 BMUL 4088081 ZERO 8015982; public words 632
+VERIFY tables: one slot and main 92668299 terms, leaf families 3802287 terms; 5255 MB
+VERIFY node0 k=4 as a final proof, 1 thread(s): 569.1 ms = reduction 1.0 + own wiring 494.8 + opening 2.8 + four carried claims 70.5
+VERIFY node0 k=4 as a final proof, 4 thread(s): 174.2 ms = reduction 1.1 + own wiring 151.7 + opening 3.0 + four carried claims 18.4
+VERIFY refused: a changed carried claim word
+FOOTPRINT at exit 1.12 GiB, largest of the process 10.37 GiB
+       14.43 real        15.57 user         1.96 sys
+          9162817536  maximum resident set size
+         11133133152  peak memory footprint
+heavy slot done: rc 0, peak 10240 MB, 15 s
+DONE keys4 2026-11-19T22:22:45Z
+=== 2026-11-19T22:24:24Z TIMED node0-1-slotkeys (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=slot target/release/examples/recbench node0 1 target/c1 3 2 ; load averages: 4.58 5.09 5.95
+heavy slot: node0-1-slotkeys, load 4.72, free 76%
+BATCH families of the leaf key built in 0.43s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+KEYS of one slot, built once per slot shape: 0.69s wall, 0.92 core-seconds, 3311 MB
+KEYS of main and the stamp of 1 copies, per node: 0.16s wall, 0.19 core-seconds, 3426 MB
+BUILD node0 k=1: 1.62s, 4540 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 3383503 BMUL 940338 ZERO 1699644; public words 632
+BATCH main witness with the four batching sumchecks over 1 slots: 0.12s wall, 0.44 core-seconds, 2595 MB
+BATCH the four carried claims hold; checked natively in 20.8 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.20s wall 0.20s cpu, 2385 MB
+OUTER node0 k=1 rate 1/8: prove 1.13s wall, 4.14 core-seconds, proof 581888 bytes, 632 public words (5056 bytes); 198 MB resident after
+FOOTPRINT at exit 0.03 GiB, largest of the process 4.45 GiB
+        5.34 real         8.48 user         0.81 sys
+          4895703040  maximum resident set size
+          4775743472  peak memory footprint
+heavy slot done: rc 0, peak 2559 MB, 6 s
+=== 2026-11-19T22:24:33Z TIMED node0-1-verify (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 target/release/examples/recbench node0 1 target/c1 3 2 verifyonly ; load averages: 4.50 5.06 5.92
+heavy slot: node0-1-verify, load 4.58, free 76%
+BATCH families of the leaf key built in 0.43s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+BUILD node0 k=1: 0.74s, 3485 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 3383503 BMUL 940338 ZERO 1699644; public words 632
+VERIFY tables: one slot and main 91358873 terms, leaf families 3802287 terms; 4466 MB
+VERIFY node0 k=1 as a final proof, 1 thread(s): 532.5 ms = reduction 1.0 + own wiring 463.4 + opening 2.4 + four carried claims 65.7
+VERIFY node0 k=1 as a final proof, 4 thread(s): 154.5 ms = reduction 1.0 + own wiring 132.7 + opening 2.6 + four carried claims 18.1
+VERIFY refused: a changed carried claim word
+FOOTPRINT at exit 0.44 GiB, largest of the process 5.26 GiB
+        8.86 real        11.89 user         0.59 sys
+          5769445376  maximum resident set size
+          5649814136  peak memory footprint
+heavy slot done: rc 0, peak 4838 MB, 9 s
+=== 2026-11-19T22:24:47Z TIMED lnode1-slotkeys (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=slot RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 1 target/c1l 3 1 1 ; load averages: 4.40 5.00 5.89
+heavy slot: lnode1-slotkeys, load 4.50, free 76%
+BATCHPROF level 0: slot system read and main built 2.37 s wall, 2.36 core-seconds; family built 2.01 s wall, 3.35 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873], variables [57, 29, 28, 36, 68]; 3417 MB
+BATCH main witness with 5 batching sumchecks over 1 slots: 0.84s wall, 2.66 core-seconds, 3467 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.016 s wall, 0.061 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.015 s wall, 0.051 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.012 s wall, 0.049 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.014 s wall, 0.054 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.015 s wall, 0.059 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.016 s wall, 0.061 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.002 s wall, 0.006 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.002 s wall, 0.007 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.155 s wall, 0.611 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.091 s wall, 0.137 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.028 s wall, 0.089 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 0.246 s wall, 0.792 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.214 s wall, 0.652 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 0.836 s wall, 2.662 core-seconds
+BATCHPROF main: witness population: 0.003 s wall, 0.003 core-seconds
+BUILD level-1 node a=1: 4544 MB; main circuit rows AND 393007 BMUL 2693 ZERO 94405; whole AND 3248648 BMUL 877113 ZERO 1536579; public words 908
+KEYS of one slot, built once per slot shape: 0.64s wall, 0.85 core-seconds, 3800 MB
+KEYS of main and the stamp of 1 copies, per node: 0.18s wall, 0.22 core-seconds, 3945 MB
+OUTER level-1 setup 0.20s wall 0.20s cpu, 3525 MB
+OUTER level-1 a=1 rate 1/8: prove 1.30s wall, 4.38 core-seconds, proof 584096 bytes, 908 public words (7264 bytes); 2128 MB resident after
+FOOTPRINT at exit 0.91 GiB, largest of the process 4.11 GiB
+       14.50 real        23.69 user         2.47 sys
+          5450547200  maximum resident set size
+          4410495248  peak memory footprint
+heavy slot done: rc 0, peak 3944 MB, 14 s
+=== 2026-11-19T22:25:00Z TIMED lnode1-verify (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 target/release/examples/recbench lverify 1 target/c1l 3 1 1 ; load averages: 4.19 4.94 5.85
+heavy slot: lnode1-verify, load 4.40, free 76%
+VERIFY level-1 a=1 as a final proof: accepted (own proof 168.9 ms, 5 carried claims 4574.5 ms, tables built one at a time: not a timing); REFUSED a changed claim word, a changed proof byte; 2151 MB
+FOOTPRINT at exit 0.29 GiB, largest of the process 3.78 GiB
+       12.50 real        15.47 user         1.01 sys
+          5024612352  maximum resident set size
+          4061384664  peak memory footprint
+heavy slot done: rc 0, peak 2853 MB, 13 s
+=== 2026-11-19T22:25:24Z TIMED lnode2-slotkeys (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=slot RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 2 target/c1l 3 1 1 1 ; load averages: 3.91 4.80 5.78
+heavy slot: lnode2-slotkeys, load 4.19, free 77%
+BATCHPROF level 0: slot system read and main built 2.28 s wall, 2.27 core-seconds; family built 2.04 s wall, 3.39 core-seconds
+BATCHPROF level 1: slot system read and main built 2.33 s wall, 2.33 core-seconds; family built 2.00 s wall, 3.23 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873, 85330663], variables [57, 29, 28, 36, 68, 68]; 5026 MB
+BATCH main witness with 6 batching sumchecks over 1 slots: 1.71s wall, 5.22 core-seconds, 5078 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.015 s wall, 0.059 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.015 s wall, 0.059 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.014 s wall, 0.057 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.017 s wall, 0.064 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.016 s wall, 0.063 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.016 s wall, 0.064 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.002 s wall, 0.005 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.001 s wall, 0.005 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.003 s wall, 0.009 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.002 s wall, 0.008 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.002 s wall, 0.008 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.156 s wall, 0.613 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.095 s wall, 0.143 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.030 s wall, 0.091 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 0.303 s wall, 0.930 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.237 s wall, 0.687 core-seconds
+BATCHPROF phased terms=85330663: phase A (pass by low address, a claim): 0.168 s wall, 0.652 core-seconds
+BATCHPROF phased terms=85330663: round messages: 0.098 s wall, 0.153 core-seconds
+BATCHPROF phased terms=85330663: folds: 0.040 s wall, 0.107 core-seconds
+BATCHPROF phased terms=85330663: phase B (pass by word, a claim): 0.239 s wall, 0.763 core-seconds
+BATCHPROF phased terms=85330663: phase C (pass by row, once): 0.229 s wall, 0.656 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 1.705 s wall, 5.215 core-seconds
+BATCHPROF main: witness population: 0.006 s wall, 0.006 core-seconds
+BUILD level-2 node a=1: 6177 MB; main circuit rows AND 513446 BMUL 3509 ZERO 123454; whole AND 3394855 BMUL 881507 ZERO 1574496; public words 1184
+KEYS of one slot, built once per slot shape: 0.69s wall, 0.94 core-seconds, 3964 MB
+KEYS of main and the stamp of 1 copies, per node: 0.21s wall, 0.26 core-seconds, 4138 MB
+OUTER level-2 setup 0.23s wall 0.22s cpu, 3684 MB
+OUTER level-2 a=1 rate 1/8: prove 1.41s wall, 4.73 core-seconds, proof 581504 bytes, 1184 public words (9472 bytes); 2242 MB resident after
+FOOTPRINT at exit 0.03 GiB, largest of the process 5.53 GiB
+       23.20 real        38.52 user         4.48 sys
+          7091273728  maximum resident set size
+          5933520440  peak memory footprint
+heavy slot done: rc 0, peak 5445 MB, 24 s
+=== 2026-11-19T22:25:46Z TIMED lnode2-verify (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 target/release/examples/recbench lverify 2 target/c1l 3 1 1 1 ; load averages: 3.87 4.73 5.73
+heavy slot: lnode2-verify, load 3.91, free 76%
+VERIFY level-2 a=1 as a final proof: accepted (own proof 172.6 ms, 6 carried claims 9305.0 ms, tables built one at a time: not a timing); REFUSED a changed claim word, a changed proof byte; 2272 MB
+FOOTPRINT at exit 0.11 GiB, largest of the process 3.82 GiB
+       21.30 real        24.23 user         2.18 sys
+          5246582784  maximum resident set size
+          4099559552  peak memory footprint
+heavy slot done: rc 0, peak 2943 MB, 22 s
+=== 2026-11-19T22:26:19Z TIMED lnode3-slotkeys (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=slot RECBENCH_BATCH_PROFILE=1 target/release/examples/recbench lnode 3 target/c1l 3 1 1 1 1 ; load averages: 4.40 4.76 5.70
+heavy slot: lnode3-slotkeys, load 3.87, free 77%
+BATCHPROF level 0: slot system read and main built 2.32 s wall, 2.32 core-seconds; family built 2.20 s wall, 3.55 core-seconds
+BATCHPROF level 1: slot system read and main built 2.39 s wall, 2.38 core-seconds; family built 2.06 s wall, 3.26 core-seconds
+BATCHPROF level 2: slot system read and main built 2.71 s wall, 2.70 core-seconds; family built 2.20 s wall, 3.44 core-seconds
+BATCH families: terms [2882692, 328033, 995, 590567, 91358873, 85330663, 88363547], variables [57, 29, 28, 36, 68, 68, 68]; 6431 MB
+BATCH main witness with 7 batching sumchecks over 1 slots: 2.66s wall, 7.88 core-seconds, 6672 MB
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 0: 0.016 s wall, 0.062 core-seconds
+BATCHPROF n=57 terms=2882692: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 1: 0.013 s wall, 0.051 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 2: 0.012 s wall, 0.049 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 3: 0.014 s wall, 0.053 core-seconds
+BATCHPROF n=57 terms=2882692: marginal pass, chunk 4: 0.016 s wall, 0.061 core-seconds
+BATCHPROF n=57 terms=2882692: final evaluation: 0.016 s wall, 0.061 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 0: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=29 terms=328033: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 1: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=29 terms=328033: marginal pass, chunk 2: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=29 terms=328033: final evaluation: 0.001 s wall, 0.004 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 0: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 1: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: marginal pass, chunk 2: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=28 terms=995: final evaluation: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 0: 0.002 s wall, 0.008 core-seconds
+BATCHPROF n=36 terms=590567: round messages: 0.000 s wall, 0.000 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 1: 0.002 s wall, 0.006 core-seconds
+BATCHPROF n=36 terms=590567: marginal pass, chunk 2: 0.002 s wall, 0.007 core-seconds
+BATCHPROF n=36 terms=590567: final evaluation: 0.002 s wall, 0.007 core-seconds
+BATCHPROF phased terms=91358873: phase A (pass by low address, a claim): 0.155 s wall, 0.608 core-seconds
+BATCHPROF phased terms=91358873: round messages: 0.100 s wall, 0.158 core-seconds
+BATCHPROF phased terms=91358873: folds: 0.034 s wall, 0.098 core-seconds
+BATCHPROF phased terms=91358873: phase B (pass by word, a claim): 0.342 s wall, 0.938 core-seconds
+BATCHPROF phased terms=91358873: phase C (pass by row, once): 0.232 s wall, 0.672 core-seconds
+BATCHPROF phased terms=85330663: phase A (pass by low address, a claim): 0.164 s wall, 0.643 core-seconds
+BATCHPROF phased terms=85330663: round messages: 0.100 s wall, 0.155 core-seconds
+BATCHPROF phased terms=85330663: folds: 0.043 s wall, 0.112 core-seconds
+BATCHPROF phased terms=85330663: phase B (pass by word, a claim): 0.312 s wall, 0.937 core-seconds
+BATCHPROF phased terms=85330663: phase C (pass by row, once): 0.246 s wall, 0.708 core-seconds
+BATCHPROF phased terms=88363547: phase A (pass by low address, a claim): 0.170 s wall, 0.672 core-seconds
+BATCHPROF phased terms=88363547: round messages: 0.096 s wall, 0.146 core-seconds
+BATCHPROF phased terms=88363547: folds: 0.041 s wall, 0.102 core-seconds
+BATCHPROF phased terms=88363547: phase B (pass by word, a claim): 0.276 s wall, 0.870 core-seconds
+BATCHPROF phased terms=88363547: phase C (pass by row, once): 0.238 s wall, 0.671 core-seconds
+BATCHPROF main: binding the claims and every reduction (replay included): 2.648 s wall, 7.873 core-seconds
+BATCHPROF main: witness population: 0.007 s wall, 0.007 core-seconds
+BUILD level-3 node a=1: 7794 MB; main circuit rows AND 634249 BMUL 4325 ZERO 152623; whole AND 3529502 BMUL 882329 ZERO 1608487; public words 1460
+KEYS of one slot, built once per slot shape: 0.71s wall, 0.96 core-seconds, 4112 MB
+KEYS of main and the stamp of 1 copies, per node: 0.31s wall, 0.36 core-seconds, 4315 MB
+OUTER level-3 setup 0.24s wall 0.24s cpu, 3828 MB
+OUTER level-3 a=1 rate 1/8: prove 1.46s wall, 4.84 core-seconds, proof 578624 bytes, 1460 public words (11680 bytes); 2343 MB resident after
+FOOTPRINT at exit 0.14 GiB, largest of the process 7.35 GiB
+       32.56 real        52.94 user         7.01 sys
+          8728920064  maximum resident set size
+          7888149320  peak memory footprint
+heavy slot done: rc 0, peak 7156 MB, 33 s
+=== 2026-11-19T22:26:52Z TIMED lnode3-verify (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 target/release/examples/recbench lverify 3 target/c1l 3 1 1 1 1 ; load averages: 4.31 4.71 5.65
+heavy slot: lnode3-verify, load 4.40, free 76%
+VERIFY level-3 a=1 as a final proof: accepted (own proof 178.0 ms, 7 carried claims 14692.3 ms, tables built one at a time: not a timing); REFUSED a changed claim word, a changed proof byte; 2390 MB
+FOOTPRINT at exit 0.19 GiB, largest of the process 4.02 GiB
+       31.50 real        33.51 user         3.31 sys
+          5459116032  maximum resident set size
+          4312224040  peak memory footprint
+heavy slot done: rc 0, peak 3346 MB, 33 s
+=== 2026-11-19T22:27:03Z TIMED node0-4-rate4-slotkeys (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=slot target/release/examples/recbench node0 4 target/c1r2 2 2 ; load averages: 4.32 4.70 5.63
+heavy slot: node0-4-rate4-slotkeys, load 4.31, free 76%
+BATCH families of the leaf key built in 0.47s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+KEYS of one slot, built once per slot shape: 0.81s wall, 1.05 core-seconds, 3357 MB
+KEYS of main and the stamp of 4 copies, per node: 0.61s wall, 0.69 core-seconds, 3682 MB
+BUILD node0 k=4: 2.95s, 8253 MB; main circuit rows AND 344076 BMUL 3880 ZERO 87837; whole AND 16043274 BMUL 4088081 ZERO 8015982; public words 632
+BATCH main witness with the four batching sumchecks over 4 slots: 0.26s wall, 0.98 core-seconds, 6369 MB
+BATCH the four carried claims hold; checked natively in 18.5 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.90s wall 0.89s cpu, 6297 MB
+OUTER node0 k=4 rate 1/4: prove 3.87s wall, 14.10 core-seconds, proof 772928 bytes, 632 public words (5056 bytes); 410 MB resident after
+FOOTPRINT at exit 0.05 GiB, largest of the process 8.08 GiB
+       10.45 real        20.28 user         2.19 sys
+          8788393984  maximum resident set size
+          8673434392  peak memory footprint
+heavy slot done: rc 0, peak 7030 MB, 11 s
+=== 2026-11-19T22:27:19Z TIMED node0-4-rate4-verify (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 target/release/examples/recbench node0 4 target/c1r2 2 2 verifyonly ; load averages: 4.71 4.76 5.63
+heavy slot: node0-4-rate4-verify, load 4.32, free 74%
+BATCH families of the leaf key built in 0.47s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+BUILD node0 k=4: 1.52s, 6990 MB; main circuit rows AND 344076 BMUL 3880 ZERO 87837; whole AND 16043274 BMUL 4088081 ZERO 8015982; public words 632
+VERIFY tables: one slot and main 92668299 terms, leaf families 3802287 terms; 5759 MB
+VERIFY node0 k=4 as a final proof, 1 thread(s): 632.3 ms = reduction 1.2 + own wiring 550.4 + opening 3.5 + four carried claims 77.1
+VERIFY node0 k=4 as a final proof, 4 thread(s): 207.8 ms = reduction 1.1 + own wiring 177.6 + opening 3.5 + four carried claims 25.5
+VERIFY refused: a changed carried claim word
+FOOTPRINT at exit 1.11 GiB, largest of the process 10.35 GiB
+       14.17 real        16.78 user         1.89 sys
+          9397403648  maximum resident set size
+         11109491160  peak memory footprint
+heavy slot done: rc 0, peak 10240 MB, 16 s
+DONE keys1 chain1 chain2 chain3 keys4r4 2026-11-19T22:27:19Z
+=== 2026-11-19T22:28:11Z TIMED node0-2-slotkeys (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=slot target/release/examples/recbench node0 2 target/c1 3 2 ; load averages: 6.03 5.05 5.69
+heavy slot: node0-2-slotkeys, load 5.03, free 74%
+BATCH families of the leaf key built in 0.52s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 183 MB
+KEYS of one slot, built once per slot shape: 1.26s wall, 1.51 core-seconds, 3327 MB
+KEYS of main and the stamp of 2 copies, per node: 0.49s wall, 0.52 core-seconds, 3512 MB
+BUILD node0 k=2: 3.21s, 5779 MB; main circuit rows AND 292762 BMUL 2526 ZERO 71259; whole AND 7603352 BMUL 1989575 ZERO 3805100; public words 632
+BATCH main witness with the four batching sumchecks over 2 slots: 0.28s wall, 0.92 core-seconds, 3885 MB
+BATCH the four carried claims hold; checked natively in 35.8 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.58s wall 0.56s cpu, 3710 MB
+OUTER node0 k=2 rate 1/8: prove 3.70s wall, 11.85 core-seconds, proof 627136 bytes, 632 public words (5056 bytes); 272 MB resident after
+FOOTPRINT at exit 0.04 GiB, largest of the process 5.66 GiB
+       11.21 real        18.61 user         1.93 sys
+          6194266112  maximum resident set size
+          6073586560  peak memory footprint
+heavy slot done: rc 0, peak 4536 MB, 12 s
+=== 2026-11-19T22:28:23Z TIMED node0-2-verify (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 target/release/examples/recbench node0 2 target/c1 3 2 verifyonly ; load averages: 5.88 5.07 5.68
+heavy slot: node0-2-verify, load 6.03, free 74%
+BATCH families of the leaf key built in 0.62s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 185 MB
+BUILD node0 k=2: 1.27s, 4655 MB; main circuit rows AND 292762 BMUL 2526 ZERO 71259; whole AND 7603352 BMUL 1989575 ZERO 3805100; public words 632
+VERIFY tables: one slot and main 91790215 terms, leaf families 3802287 terms; 5707 MB
+VERIFY node0 k=2 as a final proof, 1 thread(s): 545.5 ms = reduction 1.0 + own wiring 475.6 + opening 2.6 + four carried claims 66.3
+VERIFY node0 k=2 as a final proof, 4 thread(s): 188.8 ms = reduction 1.1 + own wiring 162.0 + opening 3.0 + four carried claims 22.8
+VERIFY refused: a changed carried claim word
+FOOTPRINT at exit 0.66 GiB, largest of the process 6.94 GiB
+       11.88 real        15.15 user         1.09 sys
+          7576109056  maximum resident set size
+          7454021440  peak memory footprint
+heavy slot done: rc 0, peak 5727 MB, 12 s
+=== 2026-11-19T22:28:38Z TIMED node0-4-slotkeys (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 RECBENCH_KEYS=slot target/release/examples/recbench node0 4 target/c1 3 2 ; load averages: 6.44 5.23 5.72
+heavy slot: node0-4-slotkeys, load 5.88, free 75%
+BATCH families of the leaf key built in 0.47s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+KEYS of one slot, built once per slot shape: 0.91s wall, 1.23 core-seconds, 3358 MB
+KEYS of main and the stamp of 4 copies, per node: 0.70s wall, 0.82 core-seconds, 3681 MB
+BUILD node0 k=4: 3.51s, 6972 MB; main circuit rows AND 344076 BMUL 3880 ZERO 87837; whole AND 16043274 BMUL 4088081 ZERO 8015982; public words 632
+BATCH main witness with the four batching sumchecks over 4 slots: 0.36s wall, 1.33 core-seconds, 5233 MB
+BATCH the four carried claims hold; checked natively in 27.6 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 1.06s wall 1.05s cpu, 5618 MB
+OUTER node0 k=4 rate 1/8: prove 6.50s wall, 23.11 core-seconds, proof 678816 bytes, 632 public words (5056 bytes); 271 MB resident after
+FOOTPRINT at exit 0.05 GiB, largest of the process 9.65 GiB
+       14.19 real        29.43 user         3.76 sys
+          8191082496  maximum resident set size
+         10364002176  peak memory footprint
+heavy slot done: rc 0, peak 7835 MB, 15 s
+=== 2026-11-19T22:28:55Z TIMED node0-4-verify (rc 0, after 0 refusals):RAYON_NUM_THREADS=4 RECBENCH_DIRECT=1 target/release/examples/recbench node0 4 target/c1 3 2 verifyonly ; load averages: 6.81 5.36 5.76
+heavy slot: node0-4-verify, load 6.44, free 73%
+BATCH families of the leaf key built in 0.52s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 182 MB
+BUILD node0 k=4: 1.74s, 6991 MB; main circuit rows AND 344076 BMUL 3880 ZERO 87837; whole AND 16043274 BMUL 4088081 ZERO 8015982; public words 632
+VERIFY tables: one slot and main 92668299 terms, leaf families 3802287 terms; 4426 MB
+VERIFY node0 k=4 as a final proof, 1 thread(s): 606.9 ms = reduction 1.0 + own wiring 528.9 + opening 3.1 + four carried claims 73.8
+VERIFY node0 k=4 as a final proof, 4 thread(s): 213.8 ms = reduction 1.1 + own wiring 182.2 + opening 3.1 + four carried claims 27.3
+VERIFY refused: a changed carried claim word
+FOOTPRINT at exit 1.12 GiB, largest of the process 10.37 GiB
+       15.65 real        17.40 user         2.20 sys
+          8750104576  maximum resident set size
+         11133116816  peak memory footprint
+heavy slot done: rc 0, peak 10240 MB, 17 s
+DONE keys2 keys4 2026-11-19T22:28:55Z

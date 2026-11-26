@@ -1,0 +1,7 @@
+# vfinal record of the N=2 K=2 rate 1/4 2^23 chain (parameters 25.3), copied from target/logs/v-tree-pad23-chain4.log
+# sha256 5f030d666da265d496db355916234f9575bac1ebb02a0718bd06d00f24065528
+# run: RECBENCH_PAD_LOG=23,22,24 RAYON_NUM_THREADS=3 RECBENCH_GROUPED=1 RECBENCH_DIRECT=1 RECBENCH_KEYS=slot, nice 19, recbench vfinal target/v4 2 2 2 (commit 5b280db build, cat1t,blake3)
+100:== vfinal target/v4 2 2 2 ; load averages: 6.28 7.25 7.27
+104:VFINAL W* = sum_k eq(s, k) W_k at a random point; 81052349 terms in four shapes
+105:VFINAL root (n 2, k 2) verified, 3 threads, flag fW true: 212.8 ms best of [240.4, 216.2, 215.6, 213.1, 212.8] = proof with own wiring 45.1 + keys, leaf claims and the folded wiring claim 167.7; proof 773968 bytes; 5361 MB
+106:VFINAL REFUSED: digest, K0, KM, KI, KI0, fW, last claim word; the root under the other three identifiers

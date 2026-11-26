@@ -1,0 +1,134 @@
+== this repository, default build (pin field, SHA-256 trees) (load averages: 94.73 69.24 42.55)
+guard: 94.73 69.24 42.55 load before; limit 5800 MB
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-9d4aa63c8f2b934e)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running tests/batch.rs (target/release/deps/batch-c27c77777a24065a)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+     Running tests/bundle_statement.rs (target/release/deps/bundle_statement-8b04d0157b51e7a7)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+     Running tests/falcon.rs (target/release/deps/falcon-ac6a76f56f46ed6a)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.55s
+     Running tests/field256.rs (target/release/deps/field256-867dac1ee2c9b830)
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+     Running tests/formt.rs (target/release/deps/formt-85570c0bf3e0640b)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/node_main.rs (target/release/deps/node_main-0e116b03707334ce)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.09s
+     Running tests/node_mode1.rs (target/release/deps/node_mode1-362fc3c74e39484c)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.19s
+     Running tests/ntt.rs (target/release/deps/ntt-e7615fefee798558)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+     Running tests/opening_once.rs (target/release/deps/opening_once-233b384234113bca)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.60s
+     Running tests/spbcs_vectors.rs (target/release/deps/spbcs_vectors-34281409654592d6)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.55s
+     Running tests/stamp.rs (target/release/deps/stamp-d7026b350b234e70)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-cb6dca0576f61f3b)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.00s
+     Running tests/wallet_key.rs (target/release/deps/wallet_key-c4eb130fe483c3f4)
+test a_proof_from_the_stored_key_verifies_and_wrong_keys_are_refused ... FAILED
+thread 'a_proof_from_the_stored_key_verifies_and_wrong_keys_are_refused' (15396235) panicked at tests/wallet_key.rs:46:5:
+assertion `left == right` failed: same size as the ordinary prover's proof
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.22s
+error: test failed, to rerun pass `--test wallet_key`
+     Running tests/wallet_mode1_mutation.rs (target/release/deps/wallet_mode1_mutation-e7de615357ce0316)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.02s
+     Running tests/wallet_mode1_vectors.rs (target/release/deps/wallet_mode1_vectors-3b62a4589277b0aa)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.03s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-deaa465b8ff915c2)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.56s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-bcedfa4f61f85677)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.53s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-a61c3d68b9f77039)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.57s
+     Running tests/wallet_witness_gen.rs (target/release/deps/wallet_witness_gen-18741c6e2c9c7db0)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.60s
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-55f0ba170bc16439)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.33s
+     Running tests/zk_recursion_leaf.rs (target/release/deps/zk_recursion_leaf-25e9fd970a08004d)
+test the_bundle_side_circuit_accepts_a_real_zero_knowledge_leaf_proof ... ignored, about 5 GB resident; run under bench/guard.sh with ZKREC_PASSES=fusion,cse
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-bd72158fe4276333)
+test proof_bits_do_not_depend_on_the_witness ... FAILED
+thread 'proof_bits_do_not_depend_on_the_witness' (15432454) panicked at tests/zk_statistics.rs:59:9:
+assertion `left == right` failed: proof length depends on nothing but the circuit
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 37.07s
+error: test failed, to rerun pass `--test zk_statistics`
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+error: 2 targets failed:
+guard: peak 3862 MB (largest single process, sampled 10/s); exit 101
+== re-run after the two expectations were moved to expanded tapes (default build)
+guard: 50.77 56.33 53.76 load before; limit 5800 MB
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.29s
+test proof_bits_do_not_depend_on_the_witness ... ZKSTAT witness words differing 16077; proofs 2 x 96 of 423984 bytes; bits constant 0, varying 3391872; mean z^2 1.00454 (sd of the mean 0.00077); max z^2 27.1; control: 175973 of 176720 transparent proof bytes differ
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 36.80s
+guard: peak 1228 MB (largest single process, sampled 10/s); exit 0
+== this repository, cat1t + blake3 (256-bit field, form T, BLAKE3 trees), all but the three tests that need the heavy slot (load averages: 34.54 50.22 51.67)
+guard: 34.54 50.22 51.67 load before; limit 5800 MB
+error: unexpected argument '--test batch --test bundle_statement --test falcon --test field256 --test formt --test node_main --test node_mode1 --test ntt --test opening_once --test spbcs_vectors --test stamp --test transcript_binding --test wallet_key --test wallet_mode1_mutation --test wallet_mode1_vectors --test wallet_mutation --test wallet_prove --test wallet_vectors --test wallet_witness_gen ' found
+guard: peak 1 MB (largest single process, sampled 10/s); exit 1
+== (the line above was a shell quoting error of the run script, not a test result) cat1t + blake3 again (load averages: 32.37 48.97 51.20)
+guard: 32.37 48.97 51.20 load before; limit 5800 MB
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-fd3b1bc62756d252)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/batch.rs (target/release/deps/batch-799686a725efa7a9)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.51s
+     Running tests/bundle_statement.rs (target/release/deps/bundle_statement-bbde7f469e366910)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.72s
+     Running tests/falcon.rs (target/release/deps/falcon-a2dbb01b90e696a0)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.73s
+     Running tests/field256.rs (target/release/deps/field256-851295515aae2b9c)
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+     Running tests/formt.rs (target/release/deps/formt-38c3dd103d1cf202)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running tests/node_main.rs (target/release/deps/node_main-522b9d74a91487ef)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.58s
+     Running tests/node_mode1.rs (target/release/deps/node_mode1-3d696f463bb27201)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.79s
+     Running tests/ntt.rs (target/release/deps/ntt-a63f098b63e4afbe)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+     Running tests/opening_once.rs (target/release/deps/opening_once-d0c428af709e745c)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.25s
+     Running tests/spbcs_vectors.rs (target/release/deps/spbcs_vectors-57ad17694b38846d)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.95s
+     Running tests/stamp.rs (target/release/deps/stamp-cbca6764a38fe37c)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-59de560dc24b8167)
+test a_proof_is_bound_to_every_field_of_the_identifier ... FAILED
+thread 'a_proof_is_bound_to_every_field_of_the_identifier' (15832739) panicked at tests/transcript_binding.rs:92:9:
+assertion `left != right` failed
+test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 32.36s
+error: test failed, to rerun pass `--test transcript_binding`
+     Running tests/wallet_key.rs (target/release/deps/wallet_key-9b63f616d499f7f3)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 18.55s
+     Running tests/wallet_mode1_mutation.rs (target/release/deps/wallet_mode1_mutation-46c09b576234cf51)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 28.71s
+     Running tests/wallet_mode1_vectors.rs (target/release/deps/wallet_mode1_vectors-5de75b9f714699ba)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 22.44s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-d08178c9d4c3d482)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 23.59s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-c937baeb660fe8ab)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.28s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-fb7b9abc79a8a776)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 28.34s
+     Running tests/wallet_witness_gen.rs (target/release/deps/wallet_witness_gen-93ffdf4c70f34613)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.69s
+error: 1 target failed:
+guard: peak 3981 MB (largest single process, sampled 10/s); exit 101
+== transcript_binding after its salt variant was made to differ from the 512-bit default and the cap layer added, both builds
+guard: 84.49 64.24 56.64 load before; limit 5800 MB
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 32.58s
+guard: peak 1552 MB (largest single process, sampled 10/s); exit 0
+guard: 78.71 66.57 58.08 load before; limit 5800 MB
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.29s
+guard: peak 1342 MB (largest single process, sampled 10/s); exit 0
+== vendored: recursion with challenge256, cell128, merkle-blake3 (library, end to end, zero knowledge) (load averages: 25.58 31.37 43.13)
+guard: 25.58 31.37 43.13 load before; limit 5800 MB
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_recursion-a7c69121f9700c28)
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.64s
+     Running tests/recursion_end_to_end.rs (../yugen-proof-b2/target/release/deps/recursion_end_to_end-323b476a55dc4bf2)
+test result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 26.82s
+     Running tests/zk_recursion.rs (../yugen-proof-b2/target/release/deps/zk_recursion-ace4836d4cfab0f2)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.85s
+guard: peak 4132 MB (largest single process, sampled 10/s); exit 0

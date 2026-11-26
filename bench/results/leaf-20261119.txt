@@ -1,0 +1,57 @@
+=== 2026-11-19T10:44:53Z leafbench prove 1 zk 7 (threads 1); load averages: 3.90 3.99 4.08
+guard: 3.90 3.99 4.08 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+SETUP build 0.179s fill 0.006s setup 0.282s
+PROVE rate 1/2 zk threads 1: prove median 0.153s (first 0.168s, min 0.152s) verify median 117.42ms proof 394288 B rss-end 533 MB
+          1090093056  maximum resident set size
+          1029981384  peak memory footprint
+guard: peak 1039 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:44:56Z leafbench prove 1 zk 7 (threads 4); load averages: 3.82 3.98 4.08
+guard: 3.82 3.98 4.08 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+SETUP build 0.180s fill 0.006s setup 0.276s
+PROVE rate 1/2 zk threads 4: prove median 0.095s (first 0.108s, min 0.092s) verify median 117.63ms proof 394288 B rss-end 536 MB
+          1093500928  maximum resident set size
+          1033340128  peak memory footprint
+guard: peak 1042 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:44:58Z leafbench prove 2 zk 7 (threads 1); load averages: 3.82 3.98 4.08
+guard: 3.82 3.98 4.08 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+SETUP build 0.181s fill 0.006s setup 0.285s
+PROVE rate 1/4 zk threads 1: prove median 0.176s (first 0.193s, min 0.175s) verify median 119.28ms proof 294992 B rss-end 577 MB
+          1115553792  maximum resident set size
+          1055442120  peak memory footprint
+guard: peak 1063 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:45:01Z leafbench prove 2 zk 7 (threads 4); load averages: 4.08 4.02 4.09
+guard: 4.08 4.02 4.09 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+SETUP build 0.182s fill 0.006s setup 0.279s
+PROVE rate 1/4 zk threads 4: prove median 0.103s (first 0.116s, min 0.101s) verify median 118.19ms proof 294992 B rss-end 581 MB
+          1119567872  maximum resident set size
+          1059407072  peak memory footprint
+guard: peak 1067 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:45:03Z leafbench prove 3 zk 7 (threads 1); load averages: 4.08 4.02 4.09
+guard: 4.08 4.02 4.09 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+SETUP build 0.182s fill 0.006s setup 0.284s
+PROVE rate 1/8 zk threads 1: prove median 0.232s (first 0.250s, min 0.231s) verify median 117.67ms proof 275792 B rss-end 695 MB
+          1257586688  maximum resident set size
+          1197557056  peak memory footprint
+guard: peak 1199 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:45:06Z leafbench prove 3 zk 7 (threads 4); load averages: 4.47 4.11 4.12
+guard: 4.47 4.11 4.12 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+SETUP build 0.180s fill 0.006s setup 0.275s
+PROVE rate 1/8 zk threads 4: prove median 0.117s (first 0.136s, min 0.116s) verify median 117.53ms proof 275792 B rss-end 697 MB
+          1259175936  maximum resident set size
+          1199080768  peak memory footprint
+guard: peak 1200 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:45:08Z leafbench prove 3 plain 7 (threads 1); load averages: 4.47 4.11 4.12
+guard: 4.47 4.11 4.12 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+FRI plain: oracles 3 index_bits 15
+SETUP build 0.182s fill 0.006s setup 0.142s
+PROVE rate 1/8 plain threads 1: prove median 0.034s (first 0.035s, min 0.034s) verify median 15.25ms proof 144240 B rss-end 509 MB
+           534003712  maximum resident set size
+           474252080  peak memory footprint
+guard: peak 509 MB (largest single process, sampled 10/s); exit 0

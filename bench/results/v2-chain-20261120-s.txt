@@ -1,0 +1,53 @@
+=== 2026-11-20T07:07:01Z UNTIMED heavy (rc 0, after 0 refusals): wt/s045/target/recbench-v uplan wt/s045/target/v2 3 1 2 ; load averages: 9.00 7.26 5.50
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-uplan, load 8.15, free 77%
+UPLAN level-0 system, main built for 64 wiring variables: natural rows ZERO 3398074 AND 3946423 IMUL 0 BMUL 881428, private words 7556070; stated rows [16777216, 16777216, 0, 4194304], private words 33554432; wiring variables 72
+UPLAN level-0 system, main built for 72 wiring variables: natural rows ZERO 3398138 AND 3946423 IMUL 0 BMUL 881428, private words 7556070; stated rows [16777216, 16777216, 0, 4194304], private words 33554432; wiring variables 72
+UPLAN level-0 main k=1: rows AND 156525 BMUL 1857 ZERO 42807, private words 203561
+UPLAN merge main a=2: rows AND 357255 BMUL 5527 ZERO 109318, private words 481807, public words 1226 (level-0 main: 1226)
+UPLAN round 1: table 3856 of 8192 words; merge slot recorded in 2.05s wall 1.99s cpu, 6962 constants, 3106 not in the table; 4922 MB
+UPLAN round 2: table 6962 of 8192 words; merge slot recorded in 1.94s wall 1.92s cpu, 6962 constants, 0 not in the table; 4714 MB
+STAT merge residue (transcript, sumchecks, cap layers, terminal codeword): gates 2467670 AND 531635 IMUL 0 BMUL 110411 ZERO 164444 rows(AND+BMUL+ZERO) 806490 words: const 6962 inout 1519 witness 8751 internal 914746
+STAT merge residue (transcript, sumchecks, cap layers, terminal codeword): operand terms AND 8615372 BMUL 1751424 ZERO 2336228: 12703024
+STAT merge query group (5 queries): gates 252381 AND 76628 IMUL 0 BMUL 11844 ZERO 45486 rows(AND+BMUL+ZERO) 133958 words: const 175 inout 1125 witness 2320 internal 136262
+STAT merge query group (5 queries): operand terms AND 1221116 BMUL 126264 ZERO 845037: 2192417
+USLOT merge slot: 192 queries in 39 groups of 5; AND 5588999 BMUL 744847 ZERO 2700298 words 11023556 (inout 1519)
+UPLAN merge system a=2: natural rows ZERO 7003920 AND 14334862 BMUL 1798950, private words 28284098; both systems: rows 2^[24, 24, 0, 22], 33554432 private words, 1226 public words, 8192 constants (6962 in use): THE SAME VERIFIER INPUTS
+SLOT with query groups written: wt/s045/target/v2/uslot.cs, .res.cs, .grp.cs, .lay
+UPLAN keys: level 0 9dc2f717779e05bcf346ee64cfebaeadf5f889776494af6f512d5af08dfb00c5, merge 74fe89308c83314d5bd287d25fe114b8f3ec8359e54cf80aad449a23810ab739; wiring variables 72; WROTE wt/s045/target/v2/upad.bin and wt/s045/target/v2/uslot.*
+FOOTPRINT at exit 0.63 GiB, largest of the process 11.41 GiB
+         12251800744  peak memory footprint
+heavy slot done: rc 0, peak 10240 MB, 22 s
+=== 2026-11-20T07:07:18Z UNTIMED heavy (rc 0, after 0 refusals): wt/s045/target/recbench-v unode0 wt/s045/target/v2 3 ; load averages: 8.64 7.26 5.54
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-unode0, load 9.00, free 74%
+BATCH level-0 main witness with 4 batching sumchecks over 1 slots: 0.21s wall, 0.60 core-seconds, 2242 MB
+BUILD uniform level-0 node k=1: main rows AND 156525 BMUL 1857 ZERO 42807; whole AND 16777216 BMUL 4194304 ZERO 16777216 private words 33554432; public words 1226
+KEYS of one slot, built once per slot shape: 1.16s wall, 1.43 core-seconds, 4331 MB
+KEYS of main and the stamp of 1 copies, per node: 0.87s wall, 0.92 core-seconds, 3769 MB
+OUTER uniform level-0 k=1 setup 0.54s wall 0.54s cpu, 6403 MB
+OUTER uniform level-0 k=1 rate 1/8: prove 7.12s wall, 17.08 core-seconds, proof 754864 bytes, 1226 public words (9808 bytes); 283 MB resident after
+WROTE wt/s045/target/v2/unode0.proof and .inout
+FOOTPRINT at exit 0.42 GiB, largest of the process 11.78 GiB
+         12645673064  peak memory footprint
+heavy slot done: rc 0, peak 11264 MB, 17 s
+=== 2026-11-20T07:07:38Z UNTIMED heavy (rc 0, after 0 refusals): wt/s045/target/recbench-v uwit wt/s045/target/v2 3 1 ; load averages: 18.19 9.46 6.36
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-uwit1, load 8.64, free 62%
+UWITNESS merge slot on the level-0 proof (kind 0): 0.07s wall, 0.07 core-seconds, 3457 MB
+USLOT holds on the level-0 proof; REFUSED: the other kind, the other key, a changed carried claim, a changed key word, a changed proof byte, a changed opening byte
+FOOTPRINT at exit 0.51 GiB, largest of the process 8.81 GiB
+          9464619168  peak memory footprint
+heavy slot done: rc 0, peak 7845 MB, 20 s
+=== 2026-11-20T07:08:08Z UNTIMED heavy (rc 137, after 0 refusals): wt/s045/target/recbench-v unode wt/s045/target/v2 3 1 ; load averages: 16.18 9.84 6.61
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: b2-p-unode1, load 18.19, free 68%
+BATCH families built in 2.10s wall 2.14 core-seconds: terms [2882692, 328033, 995, 590567, 17677211, 0], variables [57, 29, 28, 36, 72, 72]; 3468 MB
+BATCH merge main witness (level 1) with 6 batching sumchecks over 2 slots: 2.20s wall, 4.69 core-seconds, 3537 MB
+REFUSED by main: a changed proof-count cell, a false wiring claim of the child proof, a child stating another level-0 key
+BUILD merge node level 1 a=2: main rows AND 357255 BMUL 5527 ZERO 109318; whole AND 16777216 BMUL 4194304 ZERO 16777216 private words 33554432; public words 1226; flags f0 1 fM 0
+KEYS of one slot, built once per slot shape: 1.25s wall, 1.49 core-seconds, 7107 MB
+KEYS of main and the stamp of 2 copies, per node: 0.98s wall, 0.99 core-seconds, 5361 MB
+OUTER merge level 1 a=2 setup 0.72s wall 0.73s cpu, 6371 MB
+KILLED: 14336 MB over 12288 MB
+STOPPED at node1 2026-11-20T07:08:08Z

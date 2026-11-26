@@ -1,0 +1,64 @@
+== this repository, default build: wallet_key wallet_prove wallet_vectors transcript_binding zk_statistics (load averages: 2.41 2.38 3.59)
+guard: 2.41 2.38 3.59 load before; limit 5600 MB
+     Running tests/wallet_key.rs (target/release/deps/wallet_key-739ec142b1ada7ed)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.43s
+guard: peak 1524 MB (largest single process, sampled 10/s); exit 0
+guard: 3.95 2.72 3.69 load before; limit 5600 MB
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-d67ed3d347097934)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.48s
+guard: peak 893 MB (largest single process, sampled 10/s); exit 0
+guard: 5.21 3.08 3.79 load before; limit 5600 MB
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-5d17768eadacc689)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.79s
+guard: peak 1026 MB (largest single process, sampled 10/s); exit 0
+guard: 10.03 4.57 4.31 load before; limit 5600 MB
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-47d8b7e8d8a0bd40)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 18.41s
+guard: peak 1720 MB (largest single process, sampled 10/s); exit 0
+guard: 16.41 6.69 5.09 load before; limit 5600 MB
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-fb76d186b952c47a)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 29.98s
+guard: peak 922 MB (largest single process, sampled 10/s); exit 0
+== vendored: binius-verifier binius-prover binius-spartan-frontend binius-spartan-verifier binius-spartan-prover, lib and tests
+guard: 14.03 7.48 5.46 load before; limit 5600 MB
+     Running unittests src/lib.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/binius_prover-7ba10b874c181aba)
+test result: ok. 92 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.12s
+     Running tests/prove_verify.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/prove_verify-ddd5be63591716ce)
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.94s
+     Running tests/shift.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/shift-4c6b9a19b987c3ac)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/binius_spartan_frontend-99efecb99ffbaa79)
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/binius_spartan_prover-ba29b156b6bf84a8)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/integration_test.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/integration_test-4b1cc84a0cce0dd5)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/proof_size_exactness_test.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/proof_size_exactness_test-1c9072287ea2c172)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/wrapper_integration_test.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/wrapper_integration_test-884578ea3a6f33ab)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running unittests src/lib.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/binius_spartan_verifier-c18a838e8d680578)
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/proof_size_test.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/proof_size_test-f117f1108cc9b2f1)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../yugen-proof-b2/wt/walletmem/target/release/deps/binius_verifier-166e8455d6b42b60)
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+guard: peak 2306 MB (largest single process, sampled 10/s); exit 0
+done
+== step c (load averages: 36.60 22.64 13.44): this repository wallet_witness_gen wallet_key wallet_prove wallet_vectors
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.79s
+guard: peak 428 MB (largest single process, sampled 10/s); exit 0
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.23s
+guard: peak 1399 MB (largest single process, sampled 10/s); exit 0
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.83s
+guard: peak 900 MB (largest single process, sampled 10/s); exit 0
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 39.99s
+guard: peak 1030 MB (largest single process, sampled 10/s); exit 0
+== vendored: binius-frontend lib and tests
+test result: ok. 273 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.87s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 22.58s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+guard: peak 683 MB (largest single process, sampled 10/s); exit 0
+done

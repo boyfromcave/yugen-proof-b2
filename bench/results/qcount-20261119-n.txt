@@ -1,0 +1,74 @@
+QCOUNT rate 1/8 184 queries cap 7 unit 2: residue AND 607291 BMUL 159150 words 1197677; group AND 21008 (pad 32768) BMUL 8122 (pad 8192) words 43151 (pad 65536); slot AND 3610187 (2^22) BMUL 912744 (2^20) words 7205512 (2^23); terms group 643523 residue 16682256
+QCOUNT rate 1/8 184 queries cap 5 unit 2: residue AND 527611 BMUL 159150 words 1069607; group AND 24328 (pad 32768) BMUL 4442 (pad 8192) words 44631 (pad 65536); slot AND 3533827 (2^22) BMUL 909064 (2^20) words 7078922 (2^23); terms group 716173 residue 14543536
+QCOUNT rate 1/8 184 queries cap 4 unit 2: residue AND 514331 BMUL 159150 words 1048202; group AND 25988 (pad 32768) BMUL 3882 (pad 4096) words 46651 (pad 65536); slot AND 3522207 (2^22) BMUL 535768 (2^20) words 7059537 (2^23); terms group 758898 residue 14189221
+QCOUNT rate 1/8 184 queries cap 3 unit 2: residue AND 507691 BMUL 159150 words 1037537; group AND 27648 (pad 32768) BMUL 3642 (pad 4096) words 48991 (pad 65536); slot AND 3517227 (2^22) BMUL 535528 (2^20) words 7051212 (2^23); terms group 803223 residue 14010776
+QCOUNT rate 1/8 184 queries cap 3 unit 4: residue AND 507691 BMUL 159150 words 1037537; group AND 55292 (pad 65536) BMUL 7156 (pad 8192) words 97711 (pad 131072); slot AND 3512103 (2^22) BMUL 534946 (2^20) words 7034396 (2^23); terms group 1605686 residue 14010776
+QCOUNT rate 1/8 184 queries cap 4 unit 4: residue AND 514331 BMUL 159150 words 1048202; group AND 51972 (pad 65536) BMUL 7636 (pad 8192) words 93031 (pad 131072); slot AND 3515423 (2^22) BMUL 535426 (2^20) words 7040381 (2^23); terms group 1517036 residue 14189221
+QCOUNT rate 1/8 184 queries cap 5 unit 4: residue AND 527611 BMUL 159150 words 1069607; group AND 48652 (pad 65536) BMUL 8756 (pad 16384) words 88991 (pad 131072); slot AND 3525383 (2^22) BMUL 905186 (2^20) words 7057746 (2^23); terms group 1431586 residue 14543536
+QCOUNT rate 1/4 226 queries cap 6 unit 2: residue AND 554671 BMUL 159172 words 1113278; group AND 21324 (pad 32768) BMUL 6484 (pad 8192) words 42839 (pad 65536); slot AND 4246011 (2^23) BMUL 1083160 (2^21) words 8497057 (2^24); terms group 663870 residue 15281202
+QCOUNT rate 1/4 226 queries cap 5 unit 4: residue AND 528111 BMUL 159172 words 1070640; group AND 45964 (pad 65536) BMUL 10312 (pad 16384) words 87903 (pad 131072); slot AND 4244091 (2^23) BMUL 1086988 (2^21) words 8499483 (2^24); terms group 1405302 residue 14563321
+QCOUNT rate 1/4 226 queries cap 4 unit 4: residue AND 514831 BMUL 159172 words 1049235; group AND 49284 (pad 65536) BMUL 9192 (pad 16384) words 91943 (pad 131072); slot AND 4234131 (2^23) BMUL 1085868 (2^21) words 8482118 (2^24); terms group 1490752 residue 14209006
+QCOUNT rate 1/4 226 queries cap 3 unit 4: residue AND 508191 BMUL 159172 words 1038570; group AND 52604 (pad 65536) BMUL 8712 (pad 16384) words 96623 (pad 131072); slot AND 4230811 (2^23) BMUL 1085388 (2^21) words 8476133 (2^24); terms group 1579402 residue 14030561
+QCOUNT rate 1/4 226 queries cap 5 unit 3: residue AND 528111 BMUL 159172 words 1070640; group AND 35800 (pad 65536) BMUL 7798 (pad 8192) words 69988 (pad 131072); slot AND 5479111 (2^23) BMUL 781370 (2^20) words 10971936 (2^24); terms group 1078524 residue 14563321
+QCOUNT rate 1/4 226 queries cap 4 unit 3: residue AND 514831 BMUL 159172 words 1049235; group AND 38420 (pad 65536) BMUL 6958 (pad 8192) words 73403 (pad 131072); slot AND 5468451 (2^23) BMUL 780530 (2^20) words 10953946 (2^24); terms group 1145014 residue 14209006
+QCOUNT leaf rate 1/8 184 queries cap 5 unit 2: 92 groups; residue AND 673566 BMUL 96489 words 1102771; group AND 29500 (pad 32768) BMUL 4842 (pad 8192) words 54607 (pad 65536); slot AND 3684954 (2^22) BMUL 846803 (2^20) ZERO 3228122 words 7120306 (2^23), inout 512; terms group 852610 residue 14647207
+          3086879672  peak memory footprint
+QCOUNT leaf rate 1/8 184 queries cap 4 unit 2: 92 groups; residue AND 657630 BMUL 96489 words 1077085; group AND 31492 (pad 32768) BMUL 4170 (pad 8192) words 56647 (pad 65536); slot AND 3671010 (2^22) BMUL 846131 (2^20) ZERO 3219812 words 7097044 (2^23), inout 512; terms group 903880 residue 14222029
+          2976648000  peak memory footprint
+QCOUNT leaf rate 1/8 184 queries cap 3 unit 2: 92 groups; residue AND 649662 BMUL 96489 words 1064287; group AND 33484 (pad 65536) BMUL 3882 (pad 4096) words 59263 (pad 65536); slot AND 6646922 (2^23) BMUL 473107 (2^19) ZERO 3216230 words 7087054 (2^23), inout 512; terms group 957070 residue 14007895
+          3549220080  peak memory footprint
+thread 'main' (18122183) panicked at src/params.rs:383:28:
+           287769224  peak memory footprint
+thread 'main' (18122307) panicked at src/params.rs:383:28:
+           288096904  peak memory footprint
+thread 'main' (18122399) panicked at src/params.rs:383:28:
+           287589000  peak memory footprint
+thread 'main' (18122537) panicked at src/params.rs:383:28:
+           287670920  peak memory footprint
+thread 'main' (18122620) panicked at src/params.rs:383:28:
+           287703688  peak memory footprint
+QCOUNT leaf rate 1/8 107 queries cap 5 unit 5: 22 groups; residue AND 626330 BMUL 93419 words 1019374; group AND 76284 (pad 131072) BMUL 11064 (pad 16384) words 138488 (pad 262144); slot AND 3455126 (2^22) BMUL 448547 (2^19) ZERO 1623497 words 6662294 (2^23), inout 512; terms group 2158360 residue 13303394
+          2537556512  peak memory footprint
+QCOUNT leaf rate 1/8 107 queries cap 5 unit 6: 18 groups; residue AND 626330 BMUL 93419 words 1019372; group AND 89512 (pad 131072) BMUL 13264 (pad 16384) words 159931 (pad 262144); slot AND 2944066 (2^22) BMUL 385211 (2^19) ZERO 1366529 words 5635159 (2^23), inout 512; terms group 2552949 residue 13303390
+          2507475416  peak memory footprint
+QCOUNT leaf rate 1/8 107 queries cap 6 unit 5: 22 groups; residue AND 658202 BMUL 93419 words 1070542; group AND 71148 (pad 131072) BMUL 14664 (pad 16384) words 134654 (pad 262144); slot AND 3481862 (2^22) BMUL 452147 (2^19) ZERO 1639079 words 6708860 (2^23), inout 512; terms group 2036902 residue 14164856
+          2806418120  peak memory footprint
+QCOUNT leaf rate 1/8 107 queries cap 4 unit 5: 22 groups; residue AND 610394 BMUL 93419 words 993688; group AND 81420 (pad 131072) BMUL 9384 (pad 16384) words 144626 (pad 262144); slot AND 3444326 (2^22) BMUL 446867 (2^19) ZERO 1617077 words 6643130 (2^23), inout 512; terms group 2289418 residue 12878216
+          2423835024  peak memory footprint
+QCOUNT leaf rate 1/8 107 queries cap 5 unit 2: 54 groups; residue AND 626330 BMUL 93419 words 1019372; group AND 29840 (pad 32768) BMUL 4464 (pad 8192) words 54139 (pad 65536); slot AND 2392874 (2^22) BMUL 532059 (2^20) ZERO 1955149 words 4546327 (2^23), inout 512; terms group 851247 residue 13303390
+          2410088920  peak memory footprint
+QCOUNT leaf rate 1/8 226 queries cap 5 unit 5: 46 groups; residue AND 674170 BMUL 96557 words 1103639; group AND 75460 (pad 131072) BMUL 11913 (pad 16384) words 139153 (pad 262144); slot AND 6647870 (2^23) BMUL 845750 (2^20) ZERO 3224042 words 13038424 (2^24), inout 512; terms group 2161702 residue 14671081
+          3754347952  peak memory footprint
+ZKREC-CENSUS path .square_transpose: AND 229966 BMUL 0 IMUL 0 LINEAR 1149810 ZERO 0
+guard: KILLED at 5801 MB (limit 5800 MB)
+ZKREC-CENSUS path .square_transpose: AND 229966 BMUL 0 IMUL 0 LINEAR 1149810 ZERO 0
+guard: KILLED at 5840 MB (limit 5800 MB)
+ZKREC-CENSUS path .square_transpose: AND 229966 BMUL 0 IMUL 0 LINEAR 1149810 ZERO 0
+guard: KILLED at 5816 MB (limit 5800 MB)
+ZKREC-CENSUS path .square_transpose: AND 229966 BMUL 0 IMUL 0 LINEAR 1149810 ZERO 0
+guard: KILLED at 5809 MB (limit 5800 MB)
+ZKREC-CENSUS path .square_transpose: AND 229966 BMUL 0 IMUL 0 LINEAR 1149810 ZERO 0
+STAT leaf slot as a single circuit, 184 queries, cap 5: gates 12332726 AND 3387198 IMUL 0 BMUL 530305 ZERO 1774076 rows(AND+BMUL+ZERO) 5691579 words: const 3578 inout 512 witness 88344 internal 5887708
+STAT leaf slot as a single circuit, 184 queries, cap 5: operand terms AND 52913278 BMUL 7160790 ZERO 32772869: 92846937
+          8161942752  peak memory footprint
+heavy slot busy: arklib-c1-build 16:27:52
+heavy slot busy: arklib-c1-build 16:27:52
+QCOUNT rate 1/4 226 queries cap 5 unit 5: residue AND 528111 BMUL 163268 words 1079858; group AND 58780 (pad 65536) BMUL 12826 (pad 16384) words 113672 (pad 131072); slot AND 3536011 (2^22) BMUL 913374 (2^20) words 7092678 (2^23); terms group 1780431 residue 14580727
+QCOUNT rate 1/4 226 queries cap 5 unit 6: residue AND 528111 BMUL 163268 words 1079856; group AND 68944 (pad 131072) BMUL 15340 (pad 16384) words 131587 (pad 262144); slot AND 5446719 (2^23) BMUL 784816 (2^20) words 10911679 (2^24); terms group 2107209 residue 14580723
+QCOUNT rate 1/4 226 queries cap 6 unit 5: residue AND 554671 BMUL 163268 words 1122498; group AND 54500 (pad 65536) BMUL 15826 (pad 16384) words 109837 (pad 131072); slot AND 3558291 (2^22) BMUL 916374 (2^20) words 7131483 (2^23); terms group 1679216 residue 15298612
+QCOUNT rate 1/8 107 queries cap 5 unit 6: residue AND 480739 BMUL 160176 words 995851; group AND 73996 (pad 131072) BMUL 12064 (pad 16384) words 132979 (pad 262144); slot AND 2782959 (2^22) BMUL 450768 (2^19) words 5586186 (2^23); terms group 2143638 residue 13222430
+QCOUNT rate 1/8 107 queries cap 5 unit 5: residue AND 480739 BMUL 160176 words 995853; group AND 62964 (pad 65536) BMUL 10064 (pad 16384) words 114689 (pad 131072); slot AND 1919959 (2^21) BMUL 514304 (2^19) words 3863962 (2^22); terms group 1810126 residue 13222434
+QCOUNT rate 1/8 107 queries cap 5 unit 2: residue AND 480739 BMUL 160176 words 995851; group AND 24668 (pad 32768) BMUL 4064 (pad 4096) words 44419 (pad 65536); slot AND 2242111 (2^22) BMUL 381328 (2^19) words 4514586 (2^23); terms group 714810 residue 13222430
+QCOUNT rate 1/16 80 queries cap 5 unit 6: residue AND 463618 BMUL 158596 words 964196; group AND 83980 (pad 131072) BMUL 12688 (pad 16384) words 148479 (pad 262144); slot AND 2251534 (2^22) BMUL 384276 (2^19) words 4521455 (2^23); terms group 2400474 residue 12725288
+QCOUNT rate 1/16 80 queries cap 5 unit 5: residue AND 463618 BMUL 158596 words 964192; group AND 71492 (pad 131072) BMUL 10576 (pad 16384) words 128205 (pad 131072); slot AND 2501190 (2^22) BMUL 414932 (2^19) words 3059385 (2^22); terms group 2027888 residue 12725280
+--- counts at the expected revision-9 query counts (192, 111, 82, 235/236), cap 5
+QCOUNT rate 1/8 192 queries cap 5 unit 2: residue AND 527615 BMUL 163246 words 1078847; group AND 24328 (pad 32768) BMUL 4442 (pad 8192) words 44631 (pad 65536); slot AND 3664903 (2^22) BMUL 945928 (2^20) words 7350306 (2^23); terms group 716173 residue 14561118
+QCOUNT rate 1/8 111 queries cap 5 unit 5: residue AND 480741 BMUL 160176 words 995866; group AND 62964 (pad 65536) BMUL 10064 (pad 16384) words 114689 (pad 131072); slot AND 1985497 (2^21) BMUL 530688 (2^20) words 3995047 (2^22); terms group 1810126 residue 13222526
+QCOUNT rate 1/16 82 queries cap 5 unit 4: residue AND 463619 BMUL 158596 words 964200; group AND 55988 (pad 65536) BMUL 8464 (pad 16384) words 98999 (pad 131072); slot AND 1830327 (2^21) BMUL 494740 (2^19) words 3685547 (2^22); terms group 1600356 residue 12725329
+QCOUNT rate 1/16 82 queries cap 5 unit 5: residue AND 463619 BMUL 158596 words 964201; group AND 71492 (pad 131072) BMUL 10576 (pad 16384) words 128205 (pad 131072); slot AND 2632263 (2^22) BMUL 431316 (2^19) words 3190466 (2^22); terms group 2027888 residue 12725331
+QCOUNT rate 1/4 235 queries cap 5 unit 5: residue AND 528699 BMUL 163268 words 1080464; group AND 58780 (pad 65536) BMUL 12826 (pad 16384) words 113672 (pad 131072); slot AND 3602135 (2^22) BMUL 929758 (2^20) words 7224356 (2^23); terms group 1780431 residue 14601367
+QCOUNT rate 1/4 236 queries cap 5 unit 5: residue AND 528699 BMUL 163268 words 1080471; group AND 58780 (pad 65536) BMUL 12826 (pad 16384) words 113672 (pad 131072); slot AND 3667671 (2^22) BMUL 946142 (2^20) words 7355435 (2^23); terms group 1780431 residue 14601381
+QCOUNT leaf rate 1/8 192 queries cap 5 unit 2: 96 groups; residue AND 673570 BMUL 96489 words 1102795; group AND 29500 (pad 32768) BMUL 4842 (pad 8192) words 54607 (pad 65536); slot AND 3816030 (2^22) BMUL 879571 (2^20) ZERO 3359214 words 7382474 (2^23), inout 512; terms group 852610 residue 14647387
+QCOUNT leaf rate 1/8 111 queries cap 5 unit 2: 56 groups; residue AND 626332 BMUL 93419 words 1019384; group AND 29840 (pad 32768) BMUL 4464 (pad 8192) words 54139 (pad 65536); slot AND 2458412 (2^22) BMUL 548443 (2^20) ZERO 2020695 words 4677411 (2^23), inout 512; terms group 851247 residue 13303480
+QCOUNT leaf rate 1/8 111 queries cap 5 unit 4: 28 groups; residue AND 626332 BMUL 93419 words 1019384; group AND 59676 (pad 65536) BMUL 8864 (pad 16384) words 107035 (pad 131072); slot AND 2455480 (2^22) BMUL 544651 (2^20) ZERO 2004913 words 4664771 (2^23), inout 512; terms group 1702098 residue 13303480
+QCOUNT leaf rate 1/8 111 queries cap 5 unit 5: 23 groups; residue AND 626332 BMUL 93419 words 1019387; group AND 76284 (pad 131072) BMUL 11064 (pad 16384) words 138488 (pad 262144); slot AND 3586200 (2^22) BMUL 464931 (2^19) ZERO 1689044 words 6924451 (2^23), inout 512; terms group 2158360 residue 13303486

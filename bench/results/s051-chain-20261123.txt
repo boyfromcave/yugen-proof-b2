@@ -1,0 +1,79 @@
+== vplan target/v51 2 ; load averages: 8.00 7.79 7.43
+VPLAN internal-0 system for 64 wiring variables: natural rows ZERO 7604305 AND 8179239 BMUL 1932795, private 16001525; stated rows [8388608, 8388608, 0, 4194304], private 16777216; wiring variables 70
+VPLAN internal-0 system for 70 wiring variables: natural rows ZERO 7604329 AND 8179239 BMUL 1932795, private 16001525; stated rows [8388608, 8388608, 0, 4194304], private 16777216; wiring variables 70
+VPLAN main t0: AND 302624 BMUL 4358 ZERO 90133, private 404783, public 949
+VPLAN main t: AND 306247 BMUL 4378 ZERO 90158, private 408467, public 949
+VPLAN main i: AND 301430 BMUL 4360 ZERO 90134, private 403587, public 949
+VPLAN main i0: AND 185371 BMUL 2550 ZERO 51890, private 243714, public 949
+VPLAN round 1: table 3878 of 8192; three slots recorded, 9766 new constants; 3013 MB
+VPLAN round 2: table 7134 of 8192; three slots recorded, 0 new constants; 2668 MB
+VPLAN kind t0 wiring variables 70 (rows padded to the stated powers of two, private words to the stated multiple, one constant table); 316 MB
+VPLAN kind t wiring variables 70 (rows padded to the stated powers of two, private words to the stated multiple, one constant table); 315 MB
+VPLAN kind i wiring variables 70 (rows padded to the stated powers of two, private words to the stated multiple, one constant table); 315 MB
+VPLAN kind i0 wiring variables 70 (rows padded to the stated powers of two, private words to the stated multiple, one constant table); 315 MB
+VPLAN batching (top main): 5 groups, variables [59, 29, 28, 36, 72], n_max 72, mu true, verifier messages 74, prover elements 459; folded group 72 variables: 144 round coefficients + 1 final = 145 transcript elements, 4 claims (2 slots x carried + own); all groups 459 coefficients
+VPLAN one shape: rows 2^[23, 23, 0, 22], 16777216 private words, 949 public words; wiring variables 70
+VPLAN keys: K0 (top-0) e3e3d77079842f023570629d3b12b04e8b4eb326b4a56b73acf3f87bbf1f75d2, KM (top) 61cfbdc668273ea8efa73f389f7555b630f5da8e96dbcc9b3d25eac674c2ba0b, KI (internal) 3d902e3ddf2a0f4525d35358712cad2a73b481a17a7688c046dd5be6b75229a9, KI0 (internal-0) cce888b79f88216e97342c21d5f48f0139023001acad86759a441a098a175218
+         13560474376  peak memory footprint
+heavy slot done: rc 0, peak 11264 MB, 76 s
+== vstep target/v51 2 2 2 i0L ; load averages: 6.75 7.52 7.36
+refused: free memory 41% under 50%
+== vstep target/v51 2 2 2 i0L ; load averages: 5.82 7.09 7.21
+refused: free memory 34% under 50%
+== vstep target/v51 2 2 2 i0L ; load averages: 5.41 6.74 7.07
+refused: free memory 34% under 50%
+== vstep target/v51 2 2 2 i0L ; load averages: 5.78 6.61 7.00
+refused: free memory 34% under 50%
+== vstep target/v51 2 2 2 i0L ; load averages: 5.61 6.46 6.91
+         10810582472  peak memory footprint
+heavy slot done: rc 0, peak 8844 MB, 34 s
+== vstep target/v51 2 2 2 t0 ; load averages: 5.53 6.35 6.86
+         12640692184  peak memory footprint
+heavy slot done: rc 0, peak 11264 MB, 57 s
+== vstep target/v51 2 2 2 iL ; load averages: 6.90 6.52 6.88
+         12640544752  peak memory footprint
+heavy slot done: rc 0, peak 10240 MB, 51 s
+== vstep target/v51 2 2 2 t ; load averages: 5.91 6.30 6.78
+refused: free memory 48% under 50%
+== vstep target/v51 2 2 2 t ; load averages: 5.92 6.24 6.72
+refused: free memory 33% under 50%
+== vstep target/v51 2 2 2 t ; load averages: 4.48 5.81 6.53
+         12642035696  peak memory footprint
+heavy slot done: rc 0, peak 10240 MB, 52 s
+== vfinal target/v51 2 2 2 ; load averages: 6.66 6.33 6.69
+refused: free memory 47% under 50%
+== vfinal target/v51 2 2 2 ; load averages: 5.39 6.04 6.55
+VFINAL W* = sum_k eq(s, k) W_k at a random point; 81414165 terms in four shapes
+VFINAL stacked W* evaluator = the discharge at a random point; terms read (61508217, 81414165) (once, in the four shapes); 75.1 ms
+VFINAL root: level-1 top (merge depth 1)
+VFINAL root (n 2, k 2) verified, 3 threads, flag fW true: 108.6 ms best of [160.8, 117.5, 118.4, 114.6, 108.6] = proof with own wiring 29.4 + keys, leaf claims and the folded wiring claim 79.2; proof 777136 bytes; 2176 MB
+VFINAL REFUSED: digest, K0, KM, KI, KI0, fW, last claim word; the root under the other three identifiers
+         11879670784  peak memory footprint
+heavy slot done: rc 0, peak 9895 MB, 37 s
+== vstep target/v51 2 2 2 t0 ; load averages: 5.19 5.91 6.48
+refused: free memory 49% under 50%
+== vstep target/v51 2 2 2 t0 ; load averages: 4.80 5.70 6.37
+refused: free memory 48% under 50%
+== vstep target/v51 2 2 2 t0 ; load averages: 5.14 5.65 6.30
+VFORGE t0: another cell for the left Internal proof: refused, no witness (Unsatisfied(PopulateError { failures: [AssertionFailure { path: ".top0.half[0].E[0]", detail: "Word(0x39ec09ffb3e69fc3) != Word(0x0000000000000000)" }, Assertio)
+VFORGE t0: the left Internal proof's cell in slot A: refused, no witness (Unsatisfied(PopulateError { failures: [AssertionFailure { path: ".top0.half[0].E[0]", detail: "Word(0xb9fbdea6871f36b2) != Word(0x0000000000000000)" }, Assertio)
+VFORGE t0: a non-zero cell for the absent right proof: refused, no witness (Unsatisfied(PopulateError { failures: [AssertionFailure { path: ".BC-6: c_2[0] is zero without a right proof", detail: "Word(0x762c45502375bf6a) != Word(0x00000)
+VFORGE t0: the honest list has a witness, digest 0dd042cd275ad477226c0d64d10e27560fd2da265f2e10df742fc5b5bcc8d822
+         12641576920  peak memory footprint
+heavy slot done: rc 0, peak 10240 MB, 50 s
+== vstep target/v51 2 2 2 t ; load averages: 6.27 5.85 6.33
+refused: free memory 49% under 50%
+== vstep target/v51 2 2 2 t ; load averages: 5.89 5.79 6.27
+refused: free memory 38% under 50%
+== vstep target/v51 2 2 2 t ; load averages: 6.06 5.90 6.28
+VFORGE t: another cell for the left Internal proof: refused, no witness (Unsatisfied(PopulateError { failures: [AssertionFailure { path: ".top.half[0].E[0]", detail: "Word(0x7b34992614739c16) != Word(0x0000000000000000)" }, Assertion)
+VFORGE t: the left Internal proof's cell in slot A: refused, no witness (Unsatisfied(PopulateError { failures: [AssertionFailure { path: ".top.half[0].E[0]", detail: "Word(0x718521ff2962044f) != Word(0x0000000000000000)" }, Assertion)
+VFORGE t: a non-zero cell for the absent right proof: refused, no witness (Unsatisfied(PopulateError { failures: [AssertionFailure { path: ".BC-6: c_2[0] is zero without a right proof", detail: "Word(0x762c45502375bf6a) != Word(0x00000)
+VFORGE t: the honest list has a witness, digest 84c36d259ebe2d0a55b34bcade2abb869b4ac2ae70bde34aad5dbd358608402a
+         12640724976  peak memory footprint
+heavy slot done: rc 0, peak 10240 MB, 50 s
+SIZE i0L   769936
+SIZE t0   771856
+SIZE iL   775504
+SIZE t   777136
+DONE 2026-11-23T19:38:13Z head f6bb8f0

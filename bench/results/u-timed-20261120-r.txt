@@ -1,0 +1,12 @@
+=== load at start 4.76
+=== 2026-11-20T05:30:26Z TIMED (rc 0, after 0 refusals): wt/s045/target/release/examples/recbench-k4 ufinal target/u7 3 3 ; after the run load averages: 4.53 7.33 10.67
+heavy slot: b2-p-t-final3, load 4.76, free 73%
+FINAL leaf families: terms [2882692, 328033, 995, 590567]; the leaf circuit's wiring as a shape of 2882692 terms
+FINAL shape level 0: 17677179 terms, 68 variables, 362 parts of 9 table widths, 1312 copies; 4231 MB
+FINAL shape merge: 20561246 terms, 68 variables, 190 parts of 9 table widths, 570 copies; 4231 MB
+FINAL level-3 root verified on the one merge shape, 4 threads, 38238425 terms in 2 shapes, flags f0 true fM true: 100.8 ms best of [106.5, 100.8, 101.2, 104.7, 101.5] = reduction 1.5 + own wiring 29.4 + opening 2.6 + keys and four leaf claims 0.0 + carried wiring claims 67.3; proof 648176 bytes, 1194 public words; 4760 MB
+FINAL REFUSED: a changed digest word, level-0 key word, merge key word, flag f0, flag fM, carried leaf claim, last claim word, proof byte; the other kind's identifier
+FOOTPRINT at exit 1.01 GiB, largest of the process 4.82 GiB
+          5177414000  peak memory footprint
+heavy slot done: rc 0, peak 3914 MB, 13 s
+DONE final3 2026-11-20T05:30:26Z

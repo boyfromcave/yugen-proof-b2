@@ -1,0 +1,44 @@
+[package]
+name = "binius-recursion"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+binius-circuits = { path = "../circuits" }
+binius-core = { path = "../core" }
+binius-field = { path = "../field" }
+binius-frontend = { path = "../frontend" }
+binius-hash = { path = "../hash" }
+binius-hash-prover = { path = "../hash-prover" }
+binius-iop = { path = "../iop" }
+binius-spartan-frontend = { path = "../spartan-frontend" }
+binius-spartan-verifier = { path = "../spartan-verifier" }
+binius-ip = { path = "../ip" }
+binius-math = { path = "../math" }
+binius-transcript = { path = "../transcript" }
+binius-utils = { path = "../utils" }
+binius-verifier = { path = "../verifier" }
+digest.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+binius-compute = { path = "../compute" }
+bytemuck.workspace = true
+binius-iop-prover = { path = "../iop-prover" }
+binius-ip-prover = { path = "../ip-prover" }
+binius-math = { path = "../math", features = ["test-utils"] }
+binius-prover = { path = "../prover" }
+proptest.workspace = true
+rand.workspace = true
+sha2.workspace = true
+
+[features]
+# Yugen local change (VENDOR.md change 28): the in-circuit Merkle gadgets hash with BLAKE3,
+# matching `binius-hash/merkle-blake3`.
+merkle-blake3 = ["binius-hash/merkle-blake3"]
+# Yugen local change (VENDOR.md change 31): counter-mode SHA-256 streams in the spBCS transcript.
+stream-sha256-ctr = ["binius-transcript/stream-sha256-ctr"]

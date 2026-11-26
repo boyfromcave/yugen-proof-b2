@@ -1,0 +1,80 @@
+=== 2026-11-20T02:14:52Z TIMED (rc 0, after 6 refusals): target/release/examples/recbench-c1 ufinal target/u2 3 3 ; after the run load averages: 7.50 10.50 10.81
+heavy slot: b2-p-t-final3, load 7.14, free 72%
+FINAL leaf families: terms [2882692, 328033, 995, 590567]; the leaf circuit's wiring as a shape of 2882692 terms
+FINAL shape level 0: 18021747 terms, 68 variables, 374 parts of 9 table widths, 1324 copies; 4190 MB
+FINAL shape merge: 20532198 terms, 68 variables, 189 parts of 9 table widths, 569 copies; 4190 MB
+FINAL level-3 root verified on the one merge shape, 4 threads, 38553945 terms in 2 shapes, flags f0 true fM true: 107.6 ms best of [119.9, 118.6, 119.4, 109.8, 107.6] = reduction 1.3 + own wiring 33.5 + opening 2.2 + keys and four leaf claims 9.0 + carried wiring claims 61.5; proof 649984 bytes, 1194 public words; 4719 MB
+FINAL REFUSED: a changed digest word, level-0 key word, merge key word, flag f0, flag fM, carried leaf claim, last claim word, proof byte; the other kind's identifier
+FOOTPRINT at exit 0.96 GiB, largest of the process 4.79 GiB
+          5142270296  peak memory footprint
+heavy slot done: rc 0, peak 4045 MB, 11 s
+=== 2026-11-20T02:14:59Z TIMED (rc 0, after 0 refusals): target/release/examples/recbench-c1 ufinal target/u2 3 0 ; after the run load averages: 6.97 10.29 10.73
+heavy slot: b2-p-t-final0, load 7.50, free 72%
+FINAL leaf families: terms [2882692, 328033, 995, 590567]; the leaf circuit's wiring as a shape of 2882692 terms
+FINAL shape level 0: 18021747 terms, 68 variables, 374 parts of 9 table widths, 1324 copies; 2701 MB
+FINAL level-0 root verified on the one merge shape, 4 threads, 18021747 terms in 1 shapes, flags f0 false fM false: 47.7 ms best of [51.4, 49.5, 48.4, 47.7, 50.6] = reduction 1.2 + own wiring 32.2 + opening 2.2 + keys and four leaf claims 12.0 + carried wiring claims 0.0; proof 647200 bytes, 1194 public words; 3230 MB
+FINAL REFUSED: a changed digest word, level-0 key word, merge key word, flag f0, flag fM, carried leaf claim, last claim word, proof byte; the other kind's identifier
+FOOTPRINT at exit 0.79 GiB, largest of the process 3.09 GiB
+          3314109296  peak memory footprint
+heavy slot done: rc 0, peak 2291 MB, 7 s
+=== 2026-11-20T02:15:10Z TIMED (rc 0, after 0 refusals): target/release/examples/recbench-c1 unode0 target/u2 3 ; after the run load averages: 7.04 10.19 10.69
+heavy slot: b2-p-t-node0, load 6.97, free 71%
+BATCH level-0 main witness with 4 batching sumchecks over 1 slots: 0.18s wall, 0.69 core-seconds, 2126 MB
+BUILD uniform level-0 node k=1: main rows AND 156525 BMUL 1857 ZERO 42845; whole AND 4194304 BMUL 1048576 ZERO 4194304 private words 7602176; public words 1194
+KEYS of one slot, built once per slot shape: 1.16s wall, 1.47 core-seconds, 4460 MB
+KEYS of main and the stamp of 1 copies, per node: 0.20s wall, 0.24 core-seconds, 4557 MB
+OUTER uniform level-0 k=1 setup 0.27s wall 0.27s cpu, 4589 MB
+OUTER uniform level-0 k=1 rate 1/8: prove 1.86s wall, 6.12 core-seconds, proof 647392 bytes, 1194 public words (9552 bytes); 2914 MB resident after
+FOOTPRINT at exit 0.30 GiB, largest of the process 5.43 GiB
+          5829792520  peak memory footprint
+heavy slot done: rc 0, peak 4718 MB, 11 s
+=== 2026-11-20T02:15:29Z TIMED (rc 0, after 0 refusals): target/release/examples/recbench-c1 unode target/u2 3 1 ; after the run load averages: 8.20 10.25 10.70
+heavy slot: b2-p-t-node1, load 7.04, free 71%
+BATCH families built in 1.69s wall 1.79 core-seconds: terms [2882692, 328033, 995, 590567, 18021747, 0], variables [57, 29, 28, 36, 68, 68]; 4050 MB
+BATCH merge main witness (level 1) with 6 batching sumchecks over 1 slots: 1.51s wall, 3.66 core-seconds, 4082 MB
+BUILD merge node level 1 a=1: main rows AND 271251 BMUL 3816 ZERO 80210; whole AND 4194304 BMUL 1048576 ZERO 4194304 private words 7602176; public words 1194; flags f0 1 fM 0
+KEYS of one slot, built once per slot shape: 1.10s wall, 1.32 core-seconds, 5649 MB
+KEYS of main and the stamp of 1 copies, per node: 0.28s wall, 0.32 core-seconds, 5764 MB
+OUTER merge level 1 a=1 setup 0.26s wall 0.26s cpu, 5797 MB
+OUTER merge level 1 a=1 rate 1/8: prove 1.77s wall, 5.85 core-seconds, proof 648448 bytes, 1194 public words (9552 bytes); 4218 MB resident after
+FOOTPRINT at exit 1.30 GiB, largest of the process 6.66 GiB
+          7154439952  peak memory footprint
+heavy slot done: rc 0, peak 5879 MB, 19 s
+=== 2026-11-20T02:16:20Z TIMED (rc 0, after 1 refusals): target/release/examples/recbench-c1 unode target/u2 3 2 ; after the run load averages: 6.78 9.53 10.40
+heavy slot: b2-p-t-node2, load 6.77, free 70%
+BATCH families built in 2.64s wall 3.10 core-seconds: terms [2882692, 328033, 995, 590567, 18021747, 20532198], variables [57, 29, 28, 36, 68, 68]; 4601 MB
+BATCH merge main witness (level 2) with 6 batching sumchecks over 1 slots: 2.21s wall, 5.43 core-seconds, 3919 MB
+BUILD merge node level 2 a=1: main rows AND 271251 BMUL 3816 ZERO 80210; whole AND 4194304 BMUL 1048576 ZERO 4194304 private words 7602176; public words 1194; flags f0 1 fM 1
+KEYS of one slot, built once per slot shape: 0.76s wall, 1.02 core-seconds, 5359 MB
+KEYS of main and the stamp of 1 copies, per node: 0.21s wall, 0.24 core-seconds, 5474 MB
+OUTER merge level 2 a=1 setup 0.22s wall 0.22s cpu, 5506 MB
+OUTER merge level 2 a=1 rate 1/8: prove 1.30s wall, 4.47 core-seconds, proof 648352 bytes, 1194 public words (9552 bytes); 3928 MB resident after
+FOOTPRINT at exit 1.35 GiB, largest of the process 6.88 GiB
+          7388862440  peak memory footprint
+heavy slot done: rc 0, peak 5474 MB, 21 s
+=== 2026-11-20T02:16:43Z TIMED (rc 0, after 0 refusals): target/release/examples/recbench-c1 unode target/u2 3 3 ; after the run load averages: 6.21 9.22 10.27
+heavy slot: b2-p-t-node3, load 6.78, free 70%
+BATCH families built in 2.48s wall 3.02 core-seconds: terms [2882692, 328033, 995, 590567, 18021747, 20532198], variables [57, 29, 28, 36, 68, 68]; 4602 MB
+BATCH merge main witness (level 3) with 6 batching sumchecks over 1 slots: 2.12s wall, 5.30 core-seconds, 4644 MB
+BUILD merge node level 3 a=1: main rows AND 271251 BMUL 3816 ZERO 80210; whole AND 4194304 BMUL 1048576 ZERO 4194304 private words 7602176; public words 1194; flags f0 1 fM 1
+KEYS of one slot, built once per slot shape: 0.76s wall, 1.00 core-seconds, 6089 MB
+KEYS of main and the stamp of 1 copies, per node: 0.19s wall, 0.23 core-seconds, 6204 MB
+OUTER merge level 3 a=1 setup 0.22s wall 0.22s cpu, 6236 MB
+OUTER merge level 3 a=1 rate 1/8: prove 1.36s wall, 4.66 core-seconds, proof 645856 bytes, 1194 public words (9552 bytes); 4657 MB resident after
+FOOTPRINT at exit 1.35 GiB, largest of the process 6.89 GiB
+          7402444728  peak memory footprint
+heavy slot done: rc 0, peak 5847 MB, 22 s
+=== 2026-11-20T02:16:52Z TIMED (rc 0, after 0 refusals): target/release/examples/recbench-c1 qleaf target/u2 3 2 ; after the run load averages: 6.66 9.21 10.26
+heavy slot: b2-p-t-qleaf, load 6.21, free 69%
+QROW leaf rate 1/8: 192 queries, cap layer 5, unit 2
+QBUILD leaf slot with query groups: 1.62s wall 1.61s cpu, 739 MB
+QCOUNT leaf rate 1/8 192 queries cap 5 unit 2: 96 groups; residue AND 673570 BMUL 96489 words 1102795; group AND 29500 (pad 32768) BMUL 4842 (pad 8192) words 54607 (pad 65536); slot AND 3816030 (2^22) BMUL 879571 (2^20) ZERO 3359214 words 7382474 (2^23), inout 512; terms group 852610 residue 14647387
+QSHAPE level-0 node k=1: 68 variables (words 2^23, rows 2^22); terms read 18021189 = group 852610 + residue 14647387 + main 3129018; main rows AND 156525 BMUL 1857 ZERO 42287
+QEVAL level-0 node shape, 4 threads: 31.8 ms best of [32.898416, 33.013374999999996, 33.943333, 32.52875, 31.762916]
+QWITNESS leaf slot 0 (residue replay and 96 group witnesses): 0.25s, 2539 MB; the slot's system holds
+QSLOT leaf: REFUSED a changed statement word, a changed proof byte, a changed opening byte
+QWITNESS leaf slot 1 (residue replay and 96 group witnesses): 0.25s, 2539 MB; the slot's system holds
+FOOTPRINT at exit 0.57 GiB, largest of the process 4.22 GiB
+          4531703624  peak memory footprint
+heavy slot done: rc 0, peak 2430 MB, 9 s
+DONE final3 final0 node0 node1 node2 node3 qleaf 2026-11-20T02:16:52Z

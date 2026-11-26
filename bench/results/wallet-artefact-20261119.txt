@@ -1,0 +1,50 @@
+=== 2026-11-19T10:44:01Z leafbench artefact 1 $TMPDIR/art1 (threads all); load averages: 4.15 4.08 4.12
+guard: 4.15 4.08 4.12 load before; limit 5600 MB
+ARTEFACT prover 65995434 B (constraint system 42020312 B), witness 1052792 B
+           938491904  maximum resident set size
+           879477888  peak memory footprint
+guard: peak 814 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:44:02Z leafbench wallet $TMPDIR/art1 (threads all); load averages: 4.15 4.08 4.12
+guard: 4.15 4.08 4.12 load before; limit 5600 MB
+STAGE start 1 MB
+STAGE prover loaded in 0.271s 618 MB
+STAGE proof 0 in 0.091s (394288 B) 806 MB
+STAGE proof 1 in 0.083s (394288 B) 813 MB
+           852951040  maximum resident set size
+           830555120  peak memory footprint
+guard: peak 773 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:44:03Z leafbench wallet $TMPDIR/art1 (threads 1); load averages: 4.15 4.08 4.12
+guard: 4.15 4.08 4.12 load before; limit 5600 MB
+STAGE start 1 MB
+STAGE prover loaded in 0.254s 618 MB
+STAGE proof 0 in 0.151s (394288 B) 802 MB
+STAGE proof 1 in 0.142s (394288 B) 809 MB
+           848904192  maximum resident set size
+           826557400  peak memory footprint
+guard: peak 802 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:44:03Z leafbench artefact 3 $TMPDIR/art3 (threads all); load averages: 4.15 4.08 4.12
+guard: 4.15 4.08 4.12 load before; limit 5600 MB
+ARTEFACT prover 65995434 B (constraint system 42020312 B), witness 1052792 B
+           905068544  maximum resident set size
+           846038120  peak memory footprint
+guard: peak 810 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:44:04Z leafbench wallet $TMPDIR/art3 (threads 1); load averages: 4.15 4.08 4.12
+guard: 4.15 4.08 4.12 load before; limit 5600 MB
+STAGE start 1 MB
+STAGE prover loaded in 0.255s 633 MB
+STAGE proof 0 in 0.234s (275792 B) 846 MB
+STAGE proof 1 in 0.233s (275792 B) 925 MB
+           970031104  maximum resident set size
+           947717152  peak memory footprint
+guard: peak 925 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:44:44Z leafbench loadstages $TMPDIR/art1 (threads all); load averages: 3.97 4.01 4.09
+guard: 3.97 4.01 4.09 load before; limit 5600 MB
+STAGE start 1 MB
+STAGE artefact read (65995434 B) 64 MB
+STAGE constraint system deserialized: 112710 AND, 18700 ZERO, 2898996 operand terms; 106 MB
+STAGE one more copy of the constraint system 138 MB
+STAGE zk verifier set up 433 MB
+STAGE zk prover set up 695 MB
+           729432064  maximum resident set size
+           710050752  peak memory footprint
+guard: peak 462 MB (largest single process, sampled 10/s); exit 0

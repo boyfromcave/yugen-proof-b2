@@ -1,0 +1,21 @@
+=== rate 2 queries,cap 226,6 unit 2
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4655204 AND 870653 IMUL 0 BMUL 138998 ZERO 306734 rows(AND+BMUL+ZERO) 1316385 words: const 4315 inout 908 witness 11418 internal 1453073
+STAT level-1 query group (2 queries): gates 79920 AND 21324 IMUL 0 BMUL 6484 ZERO 12229 rows(AND+BMUL+ZERO) 40037 words: const 346 inout 2394 witness 656 internal 42181
+QCOUNT rate 1/4 226 queries cap 6 unit 2: residue AND 870653 BMUL 138998 words 1464491; group AND 21324 (pad 32768) BMUL 6484 (pad 8192) words 42839 (pad 65536); slot AND 4561993 (2^23) BMUL 1062986 (2^21) words 8848270 (2^24); terms group 663870 residue 18469582
+=== rate 3 queries,cap 184,7 unit 6
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4796725 AND 923273 IMUL 0 BMUL 138970 ZERO 337295 rows(AND+BMUL+ZERO) 1399538 words: const 4314 inout 908 witness 12146 internal 1536734
+STAT level-1 query group (6 queries): gates 227492 AND 63016 IMUL 0 BMUL 24110 ZERO 36059 rows(AND+BMUL+ZERO) 123185 words: const 220 inout 3166 witness 2040 internal 126865
+QCOUNT rate 1/8 184 queries cap 7 unit 6: residue AND 923273 BMUL 138970 words 1548880; group AND 63016 (pad 65536) BMUL 24110 (pad 32768) words 128911 (pad 131072); slot AND 2952369 (2^22) BMUL 1146120 (2^21) words 5610859 (2^23); terms group 1929049 residue 19870215
+=== rate 3 queries,cap 184,5 unit 2
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4580243 AND 843593 IMUL 0 BMUL 138970 ZERO 290823 rows(AND+BMUL+ZERO) 1273386 words: const 4314 inout 908 witness 10224 internal 1410584
+STAT level-1 query group (2 queries): gates 81228 AND 24328 IMUL 0 BMUL 4442 ZERO 13787 rows(AND+BMUL+ZERO) 42557 words: const 220 inout 1242 witness 760 internal 43869
+QCOUNT rate 1/8 184 queries cap 5 unit 2: residue AND 843593 BMUL 138970 words 1420808; group AND 24328 (pad 32768) BMUL 4442 (pad 8192) words 44631 (pad 65536); slot AND 3849809 (2^22) BMUL 888884 (2^20) words 7430123 (2^23); terms group 716173 residue 17731491
+=== rate 3 queries,cap 184,3 unit 2
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4526123 AND 823673 IMUL 0 BMUL 138970 ZERO 279153 rows(AND+BMUL+ZERO) 1241796 words: const 4314 inout 908 witness 9744 internal 1378994
+STAT level-1 query group (2 queries): gates 89388 AND 27648 IMUL 0 BMUL 3642 ZERO 15547 rows(AND+BMUL+ZERO) 46837 words: const 220 inout 762 witness 840 internal 48149
+QCOUNT rate 1/8 184 queries cap 3 unit 2: residue AND 823673 BMUL 138970 words 1388738; group AND 27648 (pad 32768) BMUL 3642 (pad 4096) words 48991 (pad 65536); slot AND 3833209 (2^22) BMUL 515348 (2^19) words 7402413 (2^23); terms group 803223 residue 17198731
+=== rate 2 queries,cap 226,6 unit 6
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4655206 AND 870653 IMUL 0 BMUL 138998 ZERO 306736 rows(AND+BMUL+ZERO) 1316387 words: const 4315 inout 908 witness 11420 internal 1453073
+STAT level-1 query group (6 queries): gates 239408 AND 63964 IMUL 0 BMUL 18940 ZERO 36649 rows(AND+BMUL+ZERO) 119553 words: const 346 inout 2398 witness 1968 internal 125473
+QCOUNT rate 1/4 226 queries cap 6 unit 6: residue AND 870653 BMUL 138998 words 1464493; group AND 63964 (pad 65536) BMUL 18940 (pad 32768) words 127447 (pad 131072); slot AND 3359449 (2^22) BMUL 1370354 (2^21) words 6442512 (2^23); terms group 1988634 residue 18469586
+DONE

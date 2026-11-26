@@ -1,0 +1,33 @@
+=== 2026-11-19T10:45:14Z leafbench rec 3 tiny (threads all); load averages: 4.27 4.07 4.11
+guard: 4.27 4.07 4.11 load before; limit 5600 MB
+STAT tiny: AND 4776 IMUL 0 BMUL 0 ZERO 1 rows(AND+BMUL+ZERO) 4777 words: const 23 inout 26 witness 0 internal 4776
+STAGE inner circuit 19 MB
+FRI inner: rate 1/8 oracles 2 index_bits 12
+BUILD recursive circuit 1.279s 1997 MB
+STAT recursive(deferred): AND 853149 IMUL 0 BMUL 262331 ZERO 229843 rows(AND+BMUL+ZERO) 1345323 words: const 752 inout 126 witness 10044 internal 1355306
+REC tiny rate 1/8: rows 1345323
+          2175500288  maximum resident set size
+          2175158336  peak memory footprint
+guard: peak 2001 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:45:25Z leafbench rec 3 wallet (threads all); load averages: 3.92 4.00 4.08
+guard: 3.92 4.00 4.08 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+STAGE inner circuit 142 MB
+FRI inner: rate 1/8 oracles 3 index_bits 15
+BUILD recursive circuit 2.239s 3508 MB
+STAT recursive(deferred): AND 1500700 IMUL 0 BMUL 345059 ZERO 403479 rows(AND+BMUL+ZERO) 2249238 words: const 1973 inout 152 witness 18066 internal 2264895
+REC wallet rate 1/8: rows 2249238
+          4100767744  maximum resident set size
+          4038364712  peak memory footprint
+guard: peak 3842 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:45:28Z leafbench rec 2 wallet (threads all); load averages: 3.92 4.00 4.08
+guard: 3.92 4.00 4.08 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+STAGE inner circuit 142 MB
+FRI inner: rate 1/4 oracles 2 index_bits 14
+BUILD recursive circuit 2.244s 3650 MB
+STAT recursive(deferred): AND 1435406 IMUL 0 BMUL 625291 ZERO 384619 rows(AND+BMUL+ZERO) 2445316 words: const 2480 inout 152 witness 18846 internal 2463801
+REC wallet rate 1/4: rows 2445316
+          4137648128  maximum resident set size
+          4075245096  peak memory footprint
+guard: peak 3785 MB (largest single process, sampled 10/s); exit 0

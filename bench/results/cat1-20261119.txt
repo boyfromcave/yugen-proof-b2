@@ -1,0 +1,278 @@
+=== 2026-11-19T13:47:14Z leafbench-cat1 prove 3 zkpub 5 (threads 1); load averages: 7.65 7.65 7.33
+guard: 7.65 7.65 7.33 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 2097152 (log 21), public 2^22 (constants 383, inout 1102, derived 2105223), precommit 757 (2^10), private 393008 (2^19)
+SETUP build 0.193s fill 0.008s setup 0.903s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 8 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 44 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 20 elements, 184 indices
+ROW Cat1 queries 184 field 256 bits; verifier sampled 181 field elements and 184 query indices
+PROVE rate 1/8 zk threads 1: prove median 1.388s (first 1.475s, min 1.375s) verify median 732.56ms proof 633280 B rss-end 2473 MB
+          3886481408  maximum resident set size
+          3826306240  peak memory footprint
+guard: peak 3706 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:47:46Z leafbench-cat1 prove 3 zkpub 5 (threads 4); load averages: 7.80 7.67 7.35
+guard: 7.80 7.67 7.35 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 2097152 (log 21), public 2^22 (constants 383, inout 1102, derived 2105223), precommit 757 (2^10), private 393008 (2^19)
+SETUP build 0.206s fill 0.007s setup 0.879s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 8 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 44 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 20 elements, 184 indices
+ROW Cat1 queries 184 field 256 bits; verifier sampled 181 field elements and 184 query indices
+PROVE rate 1/8 zk threads 4: prove median 0.799s (first 0.833s, min 0.772s) verify median 716.05ms proof 633280 B rss-end 2474 MB
+          3888218112  maximum resident set size
+          3829599448  peak memory footprint
+guard: peak 3708 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:47:55Z leafbench-cat1 prove 1 zkpub 5 (threads 1); load averages: 7.98 7.71 7.37
+guard: 7.98 7.71 7.37 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 2097152 (log 21), public 2^22 (constants 383, inout 1102, derived 2105223), precommit 757 (2^11), private 393008 (2^19)
+SETUP build 0.203s fill 0.007s setup 0.912s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 8 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 44 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 20 elements, 368 indices
+ROW Cat1 queries 368 field 256 bits; verifier sampled 181 field elements and 368 query indices
+PROVE rate 1/2 zk threads 1: prove median 0.812s (first 0.887s, min 0.807s) verify median 730.26ms proof 928416 B rss-end 1942 MB
+          3237412864  maximum resident set size
+          3178547936  peak memory footprint
+guard: peak 3087 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:04Z leafbench-cat1 prove 1 zkpub 5 (threads 4); load averages: 7.45 7.60 7.33
+guard: 7.45 7.60 7.33 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 2097152 (log 21), public 2^22 (constants 383, inout 1102, derived 2105223), precommit 757 (2^11), private 393008 (2^19)
+SETUP build 0.212s fill 0.007s setup 0.900s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 8 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 44 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 20 elements, 368 indices
+ROW Cat1 queries 368 field 256 bits; verifier sampled 181 field elements and 368 query indices
+PROVE rate 1/2 zk threads 4: prove median 0.581s (first 0.625s, min 0.571s) verify median 736.96ms proof 928416 B rss-end 1945 MB
+          3240935424  maximum resident set size
+          3182021368  peak memory footprint
+guard: peak 3090 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:12Z leafbench-cat1 prove 3 zkpub 5 (threads 10); load averages: 7.48 7.60 7.33
+guard: 7.48 7.60 7.33 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 2097152 (log 21), public 2^22 (constants 383, inout 1102, derived 2105223), precommit 757 (2^10), private 393008 (2^19)
+SETUP build 0.189s fill 0.007s setup 0.851s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 8 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 44 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 20 elements, 184 indices
+ROW Cat1 queries 184 field 256 bits; verifier sampled 181 field elements and 184 query indices
+PROVE rate 1/8 zk threads 10: prove median 0.631s (first 0.690s, min 0.599s) verify median 649.11ms proof 633280 B rss-end 2484 MB
+          3897819136  maximum resident set size
+          3839233240  peak memory footprint
+guard: peak 3717 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:20Z leafbench-cat1 prove 3 plain 5 (threads 4); load averages: 7.20 7.54 7.31
+guard: 7.20 7.54 7.31 load before; limit 5800 MB
+FRI plain: oracles 3 index_bits 15
+SETUP build 0.200s fill 0.007s setup 0.150s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 8 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 1 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 15 elements, 184 indices
+ROW Cat1 queries 184 field 256 bits; verifier sampled 131 field elements and 184 query indices
+PROVE rate 1/8 plain threads 4: prove median 0.041s (first 0.039s, min 0.038s) verify median 41.76ms proof 276960 B rss-end 519 MB
+           544587776  maximum resident set size
+           484344624  peak memory footprint
+guard: peak 519 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:21Z leafbench-pin prove 3 zkpub 5 (threads 1); load averages: 7.19 7.53 7.31
+guard: 7.19 7.53 7.31 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 524288 (log 19), public 2^20 (constants 255, inout 1075, derived 594439), precommit 503 (2^10), private 98354 (2^17)
+SETUP build 0.210s fill 0.007s setup 0.331s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 7 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 40 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 18 elements, 116 indices
+ROW Pin96 queries 116 field 128 bits; verifier sampled 174 field elements and 116 query indices
+PROVE rate 1/8 zk threads 1: prove median 0.370s (first 0.386s, min 0.356s) verify median 148.68ms proof 283216 B rss-end 702 MB
+          1335803904  maximum resident set size
+          1274447192  peak memory footprint
+guard: peak 1273 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:24Z leafbench-pin prove 3 zkpub 5 (threads 4); load averages: 7.19 7.53 7.31
+guard: 7.19 7.53 7.31 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 524288 (log 19), public 2^20 (constants 255, inout 1075, derived 594439), precommit 503 (2^10), private 98354 (2^17)
+SETUP build 0.211s fill 0.007s setup 0.328s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 7 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 40 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 18 elements, 116 indices
+ROW Pin96 queries 116 field 128 bits; verifier sampled 174 field elements and 116 query indices
+PROVE rate 1/8 zk threads 4: prove median 0.215s (first 0.221s, min 0.202s) verify median 157.98ms proof 283216 B rss-end 701 MB
+          1335115776  maximum resident set size
+          1272546696  peak memory footprint
+guard: peak 1273 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:27Z leafbench-pin prove 1 zkpub 5 (threads 1); load averages: 7.09 7.50 7.30
+guard: 7.09 7.50 7.30 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 524288 (log 19), public 2^20 (constants 255, inout 1075, derived 594439), precommit 503 (2^10), private 98354 (2^17)
+SETUP build 0.205s fill 0.007s setup 0.328s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 7 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 40 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 18 elements, 232 indices
+ROW Pin96 queries 232 field 128 bits; verifier sampled 174 field elements and 232 query indices
+PROVE rate 1/2 zk threads 1: prove median 0.198s (first 0.214s, min 0.191s) verify median 150.56ms proof 409136 B rss-end 535 MB
+          1108328448  maximum resident set size
+          1048462560  peak memory footprint
+guard: peak 1056 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:29Z leafbench-pin prove 1 zkpub 5 (threads 4); load averages: 7.09 7.50 7.30
+guard: 7.09 7.50 7.30 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 524288 (log 19), public 2^20 (constants 255, inout 1075, derived 594439), precommit 503 (2^10), private 98354 (2^17)
+SETUP build 0.210s fill 0.007s setup 0.328s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 7 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 40 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 18 elements, 232 indices
+ROW Pin96 queries 232 field 128 bits; verifier sampled 174 field elements and 232 query indices
+PROVE rate 1/2 zk threads 4: prove median 0.129s (first 0.159s, min 0.121s) verify median 140.74ms proof 409136 B rss-end 542 MB
+          1115881472  maximum resident set size
+          1054672120  peak memory footprint
+guard: peak 1064 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:31Z leafbench-pin prove 3 zkpub 5 (threads 10); load averages: 7.00 7.48 7.30
+guard: 7.00 7.48 7.30 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 524288 (log 19), public 2^20 (constants 255, inout 1075, derived 594439), precommit 503 (2^10), private 98354 (2^17)
+SETUP build 0.198s fill 0.007s setup 0.313s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 7 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 40 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 18 elements, 116 indices
+ROW Pin96 queries 116 field 128 bits; verifier sampled 174 field elements and 116 query indices
+PROVE rate 1/8 zk threads 10: prove median 0.172s (first 0.186s, min 0.153s) verify median 135.78ms proof 283216 B rss-end 702 MB
+          1335934976  maximum resident set size
+          1276118408  peak memory footprint
+guard: peak 1274 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:34Z leafbench-pin prove 3 plain 5 (threads 4); load averages: 7.00 7.48 7.30
+guard: 7.00 7.48 7.30 load before; limit 5800 MB
+FRI plain: oracles 3 index_bits 15
+SETUP build 0.194s fill 0.006s setup 0.144s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 7 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 1 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 16 elements, 116 indices
+ROW Pin96 queries 116 field 128 bits; verifier sampled 131 field elements and 116 query indices
+PROVE rate 1/8 plain threads 4: prove median 0.019s (first 0.019s, min 0.017s) verify median 17.46ms proof 144240 B rss-end 515 MB
+           540016640  maximum resident set size
+           479937352  peak memory footprint
+guard: peak 514 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:34Z leafbench-cat1 prove 2 zkpub 3 (threads 1); load averages: 7.00 7.48 7.30
+guard: 7.00 7.48 7.30 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 2097152 (log 21), public 2^22 (constants 383, inout 1102, derived 2105223), precommit 757 (2^10), private 393008 (2^19)
+SETUP build 0.222s fill 0.007s setup 0.936s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 8 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 44 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 20 elements, 225 indices
+ROW Cat1 queries 225 field 256 bits; verifier sampled 181 field elements and 225 query indices
+PROVE rate 1/4 zk threads 1: prove median 1.088s (first 1.154s, min 1.064s) verify median 782.96ms proof 685248 B rss-end 2104 MB
+          3422257152  maximum resident set size
+          3363490672  peak memory footprint
+guard: peak 3263 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:41Z leafbench-cat1 prove 4 zkpub 3 (threads 1); load averages: 7.01 7.46 7.29
+guard: 7.01 7.46 7.29 load before; limit 5800 MB
+WRAPPER derive_public true: mul constraints 2097152 (log 21), public 2^22 (constants 383, inout 1102, derived 2105223), precommit 757 (2^10), private 393008 (2^19)
+SETUP build 0.209s fill 0.010s setup 0.945s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 8 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 44 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 20 elements, 168 indices
+ROW Cat1 queries 168 field 256 bits; verifier sampled 181 field elements and 168 query indices
+PROVE rate 1/16 zk threads 1: prove median 2.344s (first 2.483s, min 2.342s) verify median 762.92ms proof 638688 B rss-end 3062 MB
+          4408131584  maximum resident set size
+          4349873752  peak memory footprint
+guard: peak 4203 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T13:48:52Z wasm32-wasip1 in v23.3.0, one thread, no SIMD flags, cat1; load averages: 6.92 7.43 7.28
+guard: 6.92 7.43 7.28 load before; limit 5800 MB
+(node:96443) ExperimentalWarning: WASI is an experimental feature and might change at any time
+ROW Cat1 queries 184 field 256 bits; verifier sampled 131 field elements and 184 query indices
+PROVE rate 1/8 plain threads 1: prove median 1.137s (first 1.147s, min 1.095s) verify median 1042.82ms proof 276960 B rss-end 0 MB
+WASI wall 7.769s; node rss 403 MB; wasm memory 369 MB
+guard: peak 402 MB (largest single process, sampled 10/s); exit 0
+guard: 6.93 7.42 7.28 load before; limit 5800 MB
+(node:96748) ExperimentalWarning: WASI is an experimental feature and might change at any time
+ROW Cat1 queries 184 field 256 bits; verifier sampled 181 field elements and 184 query indices
+PROVE rate 1/8 zk threads 1: prove median 19.336s (first 19.599s, min 19.277s) verify median 4801.95ms proof 633280 B rss-end 0 MB
+WASI wall 74.792s; node rss 3206 MB; wasm memory 3298 MB
+guard: peak 3206 MB (largest single process, sampled 10/s); exit 0
+done

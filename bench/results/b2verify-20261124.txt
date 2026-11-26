@@ -1,0 +1,46 @@
+# b2verify on real 0.5.1 node proofs, target/v51b (N=2 K=2 rate 2, RECBENCH_RECS=1), UNTIMED heavy slot, head 30a40c2 (+ mode check)
+heavy slot: b2v-batch, load 5.46, free 72%
+ACCEPT node Internal0 target/v51b/v-i0L.proof
+ACCEPT node Top0 target/v51b/v-t0.proof
+ACCEPT node Internal target/v51b/v-iL.proof
+ACCEPT node Top target/v51b/v-t.proof
+ACCEPT root Top target/v51b/v-t.proof
+REJECT node Internal0 target/v51b/bad-i0L.proof: BaseFold verification failed: verification error: FRI: Merkle tree error: the proof is invalid
+REJECT node Internal0 target/v51b/v-i0L.proof: channel error: invalid assertion: value is not zero
+REJECT node Top0 target/v51b/bad-t0.proof: BaseFold verification failed: verification error: FRI: Merkle tree error: the proof is invalid
+REJECT node Top0 target/v51b/v-t0.proof: channel error: invalid assertion: value is not zero
+REJECT node Internal target/v51b/bad-iL.proof: BaseFold verification failed: verification error: FRI: Merkle tree error: the proof is invalid
+REJECT node Internal target/v51b/v-iL.proof: channel error: invalid assertion: value is not zero
+REJECT node Top target/v51b/bad-t.proof: BaseFold verification failed: verification error: FRI: Merkle tree error: the proof is invalid
+REJECT node Top target/v51b/v-t.proof: channel error: invalid assertion: value is not zero
+REJECT node Internal target/v51b/v-i0L.proof: channel error: invalid assertion: value is not zero
+REJECT node Top target/v51b/v-t0.proof: channel error: invalid assertion: value is not zero
+REJECT node Top0 target/v51b/v-t.proof: channel error: invalid assertion: value is not zero
+REJECT node Internal0 target/v51b/v-iL.proof: channel error: invalid assertion: value is not zero
+REJECT root Top target/v51b/v-t.proof: channel error: invalid assertion: value is not zero
+REJECT root Top target/v51b/bad-t.proof: BaseFold verification failed: verification error: FRI: Merkle tree error: the proof is invalid
+REJECT root Top0 target/v51b/v-t.proof: channel error: invalid assertion: value is not zero
+REJECT root Internal target/v51b/v-iL.proof: a root is a top node (t or t0)
+REJECT node Top target/v51b/v-t.proof: the public digest is not the stated one
+          9400942592  maximum resident set size
+          9572278120  peak memory footprint
+heavy slot done: rc 1, peak 8652 MB, 28 s
+== b2v-batch rc 1
+heavy slot: b2v-node-t, load 4.88, free 71%
+ACCEPT node Top target/v51b/v-t.proof
+          6618234880  maximum resident set size
+          5246571656  peak memory footprint
+heavy slot done: rc 0, peak 4167 MB, 15 s
+== b2v-node-t rc 0
+heavy slot: b2v-root-t, load 4.92, free 71%
+ACCEPT root Top target/v51b/v-t.proof
+          9410969600  maximum resident set size
+          9570983808  peak memory footprint
+heavy slot done: rc 0, peak 8716 MB, 30 s
+== b2v-root-t rc 0
+heavy slot: b2v-mode1, load 5.75, free 71%
+          5581537280  maximum resident set size
+          2938261008  peak memory footprint
+heavy slot done: rc 101, peak 2569 MB, 16 s
+== b2v-mode1 rc 101
+b2v-mode1 rerun after the mode check: 'b2verify: plan: the plan in target/v51b is not a plan of mode byte 1', exit 2, footprint 1712735984

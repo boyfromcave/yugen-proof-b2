@@ -1,0 +1,28 @@
+=== 2026-11-19T10:43:53Z leafbench stages 1 (threads all); load averages: 4.08 4.06 4.11
+guard: 4.08 4.06 4.11 load before; limit 5600 MB
+STAGE start 1 MB
+STAGE circuit built 279 MB
+STAGE witness filled 279 MB
+STAGE circuit dropped 339 MB
+STAGE zk verifier set up (wrapper circuit built) 514 MB
+STAGE zk prover set up (key collection, NTT domain) 710 MB
+STAGE proof 0 done (394288 B) 987 MB
+STAGE proof 1 done (394288 B) 989 MB
+STAGE proof 2 done (394288 B) 989 MB
+          1037533184  maximum resident set size
+           975094960  peak memory footprint
+guard: peak 989 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T10:43:54Z leafbench stages 3 (threads all); load averages: 4.08 4.06 4.11
+guard: 4.08 4.06 4.11 load before; limit 5600 MB
+STAGE start 1 MB
+STAGE circuit built 276 MB
+STAGE witness filled 277 MB
+STAGE circuit dropped 336 MB
+STAGE zk verifier set up (wrapper circuit built) 509 MB
+STAGE zk prover set up (key collection, NTT domain) 716 MB
+STAGE proof 0 done (275792 B) 971 MB
+STAGE proof 1 done (275792 B) 1170 MB
+STAGE proof 2 done (275792 B) 1170 MB
+          1227276288  maximum resident set size
+          1167672616  peak memory footprint
+guard: peak 1170 MB (largest single process, sampled 10/s); exit 0

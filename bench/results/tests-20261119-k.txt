@@ -1,0 +1,36 @@
+=== 2026-11-19T21:28:23Z vendored: binius-compute (lib), binius-prover (lib, prove_verify, shift), binius-verifier (lib); pin's field
+guard: 14.62 11.15 14.62 load before; limit 5800 MB
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 92 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.49s
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.96s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+guard: peak 2266 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T21:30:08Z vendored: binius-prover prove_verify in the 256-bit field
+guard: 17.40 13.11 14.97 load before; limit 5800 MB
+test keys_of_a_consumed_system_are_the_same_keys ... ok
+test test_padded_constraint_lists_produce_an_identical_proof ... ok
+test test_plain_proof_rejects_message ... ok
+test test_prove_verify_binmul_seventh_power ... ok
+test test_prove_verify_fewer_zero_than_and_constraints ... ok
+test test_prove_verify_non_power_of_two_constraint_counts ... ok
+test test_prove_verify_public_wider_than_hidden ... ok
+test test_prove_verify_rejects_violated_zero_constraint ... ok
+test test_prove_verify_sha256_preimage ... ok
+test test_prove_verify_zero_constraints ... guard: KILLED at 5846 MB (limit 5800 MB)
+=== 2026-11-19T21:31:00Z this repository: memprof (default build)
+guard: 18.09 14.00 15.19 load before; limit 5800 MB
+footprint GiB: start 0.001, with the 256 MiB block 0.251, after it 0.001, with the small rows 0.458, after them 0.004
+test large_and_small_blocks_keep_their_contents_and_leave_the_footprint ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+guard: peak 726 MB (largest single process, sampled 10/s); exit 0
+guard: 15.99 13.97 15.12 load before; limit 5800 MB
+test keys_of_a_consumed_system_are_the_same_keys ... ok
+test test_prove_verify_zero_imul_constraints ... ok
+test test_zk_prove_verify_aggregate_public_segment_at_power_of_two ... ok
+test test_zk_prove_verify_aggregate_public_segment_over_power_of_two ... guard: KILLED at 5830 MB (limit 5800 MB)
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.62s

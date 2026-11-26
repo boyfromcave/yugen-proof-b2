@@ -1,0 +1,125 @@
+=== 2026-11-19T12:54:52Z b2-slot-pin: env ZKREC_PASSES=none /usr/bin/time -l target/release/examples/recbench slot 3 target/slot 4 (try 7, exit 0)
+heavy slot: b2-slot-pin, load 7.57, free 84%
+PASSES off: none
+LEAF verifier set up, 520 MB
+BUILD slot circuit 10.47s wall 9.64s cpu, 7582 MB
+STAT slot (leaf verifier, pin's wrapper layout, four claims deferred): gates 17941799 AND 4234518 IMUL 0 BMUL 791872 ZERO 1005565 rows(AND+BMUL+ZERO) 6031955 words: const 2471 inout 292 witness 35528 internal 6327241
+DEFERRED 256 public words after the 36 statement words
+DEFERRED claims checked natively in 29.2 ms
+WITNESS slot 0: 0.16s, 8111 MB
+WITNESS slot 1: 0.14s, 8111 MB
+WITNESS slot 2: 0.14s, 8111 MB
+WITNESS slot 3: 0.14s, 8112 MB
+          9680437248  maximum resident set size
+         13838707080  peak memory footprint
+heavy slot done: rc 0, peak 9131 MB, 14 s
+=== 2026-11-19T12:56:26Z b2-stamped1: /usr/bin/time -l target/release/examples/recbench stamped 1 target/slot 1 4 check verify (try 1, exit 0)
+heavy slot: b2-stamped1, load 6.87, free 78%
+PASSES off: fusion,cse
+BUILD stamped sub-bundle k=1: 0.28s wall 0.28s cpu, 3122 MB; main circuit 2952 AND rows
+STAT stamped sub-bundle k=1: AND 4237470 BMUL 791873 ZERO 1005847 rows(AND+BMUL+ZERO) 6035190 words: const 2475 inout 260 private 6366330; layout log_block 23 log_rows [20, 23, 0, 20]
+WITNESS 0.02s, 2385 MB; 260 public words
+OUTER verifier setup 1.66s wall 1.64s cpu, 4093 MB
+OUTER prover setup 0.42s wall 0.72s cpu, 5178 MB
+OUTER stamped sub-bundle k=1 rate 1/2: prove 0.32s wall, 1.94 core-seconds, proof 406224 bytes, 5869 MB resident after
+          8316633088  maximum resident set size
+          6994368944  peak memory footprint
+heavy slot done: rc 0, peak 7932 MB, 14 s
+=== 2026-11-19T13:00:10Z b2-stamped1 stamped 1 target/slot 1 4 check: /usr/bin/time -l target/release/examples/recbench (try 2, exit 101)
+heavy slot: b2-stamped1 stamped 1 target/slot 1 4 check, load 6.97, free 81%
+PASSES off: fusion,cse
+thread 'main' (6590932) panicked at examples/recbench.rs:134:12:
+             2162688  maximum resident set size
+             1081632  peak memory footprint
+heavy slot done: rc 101, peak 1 MB, 0 s
+=== 2026-11-19T13:00:11Z b2-sverify1 sverify 1 target/slot 1: /usr/bin/time -l target/release/examples/recbench (try 1, exit 101)
+heavy slot: b2-sverify1 sverify 1 target/slot 1, load 6.97, free 81%
+PASSES off: fusion,cse
+thread 'main' (6591082) panicked at examples/recbench.rs:134:12:
+             2162688  maximum resident set size
+             1065224  peak memory footprint
+heavy slot done: rc 101, peak 2 MB, 1 s
+=== 2026-11-19T13:00:11Z b2-stamped2 stamped 2 target/slot 1 4: /usr/bin/time -l target/release/examples/recbench (try 1, exit 101)
+heavy slot: b2-stamped2 stamped 2 target/slot 1 4, load 6.97, free 81%
+PASSES off: fusion,cse
+thread 'main' (6591198) panicked at examples/recbench.rs:134:12:
+             2162688  maximum resident set size
+             1065224  peak memory footprint
+heavy slot done: rc 101, peak 1 MB, 0 s
+=== 2026-11-19T13:00:24Z b2-stamped1: /usr/bin/time -l target/release/examples/recbench stamped 1 target/slot 1 4 check (try 1, exit 0)
+heavy slot: b2-stamped1, load 6.13, free 81%
+PASSES off: fusion,cse
+SLOT constraint system loaded, 2139 MB
+BUILD stamped sub-bundle k=1: 0.29s wall 0.28s cpu, 3122 MB; main circuit 2952 AND rows
+STAT stamped sub-bundle k=1: AND 4237470 BMUL 791873 ZERO 1005847 rows(AND+BMUL+ZERO) 6035190 words: const 2475 inout 260 private 6366330; layout log_block 23 log_rows [20, 23, 0, 20]
+WITNESS 0.01s, 2385 MB; 260 public words
+CHECK every constraint of the stamped system holds; a changed word of the last block is refused
+OUTER verifier setup (no wiring matrix) 0.14s wall 0.14s cpu, 2435 MB
+OUTER prover setup 0.38s wall 0.65s cpu, 3558 MB
+OUTER stamped sub-bundle k=1 rate 1/2: prove 0.37s wall, 1.77 core-seconds, proof 406224 bytes, 4468 MB resident after
+          4685496320  maximum resident set size
+          4156935960  peak memory footprint
+heavy slot done: rc 0, peak 4461 MB, 3 s
+=== 2026-11-19T13:00:34Z b2-sverify1: /usr/bin/time -l target/release/examples/recbench sverify 1 target/slot 1 (try 1, exit 0)
+heavy slot: b2-sverify1, load 6.28, free 81%
+PASSES off: fusion,cse
+VERIFY k=1: pinned verifier set up in 1.77s, 5008 MB; proof 406224 bytes, 260 public words
+VERIFY k=1 pinned evaluator, 1 thread(s): 444.7 ms = reduction 0.4 + wiring 443.6 + opening 0.7
+VERIFY grouped table of 62936818 terms built in 1.30s, 6679 MB
+VERIFY k=1 grouped evaluator, 1 thread(s): 106.8 ms = reduction 0.4 + wiring 105.7 + opening 0.6
+VERIFY k=1 grouped evaluator, 4 thread(s): 32.0 ms = reduction 0.4 + wiring 30.6 + opening 0.7
+VERIFY stamped table of 62936818 terms built in 1.22s, 7962 MB
+VERIFY k=1 one slot and main, 1 thread(s): 106.5 ms = reduction 0.5 + wiring 105.3 + opening 0.7
+VERIFY k=1 one slot and main, 4 thread(s): 33.8 ms = reduction 0.5 + wiring 32.7 + opening 0.7
+VERIFY refusals with the stamped evaluator: changed public word, changed proof byte
+          8376745984  maximum resident set size
+          8446646776  peak memory footprint
+heavy slot done: rc 0, peak 7987 MB, 10 s
+=== 2026-11-19T13:00:39Z b2-stamped2: /usr/bin/time -l target/release/examples/recbench stamped 2 target/slot 1 4 (try 1, exit 0)
+heavy slot: b2-stamped2, load 6.88, free 81%
+PASSES off: fusion,cse
+SLOT constraint system loaded, 2139 MB
+BUILD stamped sub-bundle k=2: 0.81s wall 0.57s cpu, 3558 MB; main circuit 4744 AND rows
+STAT stamped sub-bundle k=2: AND 12627870 BMUL 1840450 ZERO 2054700 rows(AND+BMUL+ZERO) 16523020 words: const 2475 inout 516 private 14757042; layout log_block 23 log_rows [20, 23, 0, 20]
+WITNESS 0.04s, 3793 MB; 516 public words
+OUTER verifier setup (no wiring matrix) 0.33s wall 0.32s cpu, 3795 MB
+OUTER prover setup 0.83s wall 1.41s cpu, 6449 MB
+OUTER stamped sub-bundle k=2 rate 1/2: prove 0.88s wall, 3.96 core-seconds, proof 444256 bytes, 7696 MB resident after
+          8397111296  maximum resident set size
+          8252021432  peak memory footprint
+heavy slot done: rc 0, peak 7915 MB, 5 s
+=== 2026-11-19T13:13:45Z b2-slotmeta: /usr/bin/time -l target/release/examples/recbench slotmeta 3 target/slot (try 2, exit 0)
+heavy slot: b2-slotmeta, load 5.15, free 82%
+PASSES off: fusion,cse
+SLOT claim layout: inner inputs 57, r_x 19, points [20, 10, 17]; 2615 MB
+          4085088256  maximum resident set size
+          4021669536  peak memory footprint
+heavy slot done: rc 0, peak 2616 MB, 2 s
+=== 2026-11-19T13:13:52Z b2-node0-1: /usr/bin/time -l target/release/examples/recbench node0 1 target/slot 1 4 verify (try 1, exit 0)
+heavy slot: b2-node0-1, load 5.13, free 82%
+PASSES off: fusion,cse
+BATCH families of the leaf key built in 0.53s: terms [2882692, 1343714, 995, 295399], variables [57, 39, 29, 36]; 565 MB
+BUILD node0 k=1: 0.45s, 3758 MB; main circuit rows AND 140073 BMUL 502 ZERO 408896; whole AND 4374591 BMUL 792374 ZERO 1414461; public words 340
+BATCH main witness with the four batching sumchecks over 1 slots: 0.07s wall, 0.30 core-seconds, 3785 MB
+BATCH the four carried claims hold; checked natively in 9.4 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.54s wall 0.86s cpu, 4494 MB
+OUTER node0 k=1 rate 1/2: prove 0.29s wall, 1.97 core-seconds, proof 406224 bytes, 340 public words (2720 bytes); 5519 MB resident after
+VERIFY tables: one slot and main 64774407 terms, leaf families 4522800 terms; 5590 MB
+VERIFY node0 k=1 as a final proof, 1 thread(s): 138.5 ms = reduction 0.4 + own wiring 104.4 + opening 0.6 + four carried claims 33.0
+VERIFY node0 k=1 as a final proof, 4 thread(s): 38.8 ms = reduction 0.5 + own wiring 27.9 + opening 0.8 + four carried claims 9.6
+VERIFY refused: a changed carried claim word
+          5904269312  maximum resident set size
+          5569499768  peak memory footprint
+heavy slot done: rc 0, peak 5631 MB, 7 s
+=== 2026-11-19T13:13:56Z b2-node0-2: /usr/bin/time -l target/release/examples/recbench node0 2 target/slot 1 4 (try 1, exit 0)
+heavy slot: b2-node0-2, load 5.60, free 82%
+PASSES off: fusion,cse
+BATCH families of the leaf key built in 0.43s: terms [2882692, 1343714, 995, 295399], variables [57, 39, 29, 36]; 566 MB
+BUILD node0 k=2: 0.59s, 4194 MB; main circuit rows AND 154587 BMUL 681 ZERO 453073; whole AND 12777713 BMUL 1841129 ZERO 2507214; public words 340
+BATCH main witness with the four batching sumchecks over 2 slots: 0.06s wall, 0.44 core-seconds, 4233 MB
+BATCH the four carried claims hold; checked natively in 5.6 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 1.03s wall 1.60s cpu, 7020 MB
+OUTER node0 k=2 rate 1/2: prove 0.53s wall, 4.14 core-seconds, proof 444256 bytes, 340 public words (2720 bytes); 9097 MB resident after
+          9539452928  maximum resident set size
+          9322438000  peak memory footprint
+heavy slot done: rc 0, peak 9047 MB, 4 s

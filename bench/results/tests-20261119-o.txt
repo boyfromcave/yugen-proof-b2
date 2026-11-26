@@ -1,0 +1,173 @@
+=== 2026-11-20T00:55:53Z light: cargo test -j 3 --release --no-fail-fast --features cat1t,blake3 --lib --tests -- --test-threads 2 ; load averages: 6.46 7.09 9.69
+guard: 6.46 7.09 9.69 load before; limit 5800 MB
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-fd3b1bc62756d252)
+test params::tests::a_row_of_another_field_is_refused ... ok
+test params::tests::a_row_of_other_cells_or_another_salt_is_refused ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/batch.rs (target/release/deps/batch-799686a725efa7a9)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+     Running tests/bundle_statement.rs (target/release/deps/bundle_statement-bbde7f469e366910)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+     Running tests/falcon.rs (target/release/deps/falcon-a2dbb01b90e696a0)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+     Running tests/field256.rs (target/release/deps/field256-851295515aae2b9c)
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+     Running tests/formt.rs (target/release/deps/formt-38c3dd103d1cf202)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/memprof.rs (target/release/deps/memprof-3fa7e970bafd5f46)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+     Running tests/node_main.rs (target/release/deps/node_main-522b9d74a91487ef)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.04s
+     Running tests/node_mode1.rs (target/release/deps/node_mode1-3d696f463bb27201)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.96s
+     Running tests/ntt.rs (target/release/deps/ntt-a63f098b63e4afbe)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+     Running tests/opening_once.rs (target/release/deps/opening_once-d0c428af709e745c)
+test a_root_taken_from_another_proof_is_refused ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.46s
+     Running tests/query_groups.rs (target/release/deps/query_groups-699114b6b2860369)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.39s
+     Running tests/referee_conditions.rs (target/release/deps/referee_conditions-c6f44abd3a0f1114)
+test a_public_word_vector_of_another_length_is_refused ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/spbcs_vectors.rs (target/release/deps/spbcs_vectors-57ad17694b38846d)
+test the_transcript_of_a_wallet_proof_is_the_recorded_vector ... FAILED
+thread 'the_transcript_of_a_wallet_proof_is_the_recorded_vector' (18570173) panicked at tests/spbcs_vectors.rs:85:9:
+assertion `left == right` failed: the transcript changed: vectors/spbcs-b-256-blake3-shake256.json
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+error: test failed, to rerun pass `--test spbcs_vectors`
+     Running tests/stamp.rs (target/release/deps/stamp-cbca6764a38fe37c)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-59de560dc24b8167)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.81s
+     Running tests/wallet_key.rs (target/release/deps/wallet_key-9b63f616d499f7f3)
+test a_proof_from_the_stored_key_verifies_and_wrong_keys_are_refused ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.89s
+     Running tests/wallet_mode1_mutation.rs (target/release/deps/wallet_mode1_mutation-46c09b576234cf51)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.76s
+     Running tests/wallet_mode1_vectors.rs (target/release/deps/wallet_mode1_vectors-5de75b9f714699ba)
+test negative_mode1_vectors_are_refused ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.60s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-d08178c9d4c3d482)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.87s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-c937baeb660fe8ab)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.50s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-fb7b9abc79a8a776)
+test negative_vectors_are_refused ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.03s
+     Running tests/wallet_witness_gen.rs (target/release/deps/wallet_witness_gen-93ffdf4c70f34613)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.87s
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-23424ecde3e49686)
+guard: KILLED at 6058 MB (limit 5800 MB)
+ALLDONE own-c1 2026-11-20T01:01:09Z
+=== 2026-11-20T01:06:00Z light: cargo test -j 3 --release --no-fail-fast --features cat1t,blake3,johnson --lib --tests -- --test-threads 2 ; load averages: 7.69 7.39 8.50
+guard: 7.69 7.39 8.50 load before; limit 5800 MB
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-89da676e9708dc0f)
+test params::tests::a_row_of_another_field_is_refused ... ok
+test params::tests::a_row_of_other_cells_or_another_salt_is_refused ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/batch.rs (target/release/deps/batch-b66e64fb9cba24a2)
+test wrapper_claims_of_one_segment_reduce_to_one ... FAILED
+thread 'wrapper_claims_of_one_segment_reduce_to_one' (18693094) panicked at src/params.rs:253:17:
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+error: test failed, to rerun pass `--test batch`
+     Running tests/bundle_statement.rs (target/release/deps/bundle_statement-b02561d0e7a8d124)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+     Running tests/falcon.rs (target/release/deps/falcon-b21d58fbc78b82a9)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+     Running tests/field256.rs (target/release/deps/field256-ab4a03e06ca97a6d)
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+     Running tests/formt.rs (target/release/deps/formt-191daf2fe7674ed3)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/memprof.rs (target/release/deps/memprof-5cc18091fe157fb4)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+     Running tests/node_main.rs (target/release/deps/node_main-ec9e08115b21a46f)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.90s
+     Running tests/node_mode1.rs (target/release/deps/node_mode1-23177385a43fb3ca)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.08s
+     Running tests/ntt.rs (target/release/deps/ntt-da9a8d3f463097f0)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+     Running tests/opening_once.rs (target/release/deps/opening_once-6ad45ea98d2f566b)
+test a_root_taken_from_another_proof_is_refused ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.51s
+     Running tests/query_groups.rs (target/release/deps/query_groups-c9b998afae438473)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.49s
+     Running tests/referee_conditions.rs (target/release/deps/referee_conditions-f68082d583529429)
+test a_public_word_vector_of_another_length_is_refused ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/spbcs_vectors.rs (target/release/deps/spbcs_vectors-ad2a30700cd65597)
+test the_transcript_of_a_wallet_proof_is_the_recorded_vector ... FAILED
+thread 'the_transcript_of_a_wallet_proof_is_the_recorded_vector' (18696076) panicked at src/params.rs:253:17:
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+error: test failed, to rerun pass `--test spbcs_vectors`
+     Running tests/stamp.rs (target/release/deps/stamp-7b830454079034a8)
+test the_keys_of_one_slot_prove_the_whole ... FAILED
+test the_pinned_prover_and_verifier_run_on_a_stamped_system ... FAILED
+thread 'the_keys_of_one_slot_prove_the_whole' (18696214) panicked at src/params.rs:253:17:
+thread 'the_pinned_prover_and_verifier_run_on_a_stamped_system' (18696217) panicked at src/params.rs:253:17:
+test result: FAILED. 4 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+error: test failed, to rerun pass `--test stamp`
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-da02b20243d64ade)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.73s
+     Running tests/wallet_key.rs (target/release/deps/wallet_key-cc12a402d1e6fd82)
+test a_proof_from_the_stored_key_verifies_and_wrong_keys_are_refused ... FAILED
+---- a_proof_from_the_stored_key_verifies_and_wrong_keys_are_refused stdout ----
+thread 'a_proof_from_the_stored_key_verifies_and_wrong_keys_are_refused' (18698696) panicked at src/params.rs:253:17:
+    a_proof_from_the_stored_key_verifies_and_wrong_keys_are_refused
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.41s
+error: test failed, to rerun pass `--test wallet_key`
+     Running tests/wallet_mode1_mutation.rs (target/release/deps/wallet_mode1_mutation-b8e6cf158ff3dd78)
+test every_mode1_constraint_group_is_live ... FAILED
+thread 'every_mode1_constraint_group_is_live' (18699393) panicked at src/params.rs:253:17:
+test result: FAILED. 3 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.64s
+error: test failed, to rerun pass `--test wallet_mode1_mutation`
+     Running tests/wallet_mode1_vectors.rs (target/release/deps/wallet_mode1_vectors-c900e0c8b96c4bef)
+test negative_mode1_vectors_are_refused ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.36s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-314c895cfe20db2c)
+test every_constraint_group_is_live ... FAILED
+thread 'every_constraint_group_is_live' (18700825) panicked at src/params.rs:253:17:
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.72s
+error: test failed, to rerun pass `--test wallet_mutation`
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-c0a587962b8a9b62)
+test first_valid_vector_proves_and_verifies_plain_and_zk ... FAILED
+thread 'first_valid_vector_proves_and_verifies_plain_and_zk' (18701114) panicked at src/params.rs:253:17:
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+error: test failed, to rerun pass `--test wallet_prove`
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-5d0dca12b74826bb)
+test negative_vectors_are_refused ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.23s
+     Running tests/wallet_witness_gen.rs (target/release/deps/wallet_witness_gen-acc5a23d38f5a1ba)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.82s
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-18fe2c4d91271467)
+test pad_is_independent_at_leaf_size_rate_half ... FAILED
+thread 'pad_is_independent_at_leaf_size_rate_half' (18704327) panicked at src/params.rs:253:17:
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.89s
+error: test failed, to rerun pass `--test zk_pad_rank`
+     Running tests/zk_recursion_leaf.rs (target/release/deps/zk_recursion_leaf-3d6f2481d78a413d)
+test a_zero_knowledge_leaf_proof_verifies_as_a_residue_and_query_groups ... ignored, about 4.5 GB; run under bench/guard.sh
+test the_bundle_side_circuit_accepts_a_real_zero_knowledge_leaf_proof ... ignored, about 5 GB resident; run under bench/guard.sh with ZKREC_PASSES=fusion,cse
+test result: ok. 0 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-966a415ce3f03b0f)
+test proof_bits_do_not_depend_on_the_witness ... FAILED
+thread 'proof_bits_do_not_depend_on_the_witness' (18706472) panicked at src/params.rs:253:17:
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+error: test failed, to rerun pass `--test zk_statistics`
+error: 9 targets failed:
+guard: peak 5353 MB (largest single process, sampled 10/s); exit 101
+ALLDONE own-j 2026-11-20T01:12:55Z
+=== 2026-11-20T01:17:01Z UNTIMED heavy (rc 0, after 0 refusals): target/release/deps/zk_recursion_leaf-3d6f2481d78a413d --test-threads 1 --include-ignored ; load averages: 14.87 11.13 10.38
+heavy slot: b2-o-j-zk_recursion_leaf, load 11.41, free 73%
+test a_zero_knowledge_leaf_proof_verifies_as_a_residue_and_query_groups ... ok
+test the_bundle_side_circuit_accepts_a_real_zero_knowledge_leaf_proof ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.33s
+          4007382976  peak memory footprint
+heavy slot done: rc 0, peak 3582 MB, 16 s
+=== 2026-11-20T01:17:04Z UNTIMED heavy (rc 101, after 0 refusals): target/release/deps/zk_statistics-966a415ce3f03b0f --test-threads 1 --include-ignored ; load averages: 14.40 11.10 10.38
+heavy slot: b2-o-j-zk_statistics, load 14.87, free 74%
+test proof_bits_do_not_depend_on_the_witness ... FAILED
+thread 'proof_bits_do_not_depend_on_the_witness' (18742853) panicked at src/params.rs:253:17:
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+           287605312  peak memory footprint
+heavy slot done: rc 101, peak 0 MB, 2 s
+ALLDONE heavy-j 2026-11-20T01:17:04Z

@@ -1,0 +1,75 @@
+=== 2026-11-19T17:24:15Z cat1t build: this repository's tests
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-d2720e85d1ca334f)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/field256.rs (target/release/deps/field256-dfb4a1bfa64232e9)
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+     Running tests/formt.rs (target/release/deps/formt-69ea3386b1354170)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-94f1e844a343a488)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.64s
+     Running tests/wallet_key.rs (target/release/deps/wallet_key-c205e218bcc8c926)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.64s
+     Running tests/wallet_mode1_vectors.rs (target/release/deps/wallet_mode1_vectors-8d3babcd77f00a30)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.21s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-6ee228a2e5978421)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.69s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-5135dc8f6a6223db)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.22s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-b776a2de2da7968d)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.31s
+     Running tests/wallet_witness_gen.rs (target/release/deps/wallet_witness_gen-9aec062fe6c05282)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.72s
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-05f7219040c352d1)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 28.65s
+guard: peak 2305 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T17:27:39Z cat1 build (all 256-bit cells): lib, wallet_prove, transcript_binding
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-0f66dd88ecceb67a)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-ae4dc73b0abbe520)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 18.01s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-a135b126d8fbf286)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.22s
+guard: peak 2038 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T17:28:29Z default build (pin's row): this repository's tests
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-43ac71079033fa7e)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/batch.rs (target/release/deps/batch-21e8933581018a20)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+     Running tests/stamp.rs (target/release/deps/stamp-7eaa0c0e7018a51e)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-04b7dd4b59fa4e59)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.64s
+     Running tests/wallet_key.rs (target/release/deps/wallet_key-3c3aadfeaccb234b)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.19s
+     Running tests/wallet_mode1_vectors.rs (target/release/deps/wallet_mode1_vectors-7d03b4524dcd7582)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.21s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-5e53b9b5beaefc6e)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.81s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-613ed2fb34e44a1a)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.17s
+     Running tests/wallet_witness_gen.rs (target/release/deps/wallet_witness_gen-78b4a03afaf14570)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.69s
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-4ddbb483675654ce)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.07s
+guard: peak 1918 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T17:31:15Z vendored crates, default field
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_iop-45429037ae7d01d6)
+test result: ok. 28 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_iop_prover-125485ca92a68b40)
+test result: ok. 68 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_recursion-df2624535049b877)
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_spartan_prover-e870be416c210833)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_spartan_verifier-c18a838e8d680578)
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_verifier-166e8455d6b42b60)
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+guard: peak 1298 MB (largest single process, sampled 10/s); exit 0
+     Running tests/prove_verify.rs (../yugen-proof-b2/target/release/deps/prove_verify-0b870ff781ca6143)
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.20s
+guard: peak 2162 MB (largest single process, sampled 10/s); exit 0
+     Running tests/zk_recursion.rs (../yugen-proof-b2/target/release/deps/zk_recursion-4de55540a6364020)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.47s
+guard: peak 3765 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T17:33:35Z done

@@ -1,0 +1,5 @@
+# f2t1b (cat1t,blake3), head 270fcd4+wip, 3 threads, nice 19, LOADED: load averages: 8.29 8.43 7.30
+F2B shape=T1 AND=137134 BMUL=0 ZERO=18704 IMUL=0 committed_words=155156 (2^17.24) keccak_f=109 rate=1/8 prove_s=0.486 verify_ms=79.57 proof_bytes=758896 threads=3
+F2B shape=T1b AND=136214 BMUL=0 ZERO=18704 IMUL=0 committed_words=154236 (2^17.23) keccak_f=109 rate=1/8 prove_s=0.529 verify_ms=78.74 proof_bytes=766192 threads=3
+          1535066112  maximum resident set size
+          1448232376  peak memory footprint

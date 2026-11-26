@@ -1,0 +1,72 @@
+== default field: transcript math ip ip-prover iop iop-prover verifier prover spartan-* (lib and tests) (load averages: 6.55 6.43 6.88)
+guard: 6.55 6.43 6.88 load before; limit 5800 MB
+     Running unittests src/lib.rs (../../target/release/deps/binius_core-5f4ba569fe20c995)
+test constraint_system::constraint::tests::violation_reports_the_kind_of_constraint_that_failed ... ok
+test result: ok. 143 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running unittests src/lib.rs (../../target/release/deps/binius_field-fcb3f6e3e663303d)
+test result: ok. 255 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.12s
+     Running unittests src/lib.rs (../../target/release/deps/binius_iop-45429037ae7d01d6)
+test result: ok. 23 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../../target/release/deps/binius_iop_prover-125485ca92a68b40)
+test result: ok. 65 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running tests/merkle_pool_allocations.rs (../../target/release/deps/merkle_pool_allocations-23accdec2c932eee)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+     Running unittests src/lib.rs (../../target/release/deps/binius_ip-494ed25bbfe042fb)
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../../target/release/deps/binius_ip_prover-16fe66d26ec13ab2)
+test result: ok. 118 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running unittests src/lib.rs (../../target/release/deps/binius_math-7852b58eb6648586)
+test result: ok. 197 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+     Running unittests src/lib.rs (../../target/release/deps/binius_prover-853784838838e7de)
+test result: ok. 92 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.19s
+     Running tests/prove_verify.rs (../../target/release/deps/prove_verify-8907bcd1e609154d)
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.73s
+     Running tests/shift.rs (../../target/release/deps/shift-1050199f85cd03ad)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running unittests src/lib.rs (../../target/release/deps/binius_spartan_frontend-99efecb99ffbaa79)
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../../target/release/deps/binius_spartan_prover-e870be416c210833)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/integration_test.rs (../../target/release/deps/integration_test-2c097fca80cf2bbd)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/proof_size_exactness_test.rs (../../target/release/deps/proof_size_exactness_test-5fe89eb8621db21d)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+     Running tests/wrapper_integration_test.rs (../../target/release/deps/wrapper_integration_test-09dfbb8ca82b3403)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running unittests src/lib.rs (../../target/release/deps/binius_spartan_verifier-c18a838e8d680578)
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/proof_size_test.rs (../../target/release/deps/proof_size_test-f117f1108cc9b2f1)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../../target/release/deps/binius_transcript-4c7ff90b3b7f1074)
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../../target/release/deps/binius_verifier-166e8455d6b42b60)
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+guard: peak 3111 MB (largest single process, sampled 10/s); exit 0
+== 256-bit field (binius-field/challenge256): field, verifier, prover end to end, spartan prover tests
+guard: 7.58 7.02 7.04 load before; limit 5800 MB
+     Running unittests src/lib.rs (../../target/release/deps/binius_field-0039e7dc4e0ce4d7)
+test result: ok. 255 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.15s
+guard: peak 1069 MB (largest single process, sampled 10/s); exit 0
+guard: 8.17 7.32 7.15 load before; limit 5800 MB
+     Running tests/prove_verify.rs (../../target/release/deps/prove_verify-504fb3eba11471b6)
+guard: KILLED at 6098 MB (limit 5800 MB)
+guard: 7.99 7.37 7.17 load before; limit 5800 MB
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error[E0599]: no associated function or constant named `new` found for struct `GhashSq256b` in the current scope
+error: could not compile `binius-spartan-verifier` (lib test) due to 15 previous errors
+warning: build failed, waiting for other jobs to finish...
+guard: peak 363 MB (largest single process, sampled 10/s); exit 101
+done

@@ -1,0 +1,27 @@
+=== 2026-11-20T01:26:17Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 node0 2 target/q6 3 2 ; load averages: 8.32 8.12 9.05
+heavy slot: b2-o-node0k2, load 7.34, free 72%
+BATCH families of the leaf key built in 0.65s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 185 MB
+KEYS of one slot, built once per slot shape: 1.56s wall, 1.73 core-seconds, 3676 MB
+KEYS of main and the stamp of 2 copies, per node: 0.54s wall, 0.55 core-seconds, 3873 MB
+BUILD node0 k=2: 3.97s, 5028 MB; main circuit rows AND 292762 BMUL 2526 ZERO 71259; whole AND 8303096 BMUL 1930673 ZERO 7624777; public words 632
+BATCH main witness with the four batching sumchecks over 2 slots: 0.37s wall, 0.96 core-seconds, 2976 MB
+BATCH the four carried claims hold; checked natively in 43.2 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.67s wall 0.66s cpu, 3364 MB
+OUTER node0 k=2 rate 1/8: prove 5.15s wall, 12.07 core-seconds, proof 694784 bytes, 632 public words (5056 bytes); 158 MB resident after
+FOOTPRINT at exit 0.03 GiB, largest of the process 6.27 GiB
+          6732223816  peak memory footprint
+heavy slot done: rc 0, peak 4563 MB, 16 s
+=== 2026-11-20T01:26:37Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench-c1 node0 3 target/q6 3 2 ; load averages: 10.58 8.64 9.21
+heavy slot: b2-o-node0k3, load 8.32, free 72%
+BATCH families of the leaf key built in 0.67s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 184 MB
+KEYS of one slot, built once per slot shape: 1.58s wall, 1.70 core-seconds, 3687 MB
+KEYS of main and the stamp of 3 copies, per node: 0.81s wall, 0.85 core-seconds, 3950 MB
+BUILD node0 k=3: 4.71s, 5405 MB; main circuit rows AND 317935 BMUL 3203 ZERO 79517; whole AND 12522573 BMUL 2979926 ZERO 11827339; public words 632
+BATCH main witness with the four batching sumchecks over 3 slots: 0.51s wall, 1.20 core-seconds, 3352 MB
+BATCH the four carried claims hold; checked natively in 48.5 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 1.12s wall 1.06s cpu, 4647 MB
+OUTER node0 k=3 rate 1/8: prove 9.34s wall, 22.76 core-seconds, proof 750432 bytes, 632 public words (5056 bytes); 215 MB resident after
+FOOTPRINT at exit 0.03 GiB, largest of the process 9.62 GiB
+         10326450048  peak memory footprint
+heavy slot done: rc 0, peak 7798 MB, 20 s
+DONE node0k2 node0k3 2026-11-20T01:26:37Z

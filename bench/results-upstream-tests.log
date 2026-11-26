@@ -1,0 +1,2413 @@
+guard: 4.79 5.49 5.30 load before; limit 5600 MB
+   Compiling binius-math v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/math)
+   Compiling binius-hash-prover v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/hash-prover)
+   Compiling binius-arith-bench v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/arith-bench)
+   Compiling binius-ip v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/ip)
+   Compiling binius-iop v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/iop)
+   Compiling binius-spartan-verifier v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/spartan-verifier)
+   Compiling binius-ip-prover v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/ip-prover)
+   Compiling binius-iop-prover v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/iop-prover)
+   Compiling binius-spartan-prover v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/spartan-prover)
+   Compiling binius-verifier v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/verifier)
+   Compiling binius-prover v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/prover)
+   Compiling binius-examples v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/examples)
+   Compiling binius-recursion v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/recursion)
+   Compiling binius-m4-verifier v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/m4-verifier)
+   Compiling binius-m4-prover v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/m4-prover)
+   Compiling binius-spartan-frontend v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/spartan-frontend)
+   Compiling binius-core v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/core)
+   Compiling binius-transcript v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/transcript)
+   Compiling binius-hash v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/hash)
+   Compiling binius-utils v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/utils)
+   Compiling binius-compute v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/compute)
+    Finished `release` profile [optimized + debuginfo] target(s) in 6m 11s
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_arith_bench-3598a0a2e84aef41)
+
+running 87 tests
+test arch::aarch64::tests::test_uint64x2_t_as_packed_u8_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_basic_ops ... ok
+test arch::aarch64::tests::test_uint64x2_t_as_packed_u64_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_as_packed_u128_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_ghash_mul_associative_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_ghash_mul_commutative_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_ghash_mul_distributive_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_ghash_mul_identity_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_ghash_mul_inv_x_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_ghash_mul_x_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_movepi64_mask ... ok
+test arch::aarch64::tests::test_uint64x2_t_ops_clmul ... ok
+test arch::aarch64::tests::test_uint64x2_t_ghash_square_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_polyval_mul_associative_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_polyval_mul_commutative_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_polyval_mul_distributive_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_polyval_mul_identity_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_rijndael_mul_associative_proptest ... ok
+test arch::aarch64::tests::test_uint64x2_t_rijndael_mul_commutative_proptest ... ok
+test arch::portable64::tests::test_bmul64_basic ... ok
+test arch::portable64::tests::test_rev64 ... ok
+test arch::aarch64::tests::test_uint64x2_t_rijndael_mul_distributive_proptest ... ok
+test arch::portable64::tests::test_u64x2_conversion ... ok
+test arch::aarch64::tests::test_uint64x2_t_rijndael_mul_identity_proptest ... ok
+test ghash::aarch64::tests::test_mul_karatsuba_matches_soft64 ... ok
+test ghash::aarch64::tests::test_mul_schoolbook_matches_soft64 ... ok
+test ghash::aarch64::tests::test_mul_x_matches_soft64 ... ok
+test ghash::aarch64::tests::test_mul_x_wide_matches_soft64 ... ok
+test ghash::aarch64::tests::test_square_matches_soft64 ... ok
+test ghash::aarch64::tests::test_wide_deferred_reduction ... ok
+test ghash::bit_sliced::tests::test_mul_identity ... ok
+test ghash::soft64::tests::test_ghash_soft64_mul_associative ... ok
+test ghash::soft64::tests::test_ghash_soft64_mul_commutative ... ok
+test ghash::soft64::tests::test_ghash_soft64_mul_distributive ... ok
+test ghash::soft64::tests::test_ghash_soft64_mul_identity ... ok
+test ghash::bit_sliced::tests::test_same_result_karatsuba_naive ... ok
+test ghash::soft64::tests::test_ghash_soft64_mul_inv_x ... ok
+test ghash::soft64::tests::test_ghash_soft64_mul_x ... ok
+test ghash::bit_sliced::tests::test_mul_commutative ... ok
+test ghash::soft64::tests::test_ghash_soft64_mul_x_wide ... ok
+test ghash::soft64::tests::test_ghash_soft64_square ... ok
+test ghash::soft64::tests::test_ghash_soft64_wide_mul_deferred_reduction ... ok
+test ghash_sq::aarch64::tests::test_mul_sliced_matches_soft64 ... ok
+test ghash_sq::aarch64::tests::test_square_sliced_matches_soft64 ... ok
+test ghash_sq::aarch64::tests::test_wide_sliced_deferred_reduction ... ok
+test ghash_sq::soft64::tests::test_ghash_sq_soft64_mul_commutative ... ok
+test ghash_sq::soft64::tests::test_ghash_sq_soft64_mul_associative ... ok
+test ghash_sq::soft64::tests::test_ghash_sq_soft64_mul_distributive ... ok
+test ghash_sq::soft64::tests::test_ghash_sq_soft64_mul_identity ... ok
+test ghash_sq::soft64::tests::test_ghash_sq_soft64_square_equals_mul ... ok
+test ghash_sq::soft64::tests::test_ghash_sq_soft64_wide_deferred_reduction ... ok
+test monbijou::aarch64::tests::base_mul_matches_soft64 ... ok
+test monbijou::aarch64::tests::packed_128b_matches_soft64 ... ok
+test monbijou::aarch64::tests::sliced_128b_matches_soft64 ... ok
+test monbijou::aarch64::tests::wide_deferred_reduction_base ... ok
+test monbijou::aarch64::tests::sliced_192b_matches_soft64 ... ok
+test monbijou::aarch64::tests::wide_deferred_reduction_packed_128b ... ok
+test monbijou::soft64::tests::base_mul_commutative ... ok
+test monbijou::aarch64::tests::wide_deferred_reduction_sliced_128b ... ok
+test monbijou::soft64::tests::base_mul_distributive ... ok
+test monbijou::soft64::tests::base_mul_identity ... ok
+test monbijou::soft64::tests::base_wide_mul_deferred_reduction ... ok
+test monbijou::soft64::tests::ext128_wide_mul_deferred_reduction ... ok
+test monbijou::soft64::tests::ext192_mul_associative ... ok
+test monbijou::soft64::tests::ext192_mul_commutative ... ok
+test monbijou::soft64::tests::ext192_mul_distributive ... ok
+test monbijou::soft64::tests::ext192_mul_identity ... ok
+test monbijou::soft64::tests::ext_mul_associative ... ok
+test monbijou::soft64::tests::ext_mul_commutative ... ok
+test monbijou::soft64::tests::ext_mul_distributive ... ok
+test monbijou::soft64::tests::ext_mul_identity ... ok
+test polyval::soft64::tests::test_polyval_soft64_mul_associative ... ok
+test polyval::soft64::tests::test_polyval_soft64_mul_commutative ... ok
+test polyval::soft64::tests::test_polyval_soft64_mul_distributive ... ok
+test polyval::soft64::tests::test_polyval_soft64_mul_identity ... ok
+test tests::test_u128_as_packed_u8_proptest ... ok
+test tests::test_u128_as_packed_u16_proptest ... ok
+test tests::test_u128_as_packed_u32_proptest ... ok
+test tests::test_u32_as_packed_u16_proptest ... ok
+test tests::test_u16_as_packed_u8_proptest ... ok
+test tests::test_u32_as_packed_u8_proptest ... ok
+test tests::test_u64_as_packed_u16_proptest ... ok
+test underlier::tests::test_log_width ... ok
+test underlier::tests::test_packed_u16_in_u64 ... ok
+test underlier::tests::test_packed_u8_in_u64 ... ok
+test tests::test_u64_as_packed_u32_proptest ... ok
+test tests::test_u64_as_packed_u8_proptest ... ok
+
+test result: ok. 87 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_circuits-5a51ac7f13d6e70f)
+
+running 411 tests
+test base64::tests::test_base64_empty ... ok
+test base64::tests::test_base64_long_input ... ok
+test base64::tests::test_base64_hello_world ... ok
+test base64::tests::test_encoding_with_padding_rejected ... ok
+test base64::tests::test_invalid_base64 ... ok
+test base64::tests::test_panic_when_max_len_not_multiple_of_3 - should panic ... ok
+test base64::tests::test_every_alphabet_index ... ok
+test bignum::big_uint_divide::tests::test_biguint_divide_hint ... ok
+test bignum::big_uint_divide::tests::test_biguint_divide_hint_div_by_zero ... ok
+test bignum::big_uint_mod_pow::tests::test_mod_pow_hint ... ok
+test bignum::mod_inverse::tests::test_mod_inverse_hint ... ok
+test bignum::mod_inverse::tests::test_mod_inverse_hint_non_coprime ... ok
+test base64::tests::test_url_safe_characters ... ok
+test bignum::tests::prop_assert_eq_different ... ok
+test bignum::tests::prop_add_multi_limb ... ok
+test bignum::tests::prop_assert_eq_equal ... ok
+test bignum::tests::prop_biguint_lt_eq ... ok
+test bignum::tests::prop_mod_reduce ... ok
+test bignum::tests::prop_mod_reduce_invalid_inputs ... ok
+test bignum::tests::prop_pseudo_mersenne_mod_reduce ... ok
+test bignum::tests::prop_textbook_square_vs_mul_equivalence ... ok
+test bignum::tests::test_add_overflow_detection_via_final_carry ... ok
+test bignum::tests::test_karatsuba_sqr_single_case ... ok
+test bignum::tests::test_prime_field ... ok
+test bignum::tests::test_prime_field_div ... ok
+test bignum::tests::test_textbook_mul_single_case ... ok
+test bignum::tests::test_textbook_mul_with_values ... ok
+test bignum::tests::test_textbook_square_with_values ... ok
+test bitcoin::double_sha256::tests::test_invalid ... ok
+test bitcoin::double_sha256::tests::test_valid ... ok
+test bitcoin::header_chain::tests::test_target ... ok
+test bitcoin::header_chain::tests::test_valid ... ok
+test bitcoin::merkle_path::tests::test_invalid_path ... ok
+test bitcoin::merkle_path::tests::test_invalid_side ... ok
+test bitcoin::merkle_path::tests::test_valid ... ok
+test bitcoin::merkle_path::tests::test_valid_long ... ok
+test bitcoin::p2pkh_signature::tests::test_compress_even_y ... ok
+test bitcoin::p2pkh_signature::tests::test_compress_odd_y ... ok
+test bitcoin::p2pkh_signature::tests::test_compress_simple ... ok
+test base64::tests::test_every_alphabet_index_rejects_wrong_character ... ok
+test blake2b::circuit::tests::test_g_mixing_function ... ok
+test blake2b::reference::tests::test_incremental_hashing ... ok
+test blake2b::reference::tests::test_variable_output_lengths ... ok
+test blake2b::tests::blake2b_tests::test_all_predefined_vectors ... ok
+test bitcoin::p2pkh_signature::tests::test_p2pkh_circuit_privkey_external ... ok
+test blake2s::compress::tests::compress_2x_distinct_lanes ... ok
+test blake2s::compress::tests::compress_2x_hint_matches_its_gates ... ok
+test blake2s::compress::tests::compress_2x_lane_independence ... ok
+test blake2s::compress::tests::compress_2x_lanes_are_independent ... ok
+test blake2s::compress::tests::compress_2x_seq_chains_two_blocks ... ok
+test blake2s::compress::tests::compress_2x_seq_distinct_params ... ok
+test blake2s::compress::tests::compress_2x_seq_matches_two_chained_references ... ok
+test blake2s::compress::tests::compress_matches_reference ... ok
+test blake2s::compress::tests::rfc7693_appendix_b_trace_matches_spec ... ok
+test blake2s::tests::a_chip_no_paired_compression_reaches_leaves_an_uncalled_chip ... ok
+test bignum::tests::prop_mul_and_karatsuba_mul_agree ... ok
+test blake2s::tests::a_registered_chip_serves_every_paired_compression ... ok
+test blake2s::tests::test_blake2s_circuit::case_1 ... ok
+test blake2s::tests::test_blake2s_circuit::case_2 ... ok
+test blake2s::tests::test_blake2s_circuit::case_3 ... ok
+test blake2s::tests::test_blake2s_circuit::case_4 ... ok
+test blake2s::tests::test_blake2s_circuit::case_5 ... ok
+test blake3::compress::tests::all_ones_block ... ok
+test blake3::compress::tests::compress_2x_counter_across_32bit_boundary ... ok
+test blake3::compress::tests::compress_2x_distinct_lanes ... ok
+test blake3::compress::tests::compress_2x_hint_matches_its_gates ... ok
+test blake3::compress::tests::compress_2x_identical_lanes ... ok
+test blake3::compress::tests::compress_2x_lanes_are_independent ... ok
+test blake2s::tests::block_boundaries ... ok
+test blake3::compress::tests::compress_2x_seq_chains_two_blocks ... ok
+test blake3::compress::tests::compress_2x_seq_distinct_params ... ok
+test blake3::compress::tests::compress_ignores_dirty_input_high_halves ... ok
+test blake3::compress::tests::compress_matches_reference ... ok
+test blake3::compress::tests::draft_b1_compression_matches_spec_trace ... ok
+test blake3::compress::tests::draft_b2_parent_compression_matches_spec_trace ... ok
+test blake3::compress::tests::nontrivial_cv ... ok
+test blake3::compress::tests::nonzero_counter_splits_correctly ... ok
+test blake3::compress::tests::compress_2x_seq_matches_two_chained_references ... ok
+test blake3::compress::tests::zero_block_chunk_start_end_root ... ok
+test blake3::tests::a_chip_no_compression_reaches_leaves_an_uncalled_chip ... ok
+test blake3::tests::abc ... ok
+test blake3::tests::a_registered_chip_serves_every_compression ... ok
+test blake3::tests::draft_b1_digest_matches_spec ... ok
+test blake3::tests::draft_b2_digest_matches_spec ... ok
+test blake3::tests::empty ... ok
+test blake3::tests::block_boundaries ... ok
+test blake3::tests::fixed_matches_blake3_crate ... ok
+test blake3::tests::keyed_2x_lanes_are_independent ... ok
+test blake3::tests::keyed_2x_lanes_hashing_the_same_input_agree ... ok
+test blake3::tests::keyed_2x_lanes_take_different_key_lengths ... ok
+test blake3::tests::keyed_2x_block_boundaries ... ok
+test blake3::tests::keyed_2x_matches_blake3_crate ... ok
+test blake2b::tests::blake2b_tests::test_random_messages ... ok
+test blake3::tests::keyed_2x_rejects_a_message_of_the_wrong_length - should panic ... ok
+test blake3::tests::keyed_2x_rejects_a_runtime_length_key - should panic ... ok
+test blake3::tests::keyed_2x_rejects_an_oversized_key - should panic ... ok
+test blake3::tests::keyed_full_length_key ... ok
+test blake3::tests::keyed_ignores_bytes_past_the_key_length ... ok
+test blake3::tests::keyed_matches_blake3_crate ... ok
+test blake3::tests::keyed_rejects_a_runtime_length_key - should panic ... ok
+test blake3::tests::keyed_rejects_an_oversized_key - should panic ... ok
+test blake3::tests::keyed_short_keys ... ok
+test blake3::tests::keyed_2x_never_costs_more_than_two_single_hashes ... ok
+test blake3::tests::one_byte ... ok
+test bytes::tests::test_swap_bytes_32_random ... ok
+test bytes::tests::test_swap_bytes_random ... ok
+test concat::tests::all_terms_empty ... ok
+test concat::tests::const_empty_middle_term ... ok
+test concat::tests::const_mutated_output_fails_constraints ... ok
+test concat::tests::const_single_term ... ok
+test concat::tests::const_terms_aligned ... ok
+test concat::tests::const_terms_unaligned ... ok
+test concat::tests::const_then_dynamic ... ok
+test concat::tests::const_unaligned_then_dynamic ... ok
+test concat::tests::different_term_max_lens ... ok
+test concat::tests::domain_concat ... ok
+test concat::tests::dynamic_then_const ... ok
+test concat::tests::empty_middle_term ... ok
+test concat::tests::full_word_terms ... ok
+test concat::tests::many_terms ... ok
+test concat::tests::mixed_term_sizes ... ok
+test concat::tests::mutated_output_fails_constraints ... ok
+test concat::tests::no_inputs ... ok
+test concat::tests::proptests::correct_concatenation ... ok
+test concat::tests::proptests::correct_const_concatenation ... ok
+test concat::tests::single_byte_terms ... ok
+test concat::tests::single_term ... ok
+test concat::tests::three_terms ... ok
+test concat::tests::two_terms ... ok
+test concat::tests::unaligned_terms ... ok
+test blake3::tests::multi_chunk ... ok
+test blake3::tests::keyed_2x_multi_chunk ... ok
+test ecdsa::scalar_mul::tests::test_msm_strauss_endo_window1 ... ok
+test ecdsa::scalar_mul::tests::test_scalar_mul_with_endomorphism ... ok
+test ecdsa::tests::test_bitcoin_ecdsa_test_vector ... ok
+test ecdsa::scalar_mul::tests::test_msm_strauss_endo_window3 ... ok
+test fixed_byte_vec::tests::test_new_const_len_exceeds_capacity_panics - should panic ... ok
+test fixed_byte_vec::tests::test_new_const_len_sets_point_range ... ok
+test fixed_byte_vec::tests::test_new_defaults_to_full_len_range ... ok
+test fixed_byte_vec::tests::test_new_with_len_range_end_exceeds_capacity_panics - should panic ... ok
+test fixed_byte_vec::tests::test_populate_len_bytes_out_of_range_panics - should panic ... ok
+test fixed_byte_vec::tests::test_slice_const_range_aligned ... ok
+test fixed_byte_vec::tests::test_slice_const_range_bounds_check_fail ... ok
+test fixed_byte_vec::tests::test_slice_const_range_bounds_check_valid ... ok
+test fixed_byte_vec::tests::test_slice_const_range_const_len_skips_runtime_check ... ok
+test fixed_byte_vec::tests::test_slice_const_range_empty ... ok
+test fixed_byte_vec::tests::test_slice_const_range_exceeds_capacity - should panic ... ok
+test fixed_byte_vec::tests::test_slice_const_range_invalid_range - should panic ... ok
+test fixed_byte_vec::tests::test_slice_const_range_multi_word ... ok
+test fixed_byte_vec::tests::test_slice_const_range_partial_word ... ok
+test fixed_byte_vec::tests::test_slice_const_range_propagates_point_len_range ... ok
+test fixed_byte_vec::tests::test_slice_const_range_unaligned ... ok
+test fixed_byte_vec::tests::test_slice_const_range_unaligned_at_capacity_boundary ... ok
+test fixed_byte_vec::tests::test_slice_const_range_unaligned_partial ... ok
+test float64::add::tests::test_float64_add_basic ... ok
+test float64::add::tests::test_fp64_add_path ... ok
+test float64::add::tests::test_fp64_align_with_sticky ... ok
+test float64::add::tests::test_fp64_ext_sig_and_exp ... ok
+test float64::add::tests::test_fp64_finish_specials ... ok
+test float64::add::tests::test_fp64_merge_and_cancel ... ok
+test float64::add::tests::test_fp64_order_by_exp ... ok
+test float64::add::tests::test_fp64_pack_finite_or_inf ... ok
+test float64::add::tests::test_fp64_sub_path ... ok
+test float64::add::tests::test_iadd_simple ... ok
+test float64::mul::tests::test_float64_mul ... ok
+test float64::mul::tests::test_fp64_mul_finish_specials ... ok
+test float64::mul::tests::test_fp64_mul_make_round_base ... ok
+test float64::mul::tests::test_fp64_mul_prepare ... ok
+test float64::utils::tests::test_bit_lsb ... ok
+test float64::utils::tests::test_clz64 ... ok
+test float64::utils::tests::test_fp64_round_rne ... ok
+test float64::utils::tests::test_fp64_sig53_and_exp ... ok
+test float64::utils::tests::test_fp64_underflow_shift ... ok
+test float64::utils::tests::test_fp64_unpack ... ok
+test float64::utils::tests::test_shr128_to_u64_const ... ok
+test float64::utils::tests::test_sticky_from_low_k ... ok
+test float64::utils::tests::test_var_shl ... ok
+test float64::utils::tests::test_var_shr_with_sticky ... ok
+test ecdsa::scalar_mul::tests::test_msm_strauss_endo_window2 ... ok
+test ecdsa::tests::test_ecdsa_recover_test_vector ... ok
+test hash_based_sig::aggregate::tests::a_bad_signature_fails_the_committed_aggregate ... ok
+test hash_based_sig::aggregate::tests::a_committed_aggregate_verifies ... ok
+test hash_based_sig::aggregate::tests::a_repeated_signer_fails_the_committed_aggregate ... ok
+test hash_based_sig::aggregate::tests::a_signature_on_another_message_fails_the_aggregate ... ok
+test hash_based_sig::aggregate::tests::a_wrong_commitment_fails_the_committed_aggregate ... ok
+test hash_based_sig::aggregate::tests::independent_signers_verify_together_through_the_chip ... ok
+test hash_based_sig::aggregate::tests::one_bad_signature_fails_the_chip_aggregate ... ok
+test hash_based_sig::aggregate::tests::independent_signers_verify_together ... ok
+test hash_based_sig::aggregate::tests::the_commitment_is_over_the_keys_and_nothing_else ... ok
+test hash_based_sig::aggregate::tests::one_bad_signature_fails_the_aggregate ... ok
+test hash_based_sig::aggregate::tests::signers_out_of_order_fail_the_committed_aggregate ... ok
+test hash_based_sig::aggregate::tests::the_declared_order_is_the_order_the_circuit_compares_in ... ok
+test hash_based_sig::hashing::tests::circuit_matches_reference ... ok
+test hash_based_sig::hashing::tests::circuit_matches_reference_at_every_call_site ... ok
+test hash_based_sig::hashing::tests::circuit_matches_reference_at_the_index_extremes ... ok
+test hash_based_sig::hashing::tests::tweak_layout_matches_the_reference ... ok
+test hash_based_sig::hashing::tests::tweak_separates_everything ... ok
+test hash_based_sig::hashing::tests::two_lane_hash_matches_the_reference_in_both_lanes ... ok
+test hash_based_sig::wots::tests::a_chain_end_is_its_tip_at_the_last_digit ... ok
+test hash_based_sig::wots::tests::circuit_digits_match_the_reference_encoding ... ok
+test hash_based_sig::wots::tests::circuit_recovers_the_public_key ... ok
+test hash_based_sig::wots::tests::circuit_rejects_a_signature_from_another_epoch ... ok
+test hash_based_sig::wots::tests::circuit_rejects_a_tampered_chain_tip ... ok
+test hash_based_sig::aggregate::tests::the_published_form_grows_with_the_signers_and_this_one_does_not ... ok
+test hash_based_sig::wots::tests::encoding_is_valid_by_construction ... ok
+test hash_based_sig::wots::tests::the_fixture_covers_empty_and_walked_chains ... ok
+test hash_based_sig::wots::tests::circuit_rejects_randomness_that_does_not_encode ... ok
+test hash_based_sig::aggregate::tests::the_statement_is_the_same_size_whatever_the_number_of_signers ... ok
+test hash_based_sig::xmss::tests::a_generated_signature_verifies::case_1_first_epoch ... ok
+test hash_based_sig::xmss::tests::a_generated_signature_verifies::case_2_odd_epoch ... ok
+test hash_based_sig::xmss::tests::a_generated_signature_verifies::case_3_interior_epoch ... ok
+test hash_based_sig::xmss::tests::a_generated_signature_verifies::case_4_last_epoch ... ok
+test hash_based_sig::xmss::tests::a_tampered_path_node_is_rejected ... ok
+test hash_based_sig::xmss::tests::a_tampered_root_is_rejected ... ok
+test hash_based_sig::xmss::tests::an_epoch_past_the_lifetime_is_rejected ... ok
+test hash_based_sig::xmss::tests::the_path_climbs_the_side_its_index_says ... ok
+test hmac::tests::test_hmac_key_too_large - should panic ... ok
+test hmac::tests::test_hmac_message_wire_mismatch - should panic ... ok
+test hash_based_sig::xmss::tests::another_epoch_is_rejected ... ok
+test jwt_claims::tests::test_attribute_not_found ... ok
+test jwt_claims::tests::test_attributes_in_different_order ... ok
+test jwt_claims::tests::test_empty_string_value ... ok
+test jwt_claims::tests::test_last_attribute_no_comma ... ok
+test jwt_claims::tests::test_multiple_attributes ... ok
+test jwt_claims::tests::test_single_attribute ... ok
+test hash_based_sig::xmss::tests::another_message_is_rejected ... ok
+test jwt_claims::tests::test_wrong_value ... ok
+test jwt_claims::tests::test_special_characters ... ok
+test keccak::fixed_length::tests::test_keccak256_fixed::case_1 ... ok
+test keccak::fixed_length::tests::test_keccak256_fixed::case_2 ... ok
+test keccak::fixed_length::tests::test_keccak256_fixed::case_3 ... ok
+test keccak::fixed_length::tests::test_keccak256_fixed::case_4 ... ok
+test keccak::fixed_length::tests::test_keccak256_fixed::case_5 ... ok
+test keccak::fixed_length::tests::test_keccak256_fixed::case_6 ... ok
+test hmac::tests::test_hmac_sha512_random_messages ... ok
+test keccak::fixed_length::tests::test_keccak256_fixed_exact_wire_count ... ok
+test keccak::fixed_length::tests::test_keccak256_fixed_wrong_wire_count - should panic ... ok
+test keccak::fixed_length::tests::test_keccak256_fixed::case_7 ... ok
+test keccak::permutation::tests::test_chi_iota ... ok
+test keccak::fixed_length::tests::test_keccak256_fixed::case_8 ... ok
+test keccak::permutation::tests::test_keccak_f1600 ... ok
+test keccak::permutation::tests::test_rho_pi ... ok
+test keccak::permutation::tests::test_keccak_permutation_round ... ok
+test keccak::permutation::tests::test_theta ... ok
+test keccak::tests::a_registered_chip_serves_every_variable_length_permutation ... ok
+test keccak::tests::test_keccak_varlen::case_1 ... ok
+test keccak::tests::test_keccak_varlen::case_2 ... ok
+test keccak::tests::a_registered_chip_serves_every_fixed_length_permutation ... ok
+test keccak::tests::test_keccak_varlen::case_3 ... ok
+test keccak::tests::test_keccak_varlen::case_4 ... ok
+test keccak::tests::test_keccak_varlen::case_5 ... ok
+test keccak::tests::test_keccak_varlen::case_6 ... ok
+test keccak::tests::test_keccak_varlen::case_7 ... ok
+test multiplexer::tests::rotate_matches_modular_index ... ok
+test multiplexer::tests::rotate_rejects_empty - should panic ... ok
+test multiplexer::tests::rotate_rejects_oversized_prefix - should panic ... ok
+test multiplexer::tests::test_multi_wire_empty_group - should panic ... ok
+test multiplexer::tests::test_multi_wire_empty_inputs - should panic ... ok
+test multiplexer::tests::test_multi_wire_mismatched_group_sizes - should panic ... ok
+test multiplexer::tests::test_multi_wire_single_group ... ok
+test multiplexer::tests::test_multi_wire_single_wire_per_group ... ok
+test multiplexer::tests::test_multi_wire_three_wire_groups ... ok
+test multiplexer::tests::test_multi_wire_two_wire_groups ... ok
+test multiplexer::tests::test_non_power_of_two ... ok
+test multiplexer::tests::test_out_of_bounds_selector ... ok
+test multiplexer::tests::test_power_of_two_size ... ok
+test multiplexer::tests::test_single_element ... ok
+test keccak::tests::test_keccak_varlen::case_8 ... ok
+test popcount::tests::test_incorrect_step2_would_fail ... ok
+test popcount::tests::test_popcount_basic ... ok
+test popcount::tests::test_all_bits_except_one ... ok
+test popcount::tests::test_popcount_edge_cases ... ok
+test popcount::tests::test_popcount_incorrect_output_fails ... ok
+test popcount::tests::test_popcount_known_bit_counts ... ok
+test popcount::tests::test_popcount_random_values ... ok
+test popcount::tests::test_popcount_overflow_fails ... ok
+test popcount::tests::test_single_bit_positions ... ok
+test popcount::tests::test_step2_masking_edge_cases ... ok
+test popcount::tests::test_step3_onwards_no_overflow ... ok
+test ripemd::tests::test_ripemd160_fixed_with_insufficient_wires - should panic ... ok
+test ripemd::tests::test_ripemd160_fixed_various_sizes ... ok
+test rs256::tests::test_modulus_wider_than_32_words_builds ... ok
+test rs256::tests::test_real_rsa_signature_not_below_modulus_is_rejected ... ok
+test keccak::permutation::tests::f1600_hint_matches_its_gates ... ok
+test rs256::tests::test_real_rsa_signature_verification_with_message ... ok
+test secp256k1::endosplit::tests::prop_secp256k1_endosplit ... ok
+test secp256k1::tests::test_secp256k1_generator_double_and_add ... ok
+test rs256::tests::test_real_rsa_signature_verification_with_wrong_message ... ok
+test rs256::tests::test_real_rsa_signature_with_invalid_prefix ... ok
+test sha256::compress::tests::a_compression_spends_only_its_nonlinear_work ... ok
+test sha256::compress::tests::compress_2x_distinct_lanes ... ok
+test secp256k1::tests::test_secp256k1_pow2pow137 ... ok
+test sha256::compress::tests::compress_2x_lane_independence ... ok
+test sha256::compress::tests::compress_2x_seq_distinct_params ... ok
+test sha256::compress::tests::compress_2x_seq_matches_rfc_two_block_kat ... ok
+test sha256::compress::tests::compress_ignores_dirty_input_high_halves ... ok
+test secp256k1::tests::test_secp256k1_group_order ... ok
+test sha256::compress::tests::proof_preimage ... ok
+test sha256::compress::tests::sha256_chain ... ok
+test sha256::compress::tests::sha256_parallel ... ok
+test sha256::tests::a_chip_no_paired_compression_reaches_leaves_an_uncalled_chip ... ok
+test sha256::tests::a_registered_chip_serves_every_paired_compression ... ok
+test sha256::tests::every_block_costs_the_same ... ok
+test sha256::tests::test_sha256_fixed_various_sizes ... ok
+test sha256::tests::test_sha256_fixed_with_insufficient_wires - should panic ... ok
+test sha256::tests::test_sha256_varlen_abc ... ok
+test sha256::tests::test_sha256_varlen_empty ... ok
+test sha256::tests::test_sha256_varlen_length_exceeds_max_rejection ... ok
+test sha256::tests::test_sha256_varlen_two_block_boundary ... ok
+test sha256::compress::tests::compress_2x_hint_matches_its_gates ... ok
+test sha3::fixed_length::tests::test_sha3_256::case_1 ... ok
+test sha3::fixed_length::tests::test_sha3_256::case_2 ... ok
+test sha3::fixed_length::tests::test_sha3_256::case_3 ... ok
+test sha3::fixed_length::tests::test_sha3_256::case_4 ... ok
+test sha3::fixed_length::tests::test_sha3_256::case_5 ... ok
+test sha3::fixed_length::tests::test_sha3_256::case_6 ... ok
+test sha3::fixed_length::tests::test_sha3_256::case_7 ... ok
+test sha256::compress::tests::compress_matches_reference ... ok
+test sha3::fixed_length::tests::test_sha3_256::case_8 ... ok
+test sha3::fixed_length::tests::test_sha3_256_wrong_wire_count - should panic ... ok
+test sha3::fixed_length::tests::test_sha3_384::case_1 ... ok
+test sha3::fixed_length::tests::test_sha3_384::case_2 ... ok
+test sha3::fixed_length::tests::test_sha3_384::case_3 ... ok
+test sha3::fixed_length::tests::test_sha3_384::case_4 ... ok
+test sha3::fixed_length::tests::test_sha3_384::case_5 ... ok
+test sha3::fixed_length::tests::test_sha3_512::case_1 ... ok
+test sha3::fixed_length::tests::test_sha3_512::case_2 ... ok
+test sha3::fixed_length::tests::test_sha3_512::case_3 ... ok
+test sha3::fixed_length::tests::test_sha3_384::case_6 ... ok
+test sha3::fixed_length::tests::test_sha3_512::case_4 ... ok
+test sha3::fixed_length::tests::test_sha3_512::case_5 ... ok
+test sha3::varlen::tests::test_sha3_256_varlen::case_1 ... ok
+test sha3::varlen::tests::test_sha3_256_varlen::case_2 ... ok
+test sha3::varlen::tests::test_sha3_256_varlen::case_3 ... ok
+test sha256::tests::test_sha256_varlen_various_sizes ... ok
+test sha3::varlen::tests::test_sha3_256_varlen::case_4 ... ok
+test sha3::fixed_length::tests::test_sha3_512::case_6 ... ok
+test sha3::varlen::tests::test_sha3_256_varlen::case_5 ... ok
+test sha3::varlen::tests::test_sha3_256_varlen::case_6 ... ok
+test sha3::varlen::tests::test_sha3_256_varlen::case_7 ... ok
+test sha3::varlen::tests::test_sha3_256_varlen::case_8 ... ok
+test sha3::varlen::tests::test_sha3_384_varlen::case_1 ... ok
+test sha3::varlen::tests::test_sha3_384_varlen::case_2 ... ok
+test sha3::varlen::tests::test_sha3_384_varlen::case_3 ... ok
+test sha3::varlen::tests::test_sha3_384_varlen::case_4 ... ok
+test sha3::varlen::tests::test_sha3_384_varlen::case_5 ... ok
+test sha3::varlen::tests::test_sha3_512_varlen::case_1 ... ok
+test sha3::varlen::tests::test_sha3_512_varlen::case_2 ... ok
+test sha3::varlen::tests::test_sha3_512_varlen::case_3 ... ok
+test sha3::varlen::tests::test_sha3_512_varlen::case_4 ... ok
+test sha512::compress::tests::proof_preimage ... ok
+test sha3::varlen::tests::test_sha3_512_varlen::case_5 ... ok
+test sha512::compress::tests::sha512_chain ... ok
+test sha512::compress::tests::sha512_parallel ... ok
+test sha512::tests::test_sha512_fixed_exact_wire_count ... ok
+test sha512::tests::a_registered_chip_serves_every_compression ... ok
+test sha512::tests::test_sha512_fixed_with_insufficient_wires - should panic ... ok
+test sha512::tests::test_sha512_varlen_abc ... ok
+test sha512::tests::test_sha512_varlen_empty ... ok
+test sha512::tests::test_sha512_fixed_various_sizes ... ok
+test shift::tests::rejects_excessive_total_bits - should panic ... ok
+test shift::tests::rejects_incorrect_output ... ok
+test shift::tests::var_sll_blocks_fixtures ... ok
+test shift::tests::var_sll_bytes_fixtures ... ok
+test shift::tests::var_sll_bytes_random ... ok
+test shift::tests::var_sll_fixtures ... ok
+test shift::tests::var_sll_random ... ok
+test shift::tests::var_sra_blocks_fixtures ... ok
+test shift::tests::var_sra_bytes_fixtures ... ok
+test shift::tests::var_sra_bytes_random ... ok
+test shift::tests::var_sra_fixtures ... ok
+test shift::tests::var_sra_random ... ok
+test shift::tests::var_srl_blocks_fixtures ... ok
+test shift::tests::var_srl_bytes_fixtures ... ok
+test shift::tests::var_srl_bytes_random ... ok
+test shift::tests::var_srl_fixtures ... ok
+test shift::tests::var_srl_random ... ok
+test skein512::reference::hash_predefined ... ok
+test skein512::reference::smoke_build ... ok
+test skein512::reference::test_streaming_vs_oneshot ... ok
+test skein512::tests::test_mix_correctness ... ok
+test skein512::tests::test_permute512_correctness ... ok
+test skein512::tests::test_skein512_64_byte_zeros ... ok
+test skein512::tests::test_skein512_multiple_blocks ... ok
+test skein512::tests::test_skein512_single_block ... ok
+test sha512::tests::test_sha512_varlen_various_sizes ... ok
+test skein512::tests::test_skein512_two_blocks ... ok
+test skein512::tests::test_threefish_4rounds_with_injection_correctness ... ok
+test skein512::tests::test_threefish_round_correctness ... ok
+test skein512::tests::test_threefish_subkey_correctness ... ok
+test skein512::tests::test_threefish_subkey_edge_cases ... ok
+test skein512::tests::test_tweak_correctness ... ok
+test skein512::tests::test_threefish512_block_correctness ... ok
+test slice::tests::test_32bit_validation ... ok
+test slice::tests::test_aligned_slice ... ok
+test slice::tests::test_bounds_check ... ok
+test slice::tests::test_bounds_check_edge_case ... ok
+test slice::tests::test_direct_masking_logic ... ok
+test slice::tests::test_edge_case_len_input_zero ... ok
+test slice::tests::test_edge_case_len_input_zero_with_nonzero_slice ... ok
+test slice::tests::test_empty_slice ... ok
+test slice::tests::test_large_offset_overflow ... ok
+test slice::tests::test_mismatched_slice_content ... ok
+test skein512::tests::test_ubi_block_correctness ... ok
+test slice::tests::test_offset_at_end ... ok
+test slice::tests::test_multiple_byte_extraction_paths ... ok
+test slice::tests::test_padding_beyond_actual_data ... ok
+test slice::tests::test_partial_word_tolerates_garbage_padding ... ok
+test slice::tests::test_partial_word_zero_padding ... ok
+test slice::tests::test_unaligned_slice ... ok
+test sha512::compress::tests::compress_hint_matches_its_gates ... ok
+
+test result: ok. 411 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.41s
+
+     Running tests/gate_fusion_keccak.rs (../yugen-proof-b2/target/release/deps/gate_fusion_keccak-6102313fc8149da5)
+
+running 3 tests
+test keccak_single_round ... ok
+test keccak_two_rounds ... ok
+test keccak ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_compute-b4904329ec7c314b)
+
+running 12 tests
+test buffer_pool::tests::a_block_freed_by_one_type_is_reused_by_another_of_the_same_byte_size ... ok
+test buffer_pool::tests::alloc_vec_reserves_capacity_and_starts_empty ... ok
+test buffer_pool::tests::buffers_are_aligned_and_sized_to_a_power_of_two_byte_length ... ok
+test buffer_pool::tests::distinct_sizes_do_not_share_blocks ... ok
+test buffer_pool::tests::free_list_holds_multiple_blocks_of_the_same_size ... ok
+test buffer_pool::tests::freed_block_is_recycled_for_a_matching_request ... ok
+test buffer_pool::tests::push_extend_and_deref ... ok
+test tests::buffer_pool_backs_a_pool_vec ... ok
+test tests::global_allocator_backs_a_plain_vec ... ok
+test tests::slice_truncates_through_buffer_data ... ok
+test tests::vec_truncates_through_buffer_data ... ok
+test tests::collect_into_alloc_vec_fills_the_whole_buffer ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_core-c386dad9fd644ac2)
+
+running 146 tests
+test constraint_system::constraint::tests::and_constraint_accepts_matching_conjunction ... ok
+test constraint_system::constraint::tests::and_constraint_rejects_mismatched_conjunction ... ok
+test constraint_system::constraint::tests::bmul_constraint_accepts_the_field_product ... ok
+test constraint_system::constraint::tests::bmul_constraint_rejects_a_product_off_by_one_coefficient ... ok
+test constraint_system::constraint::tests::imul_constraint_accepts_both_halves_of_the_product ... ok
+test constraint_system::constraint::tests::imul_constraint_rejects_a_dropped_high_word ... ok
+test constraint_system::constraint::tests::test_and_constraint_serialization_round_trip ... ok
+test constraint_system::constraint::tests::test_bmul_constraint_serialization_round_trip ... ok
+test constraint_system::constraint::tests::test_imul_constraint_serialization_round_trip ... ok
+test constraint_system::constraint::tests::test_zero_constraint_serialization_round_trip ... ok
+test constraint_system::constraint::tests::violation_reports_the_kind_of_constraint_that_failed ... ok
+test constraint_system::constraint::tests::zero_constraint_accepts_operand_whose_terms_cancel ... ok
+test constraint_system::constraint::tests::zero_constraint_rejects_operand_that_survives ... ok
+test constraint_system::layout::tests::constraint_system_shape_carries_the_value_counts ... ok
+test constraint_system::layout::tests::sections_are_stored_back_to_back ... ok
+test constraint_system::m4::tests::validate_accepts_calls_running_only_to_later_chips ... ok
+test constraint_system::m4::tests::validate_rejects_a_call_naming_the_wrong_instance ... ok
+test constraint_system::m4::tests::validate_rejects_a_call_passing_more_operands_than_the_callee_takes ... ok
+test constraint_system::m4::tests::validate_rejects_a_call_to_a_chip_that_does_not_exist ... ok
+test constraint_system::m4::tests::validate_rejects_a_chip_call_operand_past_its_own_segment ... ok
+test constraint_system::m4::tests::validate_rejects_a_chip_that_calls_an_earlier_chip ... ok
+test constraint_system::m4::tests::validate_rejects_a_chip_that_calls_itself ... ok
+test constraint_system::m4::tests::validate_rejects_a_main_call_to_a_chip_that_does_not_exist ... ok
+test constraint_system::m4::tests::validate_rejects_an_instance_count_that_outgrows_a_usize ... ok
+test constraint_system::m4::tests::validate_rejects_more_invocations_than_a_chip_has_active_instances ... ok
+test constraint_system::m4::tests::verify_constrains_the_inout_values_a_call_passes_no_operand_for ... ok
+test constraint_system::m4::tests::verify_rejects_a_chip_with_fewer_instances_than_active_ones ... ok
+test constraint_system::m4::tests::verify_rejects_a_witness_covering_the_wrong_number_of_chips ... ok
+test constraint_system::m4::tests::verify_reports_the_instance_whose_own_constraints_fail ... ok
+test constraint_system::proof::tests::create_proof_reference_binary_file ... ignored
+test constraint_system::proof::tests::test_proof_deserialize_from_reference_binary_file ... ok
+test constraint_system::proof::tests::test_proof_different_challenger_types ... ok
+test constraint_system::proof::tests::test_proof_empty_transcript ... ok
+test constraint_system::proof::tests::test_proof_into_owned ... ok
+test constraint_system::proof::tests::test_proof_serialization_round_trip_borrowed ... ok
+test constraint_system::proof::tests::test_proof_serialization_round_trip_owned ... ok
+test constraint_system::proof::tests::test_proof_large_transcript ... ok
+test constraint_system::proof::tests::test_proof_serialization_with_different_sources ... ok
+test constraint_system::proof::tests::test_proof_to_owned ... ok
+test constraint_system::proof::tests::test_proof_version_mismatch ... ok
+test constraint_system::shift::tests::a_term_applies_its_two_shifts_inner_first ... ok
+test constraint_system::shift::tests::a_term_serialization_round_trips_both_shift_slots ... ok
+test constraint_system::shift::tests::all_covers_every_discriminant_in_order ... ok
+test constraint_system::shift::tests::compose_catches_the_collapses_amount_arithmetic_misses ... ok
+test constraint_system::shift::tests::compose_collapses_a_half_word_shift_into_a_full_width_one ... ok
+test constraint_system::shift::tests::bit_map_matches_applying_the_shift ... ok
+test constraint_system::shift::tests::compose_classifies_the_whole_alphabet_the_way_the_derivation_does ... ok
+test constraint_system::shift::tests::every_variant_is_the_identity_at_amount_zero ... ok
+test constraint_system::shift::tests::from_index_inverts_index ... ok
+test constraint_system::shift::tests::dispatch_matches_the_reference_for_every_variant ... ok
+test constraint_system::shift::tests::from_index_rejects_an_index_past_the_last_run - should panic ... ok
+test constraint_system::shift::tests::index_places_a_shift_by_variant_then_amount ... ok
+test constraint_system::shift::tests::index_rejects_an_amount_at_the_word_width - should panic ... ok
+test constraint_system::shift::tests::shifted_value_index_fits_in_a_word ... ok
+test constraint_system::shift::tests::slice_forms_stop_at_the_shorter_slice ... ok
+test constraint_system::shift::tests::test_deserialize_rejects_half_word_amount_at_or_above_32 ... ok
+test constraint_system::shift::tests::test_max_amount_and_is_half_word ... ok
+test constraint_system::shift::tests::test_shift_variant_serialization_round_trip ... ok
+test constraint_system::shift::tests::test_shift_variant_unknown_variant ... ok
+test constraint_system::shift::tests::test_shifted_value_index_invalid_amount ... ok
+test constraint_system::shift::tests::test_shifted_value_index_serialization_round_trip ... ok
+test constraint_system::shift::tests::the_canonical_alphabet_has_no_two_spellings_of_one_shift ... ok
+test constraint_system::shift::tests::the_term_classes_read_off_the_shift_sequence ... ok
+test constraint_system::system::tests::an_oversized_inout_segment_is_rejected ... ok
+test constraint_system::system::tests::an_oversized_private_segment_is_rejected ... ok
+test constraint_system::system::tests::create_reference_binary_file ... ignored
+test constraint_system::system::tests::hidden_inout_moves_the_segment_boundary ... ok
+test constraint_system::system::tests::segment_lengths_are_the_value_counts ... ok
+test constraint_system::system::tests::segments_exactly_at_the_cap_are_accepted ... ok
+test constraint_system::system::tests::test_constraint_system_serialization_round_trip ... ok
+test constraint_system::system::tests::test_constraint_system_version_mismatch ... ok
+test constraint_system::system::tests::test_deserialize_from_reference_binary_file ... ok
+test constraint_system::system::tests::test_log_constraint_counts_round_up ... ok
+test constraint_system::system::tests::test_log_witness_words ... ok
+test constraint_system::system::tests::test_roundtrip_cs_and_witnesses_reconstruct_valuevec ... ok
+test constraint_system::system::tests::test_serialization_with_different_sources ... ok
+test constraint_system::system::tests::test_validate_accepts_a_genuine_shift_pair ... ok
+test constraint_system::system::tests::test_validate_accepts_non_padding_references ... ok
+test constraint_system::system::tests::test_validate_checks_each_segment_against_its_own_length ... ok
+test constraint_system::system::tests::test_validate_checks_the_outer_shift_slot_too ... ok
+test constraint_system::system::tests::test_validate_keeps_true_constraint_counts ... ok
+test constraint_system::system::tests::test_validate_rejects_a_lone_shift_in_the_outer_slot ... ok
+test constraint_system::system::tests::test_validate_rejects_a_pair_that_clears_the_word ... ok
+test constraint_system::system::tests::test_validate_rejects_a_pair_that_collapses_to_one_shift ... ok
+test constraint_system::system::tests::test_validate_rejects_half_word_shift_amount_out_of_range ... ok
+test constraint_system::system::tests::test_validate_rejects_out_of_range_in_bmul_constraint ... ok
+test constraint_system::system::tests::test_validate_rejects_out_of_range_in_imul_constraint ... ok
+test constraint_system::system::tests::test_validate_rejects_out_of_range_in_zero_constraint ... ok
+test constraint_system::system::tests::test_validate_rejects_out_of_range_indices ... ok
+test constraint_system::system::tests::test_validate_rejects_scratch_references ... ok
+test constraint_system::system::tests::verify_accepts_a_value_vector_satisfying_every_constraint ... ok
+test constraint_system::system::tests::verify_rejects_a_value_vector_that_opens_a_constant_to_the_wrong_word ... ok
+test constraint_system::system::tests::verify_reports_the_index_of_the_first_unsatisfied_constraint ... ok
+test constraint_system::value_index::tests::only_scratch_is_unreferenceable ... ok
+test constraint_system::value_index::tests::orders_words_by_segment_then_index ... ok
+test constraint_system::value_index::tests::rejects_an_index_past_the_segment_capacity - should panic ... ok
+test constraint_system::value_index::tests::round_trips_every_segment_through_the_packing ... ok
+test constraint_system::value_index::tests::test_value_index_serialization_round_trip ... ok
+test constraint_system::value_table::tests::a_buffer_of_the_wrong_length_is_rejected - should panic ... ok
+test constraint_system::value_table::tests::an_instance_reads_back_as_its_own_column ... ok
+test constraint_system::value_table::tests::instance_words_matches_instance_value_vec ... ok
+test constraint_system::value_table::tests::instance_words_past_the_last_instance_panics - should panic ... ok
+test constraint_system::value_table::tests::instance_words_reads_back_as_its_own_column ... ok
+test constraint_system::value_table::tests::instance_words_rejects_the_wrong_number_of_constants - should panic ... ok
+test constraint_system::value_table::tests::reading_past_the_last_instance_panics - should panic ... ok
+test constraint_system::value_table::tests::the_row_count_follows_from_the_layout ... ok
+test constraint_system::value_table::tests::the_wrong_number_of_constants_is_rejected - should panic ... ok
+test constraint_system::value_vec::tests::deref_mut_writes_are_visible_through_deref ... ok
+test constraint_system::value_vec::tests::split_values_vec_and_combine ... ok
+test constraint_system::value_vec::tests::value_vec_preserves_words_and_alignment ... ok
+test constraint_system::value_vec::tests::zeroed_is_aligned_zero_filled_and_correct_length ... ok
+test constraint_system::values_data::tests::create_values_data_reference_binary_file ... ignored
+test constraint_system::values_data::tests::deserialize_rejects_truncated_segment ... ok
+test constraint_system::values_data::tests::deserialize_rejects_version_mismatch ... ok
+test constraint_system::values_data::tests::reference_binary_deserializes_at_current_version ... ok
+test constraint_system::values_data::tests::round_trip_preserves_words ... ok
+test word::tests::prop_bitwise_and ... ok
+test word::tests::prop_bitwise_not ... ok
+test word::tests::prop_bitwise_or ... ok
+test word::tests::prop_bitwise_xor ... ok
+test word::tests::prop_conversions ... ok
+test word::tests::prop_debug_format ... ok
+test word::tests::prop_iadd32_cin_cout ... ok
+test word::tests::prop_iadd_cin_cout ... ok
+test word::tests::prop_imul ... ok
+test word::tests::prop_isub_bin_bout ... ok
+test word::tests::prop_msb_bool ... ok
+test word::tests::prop_rotr ... ok
+test word::tests::prop_rotr32 ... ok
+test word::tests::prop_sar ... ok
+test word::tests::prop_sar_sign_extension ... ok
+test word::tests::prop_shift_inverse ... ok
+test word::tests::prop_shift_left ... ok
+test word::tests::prop_shift_right ... ok
+test word::tests::prop_shr_32 ... ok
+test word::tests::prop_sll32 ... ok
+test word::tests::prop_smul ... ok
+test word::tests::prop_sra32 ... ok
+test word::tests::prop_srl32 ... ok
+test word::tests::prop_wrapping_sub ... ok
+test word::tests::test_32bit_shift_edge_cases ... ok
+test word::tests::test_constants ... ok
+test word::tests::test_msb_bool ... ok
+test word::tests::test_word_serialization_round_trip ... ok
+test constraint_system::shift::tests::compose_matches_the_bit_level_model ... ok
+test constraint_system::shift::tests::slice_forms_match_the_single_word_form ... ok
+
+test result: ok. 143 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_examples-b880b3037ad6c451)
+
+running 22 tests
+test circuits::bip32::tests::hardened_boundary_indices ... ok
+test circuits::bip32::tests::master_pubkey_depth_zero ... ok
+test circuits::bip32::tests::parse_child_accepts_hardened_and_normal ... ok
+test circuits::bip32::tests::example_proves_pubkey_hash ... ok
+test circuits::bip32::tests::single_hardened_step ... ok
+test circuits::bip32::tests::mixed_path_full_depth ... ok
+test circuits::bitcoin_block_contains_transaction::tests::test_valid ... ok
+test circuits::independent_hashes::tests::circuits_emit_hash_constraints ... ok
+test circuits::independent_hashes::tests::compression_benchmarks_accept_odd_counts ... ok
+test circuits::independent_hashes::tests::compression_benchmarks_reject_zero_counts ... ok
+test circuits::independent_hashes::tests::independent_blake3_compressions_populate_valid_witness ... ok
+test circuits::independent_hashes::tests::independent_keccak_permutations_populate_valid_witness ... ok
+test circuits::independent_hashes::tests::independent_sha256_compressions_populate_valid_witness ... ok
+test circuits::independent_hashes::tests::tampered_digest_fails_output_assertion ... ok
+test circuits::subset_sum::tests::test_invalid ... ok
+test circuits::subset_sum::tests::test_overflow ... ok
+test circuits::subset_sum::tests::test_valid ... ok
+test circuits::subset_sum::tests::test_weird_booleans ... ok
+test circuits::bip32::tests::short_path_with_padding ... ok
+test circuits::zklogin::tests::test_zk_login_with_jwt_population ... ok
+test circuits::zklogin::tests::test_zk_login_with_jwt_population_weird_lengths ... ok
+test circuits::bip32::tests::single_normal_step ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.47s
+
+     Running unittests src/main.rs (../yugen-proof-b2/target/release/deps/binius_examples-84677526e9207256)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/prover.rs (../yugen-proof-b2/target/release/deps/prover-c7f6248168b67bb6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/verifier.rs (../yugen-proof-b2/target/release/deps/verifier-5b74c2e533126b76)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cli_artifacts.rs (../yugen-proof-b2/target/release/deps/cli_artifacts-0bf34a503bd062f6)
+
+running 3 tests
+test verifier_rejects_a_public_segment_from_another_format_version ... ok
+test verifier_rejects_a_whole_public_segment_in_place_of_the_inout_values ... ok
+test saved_artifacts_prove_and_verify_across_processes ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.52s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_field-45fc45b6cbae5231)
+
+running 255 tests
+test arch::aarch64::m128::tests::test_serialize_and_deserialize_m128 ... ok
+test arch::aarch64::packed_aes_128::tests::test_square_equals_self_mul_self ... ok
+test arch::aarch64::arithmetic::ghash::tests::mul_x_wide_commutes_with_reduce ... ok
+test arch::portable::arithmetic::ghash::tests::mul_x_wide_commutes_with_reduce ... ok
+test arch::portable::arithmetic::itoh_tsujii::tests::test_compute_power_map_matrix_is_squaring ... ok
+test arch::portable::arithmetic::ghash::tests::wide_mul_then_reduce_matches_ghash_mul ... ok
+test arch::portable::arithmetic::ghash::tests::wide_mul_deferred_accumulation ... ok
+test arch::portable::arithmetic::itoh_tsujii::tests::test_invert_b128_is_multiplicative_inverse_1x ... ok
+test arch::portable::arithmetic::itoh_tsujii::tests::test_invert_b128_is_multiplicative_inverse_2x ... ok
+test arch::portable::arithmetic::itoh_tsujii::tests::test_invert_b128_is_multiplicative_inverse_scalar ... ok
+test arch::portable::arithmetic::itoh_tsujii::tests::test_invert_b128_known_values ... ok
+test arch::portable::arithmetic::itoh_tsujii::tests::test_power_map_transform_matches_repeated_squaring ... ok
+test arch::portable::univariate_mul_utils_128::tests::test_bmul64_basic ... ok
+test arch::portable::univariate_mul_utils_128::tests::test_spread_bits_128 ... ok
+test arch::portable::univariate_mul_utils_128::tests::test_spread_bits_64 ... ok
+test arch::portable::scaled_arithmetic::tests::wide_mul_accumulates ... ok
+test arch::portable::univariate_mul_utils_128::tests::test_u64x2_conversion ... ok
+test arch::portable::scaled_arithmetic::tests::wide_mul_reduce_matches_mul ... ok
+test binary_field::tests::test_field_degrees ... ok
+test binary_field::tests::test_field_formatting ... ok
+test binary_field::tests::test_gf2_add ... ok
+test binary_field::tests::test_gf2_mul ... ok
+test binary_field::tests::test_gf2_sub ... ok
+test binary_field::tests::test_inverse_on_zero ... ok
+test binary_field::tests::test_inverse_8b ... ok
+test binary_field::tests::test_serialization ... ok
+test binary_field::tests::test_inverse_128b ... ok
+test binary_field::tests::test_trace_lands_in_the_prime_subfield ... ok
+test binary_field::tests::test_trace_one_elements ... ok
+test binary_field::tests::test_subfield_extraction ... ok
+test divisible::arch_tests::m128_subdivisions ... ok
+test divisible::arch_tests::m256_subdivisions ... ok
+test divisible::tests::test_broadcast_reflexive ... ok
+test divisible::tests::test_broadcast_u128_u32 ... ok
+test divisible::tests::test_broadcast_u32_u8 ... ok
+test divisible::tests::test_broadcast_u64_u16 ... ok
+test divisible::tests::test_divisible_u32_u8 ... ok
+test divisible::tests::test_from_iter_empty ... ok
+test divisible::tests::test_from_iter_excess ... ok
+test divisible::tests::test_from_iter_full ... ok
+test divisible::tests::test_from_iter_partial ... ok
+test divisible::tests::test_from_iter_u64_u16 ... ok
+test divisible::tests::test_set_get_u32_u8 ... ok
+test divisible::arch_tests::m512_subdivisions ... ok
+test fields::ghash::tests::test_ghash_mul ... ok
+test fields::ghash::tests::test_mul_x ... ok
+test fields::ghash::tests::test_conversion_from_aes_consistency ... ok
+test fields::ghash::tests::test_wide_mul_correctness ... ok
+test fields::ghash::tests::test_wide_mul_deferred_accumulation ... ok
+test fields::ghash_sq::tests::find_generator ... ignored, search utility: prints a valid generator literal to bake into the field
+test fields::ghash_sq::tests::test_b1b_extension_bases_roundtrip ... ok
+test fields::ghash_sq::tests::test_ghash_extension_bases_roundtrip ... ok
+test fields::ghash_sq::tests::test_invert ... ok
+test fields::ghash_sq::tests::test_mul_associative ... ok
+test fields::ghash_sq::tests::test_mul_commutative ... ok
+test fields::ghash_sq::tests::test_mul_distributive ... ok
+test fields::ghash_sq::tests::test_mul_identity ... ok
+test fields::ghash_sq::tests::test_multiplicative_generator ... ok
+test fields::ghash_sq::tests::test_quadratic_relation ... ok
+test fields::ghash_sq::tests::test_serialization_roundtrip ... ok
+test fields::ghash_sq::tests::test_square_equals_mul ... ok
+test binary_field::tests::test_multiplicative_generators ... ok
+test fields::ghash_sq::tests::test_square_transpose_ghash ... ok
+test fields::ghash_sq::tests::test_subfield_embedding ... ok
+test fields::ghash_sq::tests::test_subfield_scalar_mul ... ok
+test fields::ghash_sq::tests::test_wide_mul_deferred_reduction ... ok
+test fields::rijndael::tests::test_invert_8 ... ok
+test fields::rijndael::tests::test_mul_8 ... ok
+test fields::rijndael::tests::test_multiplicative_generators ... ok
+test fields::rijndael::tests::test_serialization ... ok
+test fields::rijndael::tests::test_square_8 ... ok
+test fields::ghash::tests::test_multiplicative_generator ... ok
+test packed::tests::test_iteration ... ok
+test packed_fields::ghash::tests::ghash_1x128b::invert_or_zero ... ok
+test packed_fields::ghash::tests::ghash_1x128b::mul ... ok
+test packed_fields::ghash::tests::ghash_1x128b::square ... ok
+test packed_fields::ghash::tests::ghash_1x128b::wide_mul ... ok
+test packed_fields::ghash::tests::ghash_1x128b::wide_mul_linearity ... ok
+test packed_fields::ghash::tests::ghash_2x128b::invert_or_zero ... ok
+test packed_fields::ghash::tests::ghash_2x128b::mul ... ok
+test packed_fields::ghash::tests::ghash_2x128b::square ... ok
+test packed_fields::ghash::tests::ghash_2x128b::wide_mul ... ok
+test packed_fields::ghash::tests::ghash_2x128b::wide_mul_linearity ... ok
+test packed_fields::ghash::tests::ghash_4x128b::invert_or_zero ... ok
+test packed_fields::ghash::tests::ghash_4x128b::mul ... ok
+test packed_fields::ghash::tests::ghash_4x128b::square ... ok
+test packed_fields::ghash::tests::ghash_4x128b::wide_mul ... ok
+test packed_fields::ghash::tests::mul_x_is_multiplication_by_x_1x ... ok
+test packed_fields::ghash::tests::ghash_4x128b::wide_mul_linearity ... ok
+test packed_fields::ghash::tests::mul_x_is_multiplication_by_x_2x ... ok
+test packed_fields::ghash::tests::mul_x_is_multiplication_by_x_4x ... ok
+test packed_fields::ghash::tests::test_get_set_256 ... ok
+test packed_fields::ghash::tests::test_wide_mul_single_accumulation ... ok
+test packed_fields::ghash::tests::test_wide_mul_zero_inputs ... ok
+test packed_fields::ghash::tests::test_get_set_512 ... ok
+test packed_fields::ghash_sq::tests::packed_width1::get_set_iter ... ok
+test packed_fields::ghash_sq::tests::packed_width1::arithmetic ... ok
+test packed_fields::ghash_sq::tests::packed_width1::interleave_unzip ... ok
+test packed_fields::ghash_sq::tests::packed_width1::scalar_ops ... ok
+test packed_fields::ghash_sq::tests::packed_width1::wide_mul ... ok
+test packed_fields::ghash_sq::tests::packed_width2::arithmetic ... ok
+test packed_fields::ghash_sq::tests::packed_width2::get_set_iter ... ok
+test packed_fields::ghash_sq::tests::packed_width2::interleave_unzip ... ok
+test packed_fields::ghash_sq::tests::packed_width2::scalar_ops ... ok
+test packed_fields::ghash_sq::tests::packed_width2::wide_mul ... ok
+test packed_fields::ghash_sq::tests::width1::arithmetic ... ok
+test packed_fields::ghash_sq::tests::width1::get_set_iter ... ok
+test packed_fields::ghash_sq::tests::width1::interleave_unzip ... ok
+test packed_fields::ghash_sq::tests::width1::scalar_ops ... ok
+test packed_fields::ghash_sq::tests::width1::wide_mul ... ok
+test packed_fields::ghash_sq::tests::width2::arithmetic ... ok
+test packed_fields::ghash_sq::tests::width2::get_set_iter ... ok
+test packed_fields::ghash_sq::tests::width2::interleave_unzip ... ok
+test packed_fields::ghash_sq::tests::width2::scalar_ops ... ok
+test packed_fields::ghash_sq::tests::width2::wide_mul ... ok
+test packed_fields::ghash_sq::tests::width4::get_set_iter ... ok
+test packed_fields::ghash_sq::tests::width4::arithmetic ... ok
+test packed_fields::ghash_sq::tests::width4::scalar_ops ... ok
+test packed_fields::ghash_sq::tests::width4::interleave_unzip ... ok
+test packed_fields::ghash_sq::tests::width4::wide_mul ... ok
+test packed_fields::rijndael::tests::aes_16x8b::invert_or_zero ... ok
+test packed_fields::rijndael::tests::aes_16x8b::mul ... ok
+test packed_fields::rijndael::tests::aes_16x8b::square ... ok
+test packed_fields::rijndael::tests::aes_16x8b::wide_mul ... ok
+test packed_fields::rijndael::tests::aes_16x8b::wide_mul_linearity ... ok
+test packed_fields::rijndael::tests::aes_1x8b::invert_or_zero ... ok
+test packed_fields::rijndael::tests::aes_1x8b::mul ... ok
+test packed_fields::rijndael::tests::aes_1x8b::square ... ok
+test packed_fields::rijndael::tests::aes_1x8b::wide_mul ... ok
+test packed_fields::rijndael::tests::aes_1x8b::wide_mul_linearity ... ok
+test packed_fields::rijndael::tests::aes_32x8b::invert_or_zero ... ok
+test packed_fields::rijndael::tests::aes_32x8b::mul ... ok
+test packed_fields::rijndael::tests::aes_32x8b::square ... ok
+test packed_fields::rijndael::tests::aes_32x8b::wide_mul ... ok
+test packed_fields::rijndael::tests::aes_32x8b::wide_mul_linearity ... ok
+test packed_fields::rijndael::tests::aes_64x8b::invert_or_zero ... ok
+test packed_fields::rijndael::tests::aes_64x8b::mul ... ok
+test packed_fields::rijndael::tests::aes_64x8b::square ... ok
+test packed_fields::rijndael::tests::aes_64x8b::wide_mul ... ok
+test packed_fields::rijndael::tests::test_wide_mul_exhaustive_scalar_pairs ... ok
+test packed_fields::rijndael::tests::aes_64x8b::wide_mul_linearity ... ok
+test packed_fields::tests::check_transpose_16b ... ok
+test packed_fields::tests::check_transpose_128b ... ok
+test packed_fields::tests::check_transpose_2b ... ok
+test packed_fields::tests::check_transpose_32b ... ok
+test packed_fields::tests::check_transpose_4b ... ok
+test packed_fields::tests::check_transpose_256b ... ok
+test packed_fields::tests::check_transpose_64b ... ok
+test packed_fields::tests::check_transpose_8b ... ok
+test packed_fields::tests::packed_128x1b::invert_or_zero ... ok
+test packed_fields::tests::packed_128x1b::mul ... ok
+test packed_fields::tests::packed_128x1b::square ... ok
+test packed_fields::tests::packed_128x1b::wide_mul ... ok
+test packed_fields::tests::packed_128x1b::wide_mul_linearity ... ok
+test packed_fields::tests::packed_16x1b::invert_or_zero ... ok
+test packed_fields::tests::packed_16x1b::mul ... ok
+test packed_fields::tests::packed_16x1b::square ... ok
+test packed_fields::tests::packed_16x1b::wide_mul ... ok
+test packed_fields::tests::packed_16x1b::wide_mul_linearity ... ok
+test packed_fields::tests::packed_256x1b::invert_or_zero ... ok
+test packed_fields::tests::packed_256x1b::mul ... ok
+test packed_fields::tests::packed_256x1b::square ... ok
+test packed_fields::tests::packed_256x1b::wide_mul ... ok
+test packed_fields::tests::packed_256x1b::wide_mul_linearity ... ok
+test packed_fields::tests::check_transpose_512b ... ok
+test packed_fields::tests::packed_32x1b::invert_or_zero ... ok
+test packed_fields::tests::packed_32x1b::mul ... ok
+test packed_fields::tests::packed_32x1b::square ... ok
+test packed_fields::tests::packed_32x1b::wide_mul ... ok
+test packed_fields::tests::packed_32x1b::wide_mul_linearity ... ok
+test packed_fields::tests::packed_512x1b::invert_or_zero ... ok
+test packed_fields::tests::packed_512x1b::square ... ok
+test packed_fields::tests::packed_512x1b::mul ... ok
+test packed_fields::tests::packed_512x1b::wide_mul ... ok
+test packed_fields::tests::packed_512x1b::wide_mul_linearity ... ok
+test packed_fields::tests::packed_64x1b::invert_or_zero ... ok
+test packed_fields::tests::packed_64x1b::mul ... ok
+test packed_fields::tests::packed_64x1b::square ... ok
+test packed_fields::tests::packed_64x1b::wide_mul ... ok
+test packed_fields::tests::packed_64x1b::wide_mul_linearity ... ok
+test packed_fields::tests::packed_8x1b::invert_or_zero ... ok
+test packed_fields::tests::packed_8x1b::mul ... ok
+test packed_fields::tests::packed_8x1b::square ... ok
+test packed_fields::tests::packed_8x1b::wide_mul ... ok
+test packed_fields::tests::packed_8x1b::wide_mul_linearity ... ok
+test packed_fields::tests::test_add_packed_128x1b ... ok
+test packed_fields::tests::test_add_packed_16x8b ... ok
+test packed_fields::tests::test_fixed_size_byte_size ... ok
+test packed_fields::tests::test_add_packed_1x128b ... ok
+test packed_fields::tests::test_interleave_16b ... ok
+test packed_fields::tests::test_interleave_128b ... ok
+test packed_fields::tests::test_interleave_2b ... ok
+test packed_fields::tests::test_interleave_32b ... ok
+test packed_fields::tests::test_interleave_4b ... ok
+test packed_fields::tests::test_interleave_256b ... ok
+test packed_fields::tests::test_interleave_64b ... ok
+test packed_fields::tests::test_interleave_8b ... ok
+test packed_fields::tests::test_mul_packed_256x1b ... ok
+test packed_fields::tests::test_mul_packed_2x128b ... ok
+test packed_fields::tests::test_mul_packed_32x8b ... ok
+test packed_fields::tests::test_serialize_deserialize_different_packing_width ... ok
+test packed_fields::tests::test_serialize_roundtrip ... ok
+test packed_fields::tests::test_serialize_then_deserialize_128b ... ok
+test packed_fields::tests::test_set_then_get_128b ... ok
+test packed_fields::tests::test_interleave_512b ... ok
+test tests::spread_equals_basic_spread_16x8 ... ok
+test tests::spread_equals_basic_spread_1x128 ... ok
+test tests::spread_equals_basic_spread_128x1 ... ok
+test tests::spread_equals_basic_spread_2x128 ... ok
+test tests::spread_equals_basic_spread_32x8 ... ok
+test tests::spread_equals_basic_spread_4x128 ... ok
+test fields::ghash_sq::tests::test_square_transpose_b1b ... ok
+test tests::spread_equals_basic_spread_64x1 ... ok
+test tests::spread_equals_basic_spread_64x8 ... ok
+test tests::test_field_text_debug ... ok
+test tests::test_packed_field_ops_square_transpose_ghashsq2x256b_over_1b ... ok
+test tests::test_packed_field_ops_square_transpose_ghashsq2x256b_over_ghash ... ok
+test tests::test_packed_field_ops_square_transpose_packed128x1b_over_1b ... ok
+test tests::test_packed_field_ops_square_transpose_packed_aes16x8b_over_1b ... ok
+test tests::test_scalar_field_ops_square_transpose_1b_over_1b ... ok
+test tests::test_scalar_field_ops_square_transpose_aes8b_over_1b ... ok
+test transpose::tests::fixed_size_form_agrees_with_runtime_form ... ok
+test transpose::tests::test_transpose_square_blocks_128x1b ... ok
+test transpose::tests::test_transpose_square_blocks_128x1b_multi_row ... ok
+test transpose::tests::transpose_exchanges_element_axis_with_low_scalar_bits ... ok
+test transpose::tests::transpose_is_an_involution ... ok
+test underlier::scaled::tests::test_interleave_across_elements ... ok
+test underlier::scaled::tests::test_interleave_within_element ... ok
+test underlier::small_uint::tests::test_broadcast_smallu2_from_smallu1 ... ok
+test underlier::small_uint::tests::test_broadcast_smallu4_from_smallu1 ... ok
+test underlier::small_uint::tests::test_broadcast_smallu4_from_smallu2 ... ok
+test underlier::small_uint::tests::test_broadcast_u16_u4 ... ok
+test underlier::small_uint::tests::test_broadcast_u8_u1 ... ok
+test underlier::small_uint::tests::test_broadcast_u8_u2 ... ok
+test underlier::small_uint::tests::test_broadcast_u8_u4 ... ok
+test underlier::small_uint::tests::test_divisible_u16_u1 ... ok
+test underlier::small_uint::tests::test_divisible_u16_u2 ... ok
+test underlier::small_uint::tests::test_divisible_u16_u4 ... ok
+test underlier::small_uint::tests::test_divisible_u32_smallu ... ok
+test underlier::small_uint::tests::test_divisible_u64_u4 ... ok
+test underlier::small_uint::tests::test_divisible_u8_u4 ... ok
+test underlier::small_uint::tests::test_from_iter_smallu ... ok
+test underlier::small_uint::tests::test_set_get_u32_u1 ... ok
+test underlier::small_uint::tests::test_set_get_u32_u2 ... ok
+test underlier::small_uint::tests::test_set_get_u32_u4 ... ok
+test underlier::traits::tests::interleave_exchanges_alternating_blocks ... ok
+test underlier::traits::tests::test_from_fn ... ok
+test underlier::traits::tests::transpose_at_the_widest_block_is_a_single_exchange ... ok
+test underlier::traits::tests::transpose_rejects_a_block_as_wide_as_the_value - should panic ... ok
+test underlier::traits::tests::transpose_separates_even_blocks_from_odd ... ok
+test util::tests::expand_subset_products_selects_the_product_over_set_bits ... ok
+test util::tests::test_expand_subset_sums_array_correctness ... ok
+test util::tests::test_powers_against_pow ... ok
+test tests::spread_equals_basic_spread_256x1 ... ok
+test tests::spread_equals_basic_spread_512x1 ... ok
+
+test result: ok. 254 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.08s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_frontend-882a5a52fbc6b6d4)
+
+running 273 tests
+test artifact::chip::tests::generate_pads_the_instance_count_by_repeating_the_last_call ... ok
+test artifact::chip::tests::generate_gives_each_call_site_a_contiguous_block_of_instances ... ok
+test artifact::chip::tests::generate_fills_one_instance_per_call ... ok
+test artifact::chip::tests::generate_recomputes_a_promoted_inout_word ... ok
+test artifact::chip::tests::generate_reports_the_chip_whose_calls_do_not_satisfy_it ... ok
+test artifact::chip::tests::generate_serves_the_calls_a_builder_emitted ... ok
+test artifact::chip::tests::validate_rejects_a_call_naming_the_wrong_instance ... ok
+test artifact::chip::tests::validate_rejects_a_call_operand_naming_a_scratch_value ... ok
+test artifact::chip::tests::validate_rejects_a_call_passing_more_operands_than_the_callee_takes ... ok
+test artifact::chip::tests::validate_rejects_a_call_to_a_chip_that_does_not_exist ... ok
+test artifact::chip::tests::validate_rejects_a_chip_nothing_calls ... ok
+test artifact::chip::tests::validate_rejects_a_wrong_active_instance_count ... ok
+test artifact::chip::tests::validate_rejects_chips_out_of_topological_order ... ok
+test artifact::chip::tests::validate_rejects_an_instance_count_that_outgrows_a_usize ... ok
+test artifact::circuit::tests::every_instance_satisfies_the_constraint_system ... ok
+test artifact::circuit::tests::inout_wires_lead_the_committed_rows ... ok
+test artifact::circuit::tests::parallel_failure_diagnostics_report_global_instance_across_stripes ... ok
+test artifact::circuit::tests::parallel_unsatisfiable_instance_reports_global_index_across_stripes ... ok
+test artifact::circuit::tests::shape_matches_layout ... ok
+test artifact::circuit::tests::single_instance_batch_matches_reference ... ok
+test artifact::circuit::tests::unsatisfiable_instance_reports_its_index ... ok
+test artifact::dump::tests::every_hint_is_counted_under_one_name ... ok
+test artifact::witness::tests::a_capped_error_reports_how_many_it_dropped ... ok
+test artifact::witness::tests::a_failure_at_the_root_renders_without_a_separator ... ok
+test artifact::witness::tests::a_nested_failure_renders_path_then_detail ... ok
+test artifact::witness::tests::an_uncapped_error_reports_no_omissions ... ok
+test artifact::witness::tests::the_error_is_a_std_error ... ok
+test artifact::witness::tests::the_error_lists_every_retained_failure_and_never_ends_with_a_newline ... ok
+test builder::gadget::tests::test_simul_constraint_verification ... ok
+test artifact::circuit::tests::parallel_population_matches_serial_for_varied_stripe_widths ... ok
+test artifact::circuit::tests::batch_instances_match_single_instance_reference ... ok
+test builder::gadget::tests::test_smul_edge_cases ... ok
+test builder::gadget::tests::test_smul_correctness ... ok
+test builder::gadget::tests::test_smul_commutative ... ok
+test builder::gadget::tests::test_smul_neg_one ... ok
+test builder::tests::a_chip_body_emits_the_gadgets_it_uses_as_gates ... ok
+test builder::tests::a_subcircuit_reaches_a_chip_the_root_builder_registered ... ok
+test builder::tests::add_chip_remaps_the_ids_of_a_nested_system ... ok
+test builder::tests::algebraic_folding_flag_is_honoured ... ok
+test builder::tests::build_gadget_calls_the_chip_serving_the_gadget ... ok
+test builder::tests::build_gadget_emits_gates_where_no_chip_serves_the_gadget ... ok
+test builder::tests::build_gadget_rejects_the_wrong_number_of_inputs - should panic ... ok
+test builder::tests::build_rejects_a_builder_carrying_chips - should panic ... ok
+test builder::tests::call_chip_commits_a_linear_argument ... ok
+test builder::tests::call_chip_rejects_the_wrong_number_of_words - should panic ... ok
+test builder::tests::call_chip_resolves_and_pins_the_wires_it_passes ... ok
+test builder::tests::common_subexpression_elimination_flag_is_honoured ... ok
+test builder::tests::constant_propagation_flag_is_honoured ... ok
+test builder::tests::dead_code_elimination_flag_is_honoured ... ok
+test builder::tests::gate_fusion_flag_is_honoured ... ok
+test builder::tests::inout_lists_the_public_wires_in_segment_order ... ok
+test builder::tests::mark_inout_promotes_without_duplicating ... ok
+test builder::tests::mark_inout_wire_is_derived_by_population ... ok
+test builder::tests::prop_check_assert_eq ... ok
+test builder::gadget::tests::test_smul_one_identity ... ok
+test builder::gadget::tests::test_smul_zero_identity ... ok
+test builder::tests::prop_icmp_eq_equal ... ok
+test builder::tests::prop_iadd_cin_cout_carry_chain ... ok
+test builder::tests::prop_icmp_eq_not_equal ... ok
+test builder::tests::prop_icmp_ult_gte ... ok
+test builder::tests::prop_icmp_ult_lt ... ok
+test builder::tests::register_chip_rejects_a_gadget_disagreeing_with_its_shape - should panic ... ok
+test builder::tests::register_chip_rejects_a_gadget_it_already_serves - should panic ... ok
+test builder::tests::test_32bit_half_shift_operations ... ok
+test builder::tests::test_algebraic_fold_bxor_self_is_zero_in_witness ... ok
+test builder::tests::prop_rotr_operation ... ok
+test builder::tests::test_algebraic_folds_return_operand_directly ... ok
+test builder::tests::test_all_one_is_first_constant ... ok
+test builder::tests::test_bxor_linear_constraint ... ok
+test builder::tests::test_call_hint_rejects_a_dimension_the_bytecode_cannot_encode - should panic ... ok
+test builder::tests::test_call_hint_rejects_an_arity_the_bytecode_cannot_encode - should panic ... ok
+test builder::tests::test_call_hint_user_registered ... ok
+test builder::tests::test_iadd_cin_cout_max_values ... ok
+test builder::tests::test_iadd_cin_cout_zero ... ok
+test builder::tests::prop_xor_operations_with_shifts ... ok
+test builder::tests::test_icmp_eq ... ok
+test builder::tests::test_isub_bin_bout_from_zero ... ok
+test builder::tests::test_linear_constraint_conversion_to_zero ... ok
+test builder::tests::test_linear_constraints_lower_to_zero_constraints ... ok
+test builder::tests::test_multiple_xor_operations ... ok
+test builder::tests::test_reading_a_pooled_scratch_wire_panics - should panic ... ok
+test builder::tests::test_rotr_operation_expansion ... ok
+test builder::tests::test_icmp_ult ... ok
+test builder::tests::test_scratch_pooling_matches_scalar_per_instance_batched ... ok
+test builder::tests::test_scratch_pooling_preserves_the_committed_witness ... ok
+test builder::tests::test_scratch_pooling_rejects_a_bad_assignment ... ok
+test builder::tests::test_shift_operations_with_linear_constraints ... ok
+test builder::tests::test_try_build_reports_an_always_failing_constant_gate ... ok
+test builder::tests::test_zero_constraints_reach_a_fused_committed_lin_def ... ok
+test builder::tests::test_zero_constant_not_in_binius64_operands ... ok
+test builder::tests::zero_propagation_flag_is_honoured ... ok
+test eval_form::batch::tests::batch_min_failing_instance_survives_a_full_cap_of_higher_instances ... ok
+test eval_form::batch::tests::batch_total_counts_every_violation_past_the_cap_for_the_reported_instance ... ok
+test eval_form::batch::tests::batched_reports_lowest_failing_instance ... ok
+test eval_form::batch::tests::batched_matches_scalar_per_instance ... ok
+test builder::tests::test_call_hint_arity_beyond_a_two_byte_count ... ok
+test eval_form::const_eval::tests::bxor_multi_folds_as_the_interpreter_evaluates_it ... ok
+test eval_form::const_eval::tests::test_assert_gates_constant_eval ... ok
+test eval_form::const_eval::tests::test_band_constant_eval ... ok
+test eval_form::const_eval::tests::test_bmul_constant_eval ... ok
+test eval_form::const_eval::tests::test_bor_constant_eval ... ok
+test eval_form::const_eval::tests::test_bxor_constant_eval ... ok
+test eval_form::const_eval::tests::test_iadd_cin_cout_constant_eval ... ok
+test eval_form::const_eval::tests::test_icmp_eq_constant_eval ... ok
+test eval_form::const_eval::tests::test_icmp_ult_constant_eval ... ok
+test eval_form::const_eval::tests::test_imul_constant_eval ... ok
+test eval_form::const_eval::tests::test_isub_bin_bout_constant_eval ... ok
+test eval_form::const_eval::tests::test_select_constant_eval ... ok
+test eval_form::opcode::tests::an_unassigned_byte_decodes_to_nothing ... ok
+test eval_form::opcode::tests::every_opcode_decodes_back_to_itself ... ok
+test eval_form::opcode::tests::no_byte_decodes_to_an_opcode_it_does_not_belong_to ... ok
+test eval_form::tests::test_assert_eq_cond ... ok
+test eval_form::tests::test_bmul_identity ... ok
+test eval_form::tests::test_bmul_reduction ... ok
+test eval_form::tests::test_bmul_x_times_x ... ok
+test eval_form::tests::test_bmul_zero ... ok
+test eval_form::tests::test_select_msb_behavior ... ok
+test gates::assert_non_zero::tests::test_assert_non_zero_basic ... ok
+test gates::assert_non_zero::tests::test_assert_non_zero_fails_on_zero - should panic ... ok
+test gates::assert_non_zero::tests::test_assert_non_zero_forge_zero_rejected ... ok
+test gates::assert_non_zero::tests::test_assert_non_zero_random ... ok
+test gates::bxor_multi::tests::test_bxor_multi ... ok
+test gates::bxor_multi::tests::test_bxor_multi_edge_cases ... ok
+test gates::bxor_multi::tests::test_bxor_multi_empty_panic - should panic ... ok
+test gates::select::tests::test_select_basic ... ok
+test gates::select::tests::test_select_random ... ok
+test gates::shift::tests::a_zero_amount_shift_lowers_to_the_canonical_identity ... ok
+test gates::tests::every_opcode_in_the_table_resolves_to_its_own_row ... ok
+test gates::tests::every_row_sits_at_the_slot_its_opcode_indexes ... ok
+test ir::hints::tests::colliding_names_panic - should panic ... ok
+test ir::hints::tests::fields_of_a_second_registration_are_ignored ... ok
+test ir::hints::tests::re_registering_one_hint_type_keeps_a_single_entry ... ok
+test ir::path::tests::an_empty_name_renders_as_a_bare_separator ... ok
+test ir::path::tests::every_node_renders_its_own_name_after_later_nodes_are_added ... ok
+test ir::path::tests::the_root_has_no_parent ... ok
+test ir::tests::test_constant_use_def ... ok
+test ir::tests::test_gate_inputs_outputs ... ok
+test ir::tests::test_rebuild_use_def_chains ... ok
+test ir::tests::test_use_def_analysis ... ok
+test ir::tests::wire_uses_are_empty_for_a_wire_added_after_the_rebuild ... ok
+test ir::tests::wire_uses_are_ordered_and_deduplicated ... ok
+test lower::constraint::tests::bmul_builder_lands_all_six_operands ... ok
+test lower::expr::tests::multi_term_xor_expression_lowers_each_term ... ok
+test eval_form::const_eval::tests::shift_folds_as_the_interpreter_evaluates_it ... ok
+test lower::operand::tests::push_inner_drops_a_term_the_shifts_clear ... ok
+test lower::operand::tests::push_inner_fills_the_second_slot_in_application_order ... ok
+test lower::operand::tests::push_inner_merges_as_greedily_as_the_shifts_compose ... ok
+test lower::operand::tests::push_inner_refuses_a_third_slot ... ok
+test lower::operand::tests::push_inner_returns_a_cancelled_pair_to_a_lone_shift ... ok
+test lower::operand::tests::rotr_folds_inside_and_operand ... ok
+test lower::operand::tests::rotr_zero_folds_to_plain_via_linear ... ok
+test pass::const_prop::tests::test_constant_propagation ... ok
+test pass::const_prop::tests::test_constant_propagation_with_failing_gate ... ok
+test pass::const_prop::tests::test_constant_propagation_with_hint ... ok
+test pass::const_prop::tests::test_constant_propagation_with_shifts ... ok
+test pass::cse::tests::distinct_inputs_are_not_collapsed ... ok
+test pass::cse::tests::duplicate_and_gate_is_collapsed ... ok
+test pass::cse::tests::duplicate_hint_gate_is_collapsed ... ok
+test pass::cse::tests::hints_computing_different_things_are_not_collapsed ... ok
+test pass::cse::tests::observable_duplicate_is_kept ... ok
+test pass::cse::tests::one_hint_at_different_dimensions_is_not_collapsed ... ok
+test pass::cse::tests::transitive_duplicate_is_collapsed ... ok
+test pass::dce::tests::dead_gate_excluded_live_gate_kept ... ok
+test pass::dce::tests::force_committed_output_is_live ... ok
+test pass::fusion::commit_set::tests::a_chain_reported_within_budget_really_fits_it ... ok
+test pass::fusion::commit_set::tests::a_permitted_shift_keeps_the_chain_within_budget ... ok
+test pass::fusion::commit_set::tests::extending_a_chain_matches_appending_a_link ... ok
+test pass::fusion::commit_set::tests::joining_chains_answers_for_both ... ok
+test pass::fusion::commit_set::tests::summary_answers_as_the_collapsed_chain_does ... ok
+test pass::fusion::patch::tests::test_apply_patches ... ok
+test pass::fusion::patch::tests::test_bmul_distinct_linears_all_fields ... ok
+test pass::fusion::patch::tests::test_committed_lin_def_patch_stays_linear ... ok
+test pass::fusion::patch::tests::test_complex_xor_chain ... ok
+test pass::fusion::patch::tests::test_mul_distinct_linears_all_fields ... ok
+test pass::fusion::patch::tests::test_mul_hi_lo_mixed_inlinable_committed ... ok
+test pass::fusion::patch::tests::test_mul_mixed_inlinable_and_committed ... ok
+test pass::fusion::patch::tests::test_mul_operand_duplicate_inlining ... ok
+test pass::fusion::patch::tests::test_patch_overlap_committed_and_non_linear ... ok
+test pass::fusion::patch::tests::test_rotr_distributes_over_xor ... ok
+test pass::fusion::patch::tests::test_rotr_identity_nested ... ok
+test pass::fusion::patch::tests::test_shift_composition_different_types ... ok
+test pass::fusion::patch::tests::test_shift_composition_same_type ... ok
+test pass::fusion::patch::tests::test_simple_xor_inlining ... ok
+test pass::fusion::patch::tests::test_stress_shift_combinations_no_panic ... ok
+test eval_form::const_eval::tests::fixed_arity_gates_fold_as_the_interpreter_evaluates_them ... ok
+test pass::fusion::tests::awhole::test_bmul_gate_end_to_end ... ok
+test pass::fusion::tests::awhole::test_chain_two_level_fusion ... ok
+test pass::fusion::tests::awhole::test_chain_with_shifts_inside_producers ... ok
+test pass::fusion::tests::awhole::test_chained_shifts_beyond_the_word_width_compile ... ok
+test pass::fusion::tests::awhole::test_chained_shifts_beyond_the_word_width_evaluate ... ok
+test pass::fusion::tests::awhole::test_deep_xor_in_both_a_and_c ... ok
+test pass::fusion::tests::awhole::test_depth_limit_deep_chain ... ok
+test pass::fusion::tests::awhole::test_depth_limit_with_shifts ... ok
+test pass::fusion::tests::awhole::test_dont_inline_shifted_producer_into_shifted_use ... ok
+test pass::fusion::tests::awhole::test_dont_inline_xor_into_shifted_use ... ok
+test pass::fusion::tests::awhole::test_dont_inline_xor_into_shifted_xor_use ... ok
+test pass::fusion::tests::awhole::test_force_commit_non_linear_output_without_inout ... ok
+test pass::fusion::tests::awhole::test_fuse_across_parens ... ok
+test pass::fusion::tests::awhole::test_fuse_into_both_a_and_b ... ok
+test pass::fusion::tests::awhole::test_mixed_one_unshifted_use_one_shifted_use ... ok
+test pass::fusion::tests::awhole::test_mixed_xor_of_shifts_into_and ... ok
+test pass::fusion::tests::awhole::test_mul_and_and_shared_linear_uses ... ok
+test pass::fusion::tests::awhole::test_mul_inlining_distinct_linears ... ok
+test pass::fusion::tests::awhole::test_mul_inlining_duplicate_linear_in_mul ... ok
+test pass::fusion::tests::awhole::test_mul_inlining_into_hi_lo ... ok
+test pass::fusion::tests::awhole::test_multiple_producers_into_one_consumer ... ok
+test pass::fusion::tests::awhole::test_not_pattern_via_xor_with_all_one ... ok
+test pass::fusion::tests::awhole::test_rotr_chain_with_wrap ... ok
+test pass::fusion::tests::awhole::test_rotr_distributes_over_xor_expanded ... ok
+test pass::fusion::tests::awhole::test_rotr_in_xor_overflow ... ok
+test pass::fusion::tests::awhole::test_rotr_overflow_to_zero ... ok
+test pass::fusion::tests::awhole::test_rotr_wrap_around ... ok
+test pass::fusion::tests::awhole::test_shifted_base_into_and ... ok
+test pass::fusion::tests::awhole::test_xor_feeding_xor_via_all_one ... ok
+test pass::fusion::tests::awhole::test_xor_into_and_single_use ... ok
+test pass::fusion::tests::awhole::test_xor_into_assert ... ok
+test pass::fusion::tests::awhole::test_xor_producer_used_twice_inside_one_side ... ok
+test pass::fusion::tests::awhole::test_xor_unused_preserved ... ok
+test pass::fusion::tests::awhole::test_xor_used_on_both_sides ... ok
+test pass::fusion::tests::commit_set::test_a_long_single_term_shift_run_commits_as_often_as_the_width_requires ... ok
+test pass::fusion::tests::commit_set::test_all_or_nothing_across_and_and_mul ... ok
+test pass::fusion::tests::commit_set::test_chained_shifts_commit_before_the_accumulated_distance_leaves_the_width ... ok
+test pass::fusion::tests::commit_set::test_complex_xor_chain ... ok
+test pass::fusion::tests::commit_set::test_deep_xor_tree ... ok
+test pass::fusion::tests::commit_set::test_depth_still_counts_through_exempt_definitions ... ok
+test pass::fusion::tests::commit_set::test_diamond_fanout_inlining ... ok
+test pass::fusion::tests::commit_set::test_exempt_definition_with_a_non_composing_shift_is_still_committed ... ok
+test pass::fusion::tests::commit_set::test_fixed_point_iteration ... ok
+test pass::fusion::tests::commit_set::test_incompatible_shift_sequence ... ok
+test pass::fusion::tests::commit_set::test_linear_def_no_uses ... ok
+test pass::fusion::tests::commit_set::test_mixed_shift_in_xor ... ok
+test pass::fusion::tests::commit_set::test_multiple_non_linear_uses ... ok
+test pass::fusion::tests::commit_set::test_multiple_uses_all_or_nothing ... ok
+test pass::fusion::tests::commit_set::test_no_linear_defs ... ok
+test pass::fusion::tests::commit_set::test_recursive_commit_propagation ... ok
+test pass::fusion::tests::commit_set::test_rotr_composition ... ok
+test pass::fusion::tests::commit_set::test_rotr_distributes_over_multi_xor ... ok
+test pass::fusion::tests::commit_set::test_rotr_distributes_over_xor ... ok
+test pass::fusion::tests::commit_set::test_rotr_large_composition ... ok
+test pass::fusion::tests::commit_set::test_rotr_with_mixed_shift_xor ... ok
+test pass::fusion::tests::commit_set::test_rotr_with_unshifted_xor_terms ... ok
+test pass::fusion::tests::commit_set::test_rotr_wraps_correctly ... ok
+test pass::fusion::tests::commit_set::test_rotr_zero_inlining ... ok
+test pass::fusion::tests::commit_set::test_sar_boundary_63_vs_64 ... ok
+test pass::fusion::tests::commit_set::test_sar_composition ... ok
+test pass::fusion::tests::commit_set::test_sar_incompatible_with_rotr ... ok
+test pass::fusion::tests::commit_set::test_sar_incompatible_with_sll ... ok
+test pass::fusion::tests::commit_set::test_sar_incompatible_with_srl ... ok
+test pass::fusion::tests::commit_set::test_shift_composition_different_types ... ok
+test pass::fusion::tests::commit_set::test_shift_composition_same_type ... ok
+test pass::fusion::tests::commit_set::test_shift_overflow_prevention ... ok
+test pass::fusion::tests::commit_set::test_shifted_wire_in_non_linear_use ... ok
+test pass::fusion::tests::commit_set::test_simple_xor_inlining ... ok
+test pass::fusion::tests::commit_set::test_single_term_chain_past_the_depth_cap_stays_inlined ... ok
+test pass::fusion::tests::commit_set::test_sll_boundary_63_vs_64 ... ok
+test pass::fusion::tests::commit_set::test_srl_boundary_63_vs_64 ... ok
+test pass::fusion::tests::commit_set::test_srl_composition ... ok
+test pass::fusion::tests::commit_set::test_wire_used_in_imul_constraint ... ok
+test pass::fusion::tests::commit_set::test_xor_used_in_and_constraint ... ok
+test pass::fusion::tests::commit_set::test_zero_shift_composition ... ok
+test pass::layout::scratch_alloc::tests::a_slot_is_never_shared_by_two_live_values ... ok
+test pass::layout::scratch_alloc::tests::an_empty_segment_needs_no_slots ... ok
+test pass::layout::scratch_alloc::tests::pooling_collapses_a_chain_to_its_peak ... ok
+test pass::layout::scratch_alloc::tests::simultaneously_live_values_each_take_a_slot ... ok
+test pass::layout::value_vec_alloc::tests::segments_are_stored_unpadded ... ok
+test pass::layout::value_vec_alloc::tests::test_value_vec_alloc_ordering ... ok
+test pass::zero_fold::tests::a_circuit_without_zero_is_untouched ... ok
+test pass::zero_fold::tests::a_deep_zero_cone_reaches_the_sweep_fixpoint ... ok
+test pass::zero_fold::tests::folded_circuit_still_computes_the_sum ... ok
+test pass::zero_fold::tests::the_worklist_reaches_the_sweep_fixpoint ... ok
+test pass::zero_fold::tests::zero_addend_costs_no_carry_chain ... ok
+test lower::operand::tests::every_reachable_sequence_is_one_the_constraint_system_accepts ... ok
+test pass::fusion::tests::awhole::test_a_long_rotate_chain_compiles ... ok
+
+test result: ok. 273 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+     Running tests/compile_fail.rs (../yugen-proof-b2/target/release/deps/compile_fail-c3dcbf9d6bb03fb9)
+
+running 1 test
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling libc v0.2.191
+   Compiling crossbeam-utils v0.8.23
+    Checking rand_core v0.10.1
+   Compiling getrandom v0.4.3
+    Checking cfg-if v1.0.5
+   Compiling crossbeam-epoch v0.9.21
+   Compiling crossbeam-deque v0.8.8
+   Compiling rayon-core v1.13.0
+    Checking either v1.19.0
+    Checking foldhash v0.2.0
+    Checking hashbrown v0.17.1
+    Checking chacha20 v0.10.2
+   Compiling libm v0.2.16
+    Checking once_cell v1.21.4
+   Compiling thiserror v2.0.21
+    Checking arrayvec v0.7.8
+   Compiling wasmtime-internal-core v50.0.2
+    Checking typenum v1.20.1
+   Compiling serde_core v1.0.229
+   Compiling binius-utils v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/utils)
+    Checking hybrid-array v0.4.15
+    Checking array-util v1.0.2
+   Compiling autocfg v1.5.1
+   Compiling rustix v1.1.6
+    Checking bytes v1.12.2
+    Checking bitflags v2.13.2
+   Compiling zmij v1.0.23
+   Compiling num-traits v0.2.19
+    Checking rayon v1.12.0
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+    Checking rand v0.10.4
+    Checking errno v0.3.15
+    Checking tracing-core v0.1.36
+   Compiling seq-macro v0.3.6
+    Checking equivalent v1.0.3
+   Compiling serde v1.0.229
+    Checking pin-project-lite v0.2.17
+    Checking foldhash v0.1.5
+   Compiling serde_json v1.0.154
+    Checking hashbrown v0.15.5
+    Checking indexmap v2.14.2
+    Checking cranelift-bitset v0.137.2
+    Checking memchr v2.8.3
+    Checking itoa v1.0.19
+    Checking fixedbitset v0.5.9
+    Checking fastrand v2.5.0
+    Checking cranelift-entity v0.137.2
+    Checking petgraph v0.8.3
+    Checking binius-compute v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/compute)
+    Checking console v0.16.6
+    Checking itertools v0.15.0
+    Checking rand_xorshift v0.5.0
+    Checking smallvec v1.16.6
+    Checking regex-syntax v0.8.12
+    Checking core_detect v1.0.0
+    Checking rustc-hash v2.1.3
+    Checking similar v2.7.0
+    Checking unarray v0.1.4
+   Compiling thiserror-impl v2.0.21
+   Compiling bytemuck_derive v1.12.1
+   Compiling serde_derive v1.0.229
+    Checking tempfile v3.27.0
+    Checking insta v1.49.0
+    Checking proptest v1.12.0
+    Checking bytemuck v1.25.2
+   Compiling derive_more-impl v2.1.1
+   Compiling tracing-attributes v0.1.31
+    Checking tracing v0.1.44
+    Checking derive_more v2.1.1
+    Checking binius-field v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/field)
+    Checking binius-core v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/core)
+    Checking binius-frontend v0.1.0 (../yugen-proof-b2/vendor/binius64/crates/frontend)
+    Checking binius-frontend-tests v0.0.0 (../yugen-proof-b2/target/tests/trybuild/binius-frontend)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 5.76s
+
+
+test tests/compile-fail/build_twice.rs ... ok
+
+
+test build_consumes_the_builder ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.93s
+
+     Running tests/crc64_chip.rs (../yugen-proof-b2/target/release/deps/crc64_chip-d81bf0dbd9cb980e)
+
+running 1 test
+test chip_accelerated_crc64_matches_the_reference ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/pass_equivalence.rs (../yugen-proof-b2/target/release/deps/pass_equivalence-85f8e6fe8c2678fc)
+
+running 3 tests
+test every_flag_changes_a_generated_circuit ... ok
+test settings_preserve_the_witness ... ok
+test a_corrupted_committed_word_is_rejected ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/test_assertion_paths.rs (../yugen-proof-b2/target/release/deps/test_assertion_paths-9f4927fd2ba1494a)
+
+running 2 tests
+test test_assertion_failure_shows_path ... ok
+test test_multiple_assertion_failures ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_hash-3b7e09fce92f8826)
+
+running 4 tests
+test blake3::tests::test_compression_matches_reference_hash ... ok
+test serialization::tests::test_hash_buffer_updates ... ok
+test sha256::tests::test_compression_is_one_block_from_the_domain_state ... ok
+test sha256::tests::test_compression_matches_known_answer ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_hash_prover-a0c96c4b104ec884)
+
+running 38 tests
+test binary_merkle_tree::tests::test_branch_opens_every_leaf_up_to_the_named_layer ... ok
+test binary_merkle_tree::tests::test_branch_blames_the_depth_when_the_leaf_is_valid ... ok
+test binary_merkle_tree::tests::test_branch_rejects_a_leaf_past_the_last_one ... ok
+test binary_merkle_tree::tests::test_layer_spans_the_root_down_to_the_leaves ... ok
+test binary_merkle_tree::tests::test_new_rejects_a_leaf_count_off_the_power_of_two_grid ... ok
+test binary_merkle_tree::tests::test_new_rejects_a_ragged_final_leaf ... ok
+test binary_merkle_tree::tests::test_new_rejects_an_empty_leaf ... ok
+test binary_merkle_tree::tests::test_new_matches_a_naive_layer_by_layer_fold_across_the_recursion_cutoff ... ok
+test blake3::portable::tests::neon_transpose_matches_portable_proptest ... ok
+test blake3::portable::tests::test_neon_core_matches_portable ... ok
+test blake3::portable::tests::test_neon_transpose_matches_portable ... ok
+test blake3::portable::tests::test_parallel_compression_boundaries ... ok
+test blake3::portable::tests::test_portable_chained_update ... ok
+test blake3::portable::tests::test_portable_lengths_match_reference ... ok
+test blake3::portable::tests::neon_core_matches_portable_proptest ... ok
+test blake3::tests::test_blake3_compression_matches_reference ... ok
+test blake3::tests::test_parallel_blake3_matches_serial ... ok
+test blake3::portable::tests::test_portable_routing_matches_reference ... ok
+test parallel_compression::tests::test_mismatched_input_length - should panic ... ok
+test parallel_compression::tests::test_parallel_compression_adaptor ... ok
+test parallel_digest::tests::test_adapter_matches_serial_sha256 ... ok
+test parallel_digest::tests::test_empty_data ... ok
+test parallel_digest::tests::test_non_empty_data ... ok
+test blake3::tests::test_portable_leaf_hash_matches_scalar_reference ... ok
+test sha256::portable::tests::dispatch_matches_portable_proptest ... ok
+test sha256::portable::tests::neon_core_matches_portable_proptest ... ok
+test sha256::portable::tests::test_dispatch_matches_portable ... ok
+test sha256::portable::tests::test_neon_core_matches_portable ... ok
+test sha256::portable::tests::sha256_multi_matches_sha2_proptest ... ok
+test sha256::portable::tests::test_portable_matches_sha2_at_state_extremes ... ok
+test sha256::portable::tests::test_sha256_multi_matches_sha2_at_padding_boundaries ... ok
+test sha256::portable::tests::test_portable_matches_sha2 ... ok
+test sha256::tests::test_batch_floor_counts_compressions_not_batches ... ok
+test sha256::portable::tests::test_sha256_multi_rejects_unequal_lengths - should panic ... ok
+test sha256::tests::test_const_len_leaves_match_serial ... ok
+test sha256::tests::test_parallel_compression_matches_adaptor ... ok
+test sha256::tests::test_variable_len_leaves_match_serial ... ok
+test blake3::portable::tests::parallel_compression_matches_scalar ... ok
+
+test result: ok. 38 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_iop-4a74fbe758173b28)
+
+running 24 tests
+test basefold::layout::tests::a_lone_oracle_is_its_own_round ... ok
+test basefold::layout::tests::a_non_zk_round_carries_no_pad ... ok
+test basefold::layout::tests::a_tenant_nests_in_another_tenants_slack ... ok
+test basefold::layout::tests::a_zk_round_with_slack_at_the_top_keeps_its_size ... ok
+test basefold::layout::tests::a_zk_round_without_slack_at_the_top_grows_for_its_pad ... ok
+test basefold::layout::tests::full_oracles_lie_end_to_end_and_grow_the_round ... ok
+test basefold::layout::tests::oracles_sharing_a_log_length_are_placed_longest_first ... ok
+test basefold::layout::tests::spartan_shape_fits_one_round_of_its_largest_oracle ... ok
+test basefold::layout::tests::the_pad_lies_above_every_extent ... ok
+test basefold::layout::tests::the_relabeling_puts_coordinate_c_from_the_top_on_coefficient_c ... ok
+test basefold::layout::tests::zk_commit_index_reverses_and_complements_the_bits ... ok
+test channel::oracle_setup::tests::a_challenge_ends_the_open_round ... ok
+test channel::oracle_setup::tests::a_run_with_no_oracles_has_no_rounds ... ok
+test channel::oracle_setup::tests::a_sampled_word_ends_the_open_round_too ... ok
+test channel::oracle_setup::tests::back_to_back_challenges_make_no_empty_round ... ok
+test channel::oracle_setup::tests::dropping_the_boundaries_leaves_the_flat_sequence ... ok
+test channel::oracle_setup::tests::the_final_round_closes_without_a_challenge ... ok
+test channel::size_tracking::tests::a_grind_is_charged_one_nonce_and_a_zero_bit_one_is_charged_nothing ... ok
+test fri::common::tests::report_rate_trade_off ... ignored, prints a table instead of asserting; needs --nocapture to be useful
+test fri::common::tests::pinned_proof_size_by_rate ... ok
+test fri::common::tests::test_calculate_n_test_queries ... ok
+test fri::common::tests::optimizer_estimate_matches_exact_proof_size ... ok
+test fri::common::tests::test_min_proof_size_arities ... ok
+test fri::common::tests::test_optimal_for_batch_three_oracles ... ok
+
+test result: ok. 23 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_iop_prover-ec6a24e502c9dfa4)
+
+running 61 tests
+test basefold::channel::tests::any_q_opened_symbols_of_a_zk_round_are_independent_on_its_pad ... ok
+test basefold::channel::tests::every_symbol_of_a_zk_round_depends_on_the_prover_coins ... ok
+test basefold::channel::tests::batch_narrower_than_a_packed_element_proves ... ok
+test basefold::channel::tests::test_basefold_channel_invalid_proof ... ok
+test basefold::channel::tests::test_basefold_channel_mixed_invalid_proof ... ok
+test basefold::channel::tests::test_basefold_channel_mixed_relation_counts_invalid ... ok
+test basefold::channel::tests::test_basefold_channel_mixed_relation_counts ... ok
+test basefold::channel::tests::test_basefold_channel_mixed_zk_non_zk ... ok
+test basefold::channel::tests::test_basefold_channel_relation_spanning_two_oracles ... ok
+test basefold::channel::tests::test_basefold_channel_relation_spanning_two_oracles_invalid ... ok
+test basefold::channel::tests::test_basefold_channel_relation_spanning_zk_and_non_zk ... ok
+test basefold::channel::tests::test_basefold_channel_relation_spanning_zk_and_non_zk_invalid ... ok
+test basefold::channel::tests::test_basefold_channel_round_oracle_before_a_larger_round_mate ... ok
+test basefold::channel::tests::test_basefold_channel_single_oracle ... ok
+test basefold::channel::tests::test_basefold_channel_tampered_z_round_is_rejected ... ok
+test basefold::channel::tests::test_basefold_channel_tampered_s_prime_is_rejected ... ok
+test basefold::channel::tests::test_basefold_channel_tenants_nest_in_slack ... ok
+test basefold::channel::tests::test_basefold_channel_three_oracles_non_power_of_two ... ok
+test basefold::channel::tests::test_basefold_channel_two_relations_one_oracle ... ok
+test basefold::channel::tests::test_basefold_channel_two_oracles ... ok
+test basefold::channel::tests::test_basefold_channel_two_relations_one_oracle_invalid ... ok
+test basefold::channel::tests::test_basefold_channel_zero_zk ... ok
+test basefold::channel::tests::test_basefold_channel_untampered_mixed_is_accepted ... ok
+test fri::encode::tests::test_encode_masked ... ok
+test basefold::channel::tests::zk_commit_order_matches_the_index_map_and_the_point_map ... ok
+test fri::tests::test_commit_prove_verify_batched_mixed_skip ... ok
+test fri::tests::test_commit_prove_verify_batched_multi_oracle ... ok
+test fri::tests::test_commit_prove_verify_lifted_multi_oracle ... ok
+test fri::tests::test_commit_prove_verify_success_128b_full ... ok
+test fri::tests::test_commit_prove_verify_success_128b_higher_arity ... ok
+test fri::tests::test_commit_prove_verify_success_128b_interleaved ... ok
+test fri::tests::test_commit_prove_verify_success_128b_interleaved_packed ... ok
+test fri::tests::test_commit_prove_verify_success_without_folding ... ok
+test fri::tests::test_proof_size_higher_arity ... ok
+test fri::tests::test_proof_size_interleaved ... ok
+test fri::tests::test_proof_size_no_folding ... ok
+test logup_star::tests::test_basefold_round_trip ... ok
+test logup_star::tests::test_basefold_transparent_rejects_wrong_eval_claim ... ok
+test logup_star::tests::test_basefold_transparent_round_trip ... ok
+test logup_star::tests::test_multi_looker_committed_round_trip ... ok
+test logup_star::tests::test_multi_table_committed_round_trip ... ok
+test fri::fold::tests::test_fri_compatible_ntt_domains ... ok
+test logup_star::tests::test_prove_verify_single_table_variable ... ok
+test logup_star::tests::test_prove_verify_round_trip ... ok
+test logup_star::tests::test_verifier_rejects_wrong_eval_claim ... ok
+test merkle_channel::tests::a_commitment_rebuilt_after_it_was_sent_opens_like_the_original ... ok
+test merkle_channel::tests::a_grind_checked_at_the_wrong_difficulty_is_rejected ... ok
+test merkle_channel::tests::a_grind_round_trips_and_zero_bits_is_not_a_grind ... ok
+test merkle_channel::tests::test_merkle_channel_borrowed_transcript ... ok
+test merkle_channel::tests::test_merkle_channel_rejects_openings_at_wrong_index ... ok
+test merkle_channel::tests::test_merkle_channel_rejects_wrong_root ... ok
+test merkle_channel::tests::test_merkle_channel_roundtrip ... ok
+test merkle_tree::tests::a_pooled_prover_commits_the_same_tree_as_the_global_one ... ok
+test merkle_tree::tests::test_binary_merkle_vcs_batch_size ... ok
+test merkle_tree::tests::test_binary_merkle_vcs_commit_layer_prove_open_correctly ... ok
+test merkle_tree::tests::test_binary_merkle_vcs_commit_prove_open_correctly ... ok
+test merkle_tree::tests::test_binary_merkle_vcs_verify_vector ... ok
+test basefold::channel::tests::round_trip_proptest ... ok
+test merkle_tree::tests::test_commit_field_buffer_matches_commit ... ok
+test merkle_tree::tests::test_commit_field_buffer_rejects_oversized_leaf - should panic ... ok
+test logup_star::tests::test_prove_verify_transparent_round_trip ... ok
+
+test result: ok. 61 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/merkle_pool_allocations.rs (../yugen-proof-b2/target/release/deps/merkle_pool_allocations-7fe50d0985e7a38e)
+
+running 2 tests
+test a_pooled_encode_stops_allocating_the_codeword_globally ... ok
+test a_pooled_prover_stops_allocating_tree_nodes_globally ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_ip-cd467f2fb95951b0)
+
+running 17 tests
+test logup_star::pushforward::tests::test_denominator_eval_matches_explicit_multilinear ... ok
+test logup_star::verify::tests::test_table_without_lookers_panics - should panic ... ok
+test mlecheck::tests::test_recover ... ok
+test logup_star::verify::tests::test_empty_table_panics - should panic ... ok
+test sumcheck::common::tests::addition_is_pointwise_across_ragged_lengths ... ok
+test sumcheck::common::tests::batch_commutes_with_evaluation ... ok
+test sumcheck::common::tests::batching_nothing_gives_the_zero_polynomial ... ok
+test sumcheck::common::tests::empty_round_coeffs_is_the_zero_polynomial ... ok
+test sumcheck::common::tests::lerp_over_endpoints_is_the_line_through_the_endpoints ... ok
+test sumcheck::common::tests::mul_by_eq_multiplies_pointwise ... ok
+test sumcheck::common::tests::recover_round_trips_with_the_claimed_sum ... ok
+test sumcheck::common::tests::recovered_polynomial_satisfies_the_sumcheck_identity ... ok
+test sumcheck::common::tests::scaling_multiplies_every_evaluation ... ok
+test sumcheck::common::tests::sum_of_round_coeffs_adds_the_polynomials ... ok
+test sumcheck::common::tests::sum_over_endpoints_equals_evaluation_at_zero_and_one ... ok
+test sumcheck::infinity::tests::recover_infinity_round_trips ... ok
+test sumcheck::infinity::tests::to_mle_point_matches_the_monomial_evaluation ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_ip_prover-b158e91908e74a70)
+
+running 117 tests
+test claim_fold::tests::a_single_claim_folds_to_a_claim_about_the_same_tensor ... ok
+test claim_fold::tests::folding_true_claims_yields_a_true_claim ... ok
+test claim_fold::tests::one_false_claim_makes_the_folded_claim_false ... ok
+test fracaddcheck::circuit::tests::test_frac_add_check_full_prove_verify ... ok
+test fracaddcheck::circuit::tests::test_frac_add_check_prove_verify ... ok
+test fracaddcheck::driver::tests::test_unequal_depths_all_minimal ... ok
+test fracaddcheck::driver::tests::test_unequal_depths_equal_depths ... ok
+test fracaddcheck::driver::tests::test_unequal_depths_maximal_padding ... ok
+test fracaddcheck::circuit::tests::frac_add_check_layers_fold_the_witness ... ok
+test fracaddcheck::driver::tests::test_unequal_depths_mixed ... ok
+test fracaddcheck::driver::tests::test_unequal_depths_single_prover ... ok
+test fracaddcheck::driver::tests::test_unequal_depths_zero_depth_tree ... ok
+test fracaddcheck::driver::tests::test_unequal_depths_power_of_two_provers ... ok
+test fracaddcheck::fraction::tests::map_and_as_ref_reach_both_halves ... ok
+test fracaddcheck::fraction::tests::tuple_conversion_round_trips ... ok
+test fracaddcheck::fraction::tests::zero_fraction_is_the_additive_identity ... ok
+test fracaddcheck::zero_pad_mle::tests::constant_fraction_matches_padded_reference ... ok
+test fracaddcheck::padding::tests::unpad_leaf_claim_inverts_pad_leaf_fraction ... ok
+test fracaddcheck::zero_pad_mle::tests::matches_padded_reference ... ok
+test libra::tests::infinity_round_polynomials_run_the_sumcheck ... ok
+test libra::tests::libra_eval_over_the_infinity_cube_reads_monomial_coefficients ... ok
+test libra::tests::test_libra_eval_inner_product_equals_mask_eval ... ok
+test libra::tests::test_libra_eval_sumcheck ... ok
+test logup_star::prove::tests::test_multi_looker_round_trip ... ok
+test logup_star::prove::tests::test_lookers_of_unequal_length ... ok
+test logup_star::prove::tests::test_out_of_range_index_panics - should panic ... ok
+test logup_star::prove::tests::test_multi_table_round_trip ... ok
+test logup_star::prove::tests::test_prove_verify_single_looker_row ... ok
+test logup_star::prove::tests::test_prove_verify_single_table_variable ... ok
+test logup_star::prove::tests::test_prove_verify_round_trip ... ok
+test logup_star::prove::tests::test_rejects_index_length_mismatch - should panic ... ok
+test logup_star::prove::tests::test_table_without_lookers_panics - should panic ... ok
+test logup_star::prove::tests::test_prove_verify_transparent_round_trip ... ok
+test logup_star::prove::tests::test_tables_are_independent ... ok
+test logup_star::prove::tests::test_transparent_reduction_leaves_the_product_claim_unchecked ... ok
+test logup_star::prove::tests::test_verifier_rejects_lookup_against_the_wrong_table ... ok
+test logup_star::prove::tests::test_verifier_rejects_wrong_eval_claim ... ok
+test logup_star::prove::tests::test_zero_variable_table_panics - should panic ... ok
+test logup_star::prove::tests::test_transparent_multi_table_round_trip ... ok
+test logup_star::witness::tests::combined_pushforward_of_no_lookers_is_zero ... ok
+test logup_star::witness::tests::combined_pushforward_matches_reference ... ok
+test logup_star::witness::tests::combined_pushforward_small_cases ... ok
+test logup_star::witness::tests::looker_denominator_small_cases ... ok
+test logup_star::witness::tests::pushforward_matches_reference ... ok
+test logup_star::witness::tests::looker_denominator_matches_reference ... ok
+test logup_star::witness::tests::table_denominator_matches_reference ... ok
+test logup_star::witness::tests::table_denominator_small_cases ... ok
+test prodcheck::one_pad_mle::tests::matches_padded_reference_with_constant_one_child ... ok
+test prodcheck::one_pad_mle::tests::matches_padded_reference ... ok
+test prodcheck::tests::layers_match_the_reference_word_for_word ... ok
+test prodcheck::tests::test_batch_prove_non_power_of_two_provers ... ok
+test prodcheck::tests::test_batch_prove_power_of_two_provers ... ok
+test prodcheck::tests::test_batch_prove_single_layer ... ok
+test prodcheck::tests::test_batch_prove_single_prover ... ok
+test prodcheck::tests::test_prodcheck_full_prove_verify ... ok
+test prodcheck::tests::test_batch_prove_with_content ... ok
+test prodcheck::tests::test_prodcheck_layer_computation ... ok
+test prodcheck::tests::test_unequal_depths_all_minimal ... ok
+test prodcheck::tests::test_prodcheck_prove_verify ... ok
+test prodcheck::tests::test_unequal_depths_matches_batch_prove_at_equal_depths ... ok
+test prodcheck::tests::test_unequal_depths_maximal_padding ... ok
+test prodcheck::tests::test_unequal_depths_mixed ... ok
+test prodcheck::tests::test_unequal_depths_power_of_two_provers ... ok
+test prodcheck::tests::test_unequal_depths_single_prover ... ok
+test sumcheck::bivariate_product_evaluator::tests::test_bivariate_product_sumcheck ... ok
+test sumcheck::batch::tests::test_batch_prove_verify_mlecheck ... ok
+test sumcheck::eq_tracker::tests::chunk_and_suffix_factor_the_expansion ... ok
+test sumcheck::eq_tracker::tests::fold_contracts_to_the_unbound_prefix ... ok
+test sumcheck::bivariate_product_mle::tests::test_bivariate_product_mlecheck ... ok
+test sumcheck::eq_tracker::tests::truncate_matches_fold_except_in_the_values ... ok
+test sumcheck::factored_multilinear::tests::a_factor_with_no_variables_folds_into_the_product ... ok
+test sumcheck::factored_multilinear::tests::factors_may_live_in_an_arena_rather_than_the_heap ... ok
+test sumcheck::factored_multilinear::tests::folding_consumes_the_factors_from_the_highest_variable_down ... ok
+test sumcheck::frac_add_mle::tests::test_frac_add_sumcheck ... ok
+test sumcheck::infinity::tests::batch_round_trip_over_mixed_sizes ... ok
+test sumcheck::infinity::tests::tampered_round_polynomial_is_rejected ... ok
+test sumcheck::mle_store::tests::column_matches_column_slices ... ok
+test sumcheck::mle_store::tests::map_reduce_pairs_on_highest_variable ... ok
+test sumcheck::factored_multilinear::tests::folding_tracks_the_materialized_product ... ok
+test sumcheck::multilinear_eval::tests::test_conformance_with_quadratic_mlecheck ... ok
+test sumcheck::multilinear_eval::tests::test_prove_verify_roundtrip ... ok
+test sumcheck::padded::tests::test_batch_padded_with_longer_lower_degree_prover ... ok
+test sumcheck::padded::tests::test_no_padding_passthrough ... ok
+test sumcheck::padded::tests::test_prove_verify_roundtrip ... ok
+test sumcheck::mle_store::tests::map_reduce_with_fold_matches_fold_then_map_reduce ... ok
+test sumcheck::padded::tests::test_round_polynomials_closed_form ... ok
+test sumcheck::padded::tests::test_round_polynomials_preserve_the_claim ... ok
+test sumcheck::quadratic_mle_evaluator::tests::test_4_variate_composition_mlecheck ... ok
+test sumcheck::quadratic_mle_evaluator::tests::test_bivariate_product_mlecheck ... ok
+test sumcheck::quadratic_mle_evaluator::tests::test_identity_mlecheck ... ok
+test sumcheck::quadratic_mle_evaluator::tests::test_linear_mlecheck ... ok
+test sumcheck::round_evals::tests::add_to_accumulates_into_the_run_alone ... ok
+test sumcheck::quadratic_mle_evaluator::tests::test_mul_gate_mlecheck ... ok
+test sumcheck::round_evals::tests::add_to_rejects_a_run_of_the_wrong_length - should panic ... ok
+test sumcheck::round_evals::tests::from_slots_reads_the_run_in_order ... ok
+test sumcheck::round_evals::tests::from_slots_rejects_a_run_of_the_wrong_length - should panic ... ok
+test sumcheck::round_evals::tests::interpolate_2_satisfies_the_sumcheck_identity ... ok
+test sumcheck::round_evals::tests::interpolate_eq_1_satisfies_the_mlecheck_identity ... ok
+test sumcheck::round_evals::tests::interpolate_eq_2_satisfies_the_mlecheck_identity ... ok
+test sumcheck::round_evals::tests::reduce_is_additive_over_the_wide_accumulator ... ok
+test sumcheck::round_evals::tests::sum_scalars_sums_the_live_lanes ... ok
+test sumcheck::round_evaluator::tests::test_shared_final_layer_prove_verify ... ok
+test sumcheck::sparse_dense_product::tests::a_factored_weight_proves_the_same_sum_as_the_table_it_stands_for ... ok
+test sumcheck::sparse_dense_product::tests::an_arena_backed_weight_proves_the_same_claim_as_a_heap_backed_one ... ok
+test sumcheck::sparse_dense_product::tests::one_column_matches_the_single_column_prover ... ok
+test sumcheck::sparse_dense_product::tests::prove_verify_matches_the_materialized_multilinears ... ok
+test sumcheck::sparse_dense_product::tests::test_sparse_dense_product_sumcheck_repeated_indices ... ok
+test sumcheck::sparse_dense_product::tests::the_sparse_column_is_stored_once_however_many_dense_columns_ride_it ... ok
+test sumcheck::zk_mlecheck::tests::test_cubic_mask ... ok
+test sumcheck::zk_mlecheck::tests::test_linear_mask ... ok
+test sumcheck::zk_mlecheck::tests::test_prove ... ok
+test sumcheck::zk_mlecheck::tests::test_prove_mask_above_main_degree ... ok
+test sumcheck::zk_mlecheck::tests::test_prove_mask_below_main_degree - should panic ... ok
+test sumcheck::zk_mlecheck::tests::test_quadratic_mask ... ok
+test sumcheck::zk_mlecheck::tests::test_single_variable ... ok
+test fracaddcheck::driver::tests::unequal_depths_round_trip ... ok
+test sumcheck::round_evaluator::tests::test_shared_frac_add_prove_verify ... ok
+
+test result: ok. 117 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_m4_prover-f33482ccfbb630e0)
+
+running 41 tests
+test composite::tests::a_chip_instance_that_breaks_its_constraints_is_rejected ... ok
+test composite::tests::a_composite_proof_does_not_bind_the_message_a_statement_names ... ok
+test composite::tests::a_composite_proof_does_not_bind_the_digest_a_statement_claims ... ok
+test composite::tests::the_prover_mirrors_the_verifier_sub_system_for_sub_system ... ok
+test prove::tests::protocol_rejects_violated_zero_constraint ... ok
+test composite::tests::a_proof_is_rejected_against_another_statement ... ok
+test composite::tests::a_composite_proof_verifies ... ok
+test prove::tests::protocol_round_trips_with_binmul ... ok
+test prove::tests::protocol_round_trips_with_inout_wires ... ok
+test prove::tests::protocol_round_trips ... ok
+test prove::tests::protocol_round_trips_with_and_intmul_binmul_and_wide_packing ... ok
+test prove::tests::protocol_round_trips_with_mixed_constraints_and_wide_packing ... ok
+test prove::tests::protocol_round_trips_with_mul ... ok
+test prove::tests::protocol_round_trips_with_non_power_of_two_constants ... ok
+test prove::tests::protocol_round_trips_with_non_power_of_two_constraint_counts ... ok
+test prove::tests::protocol_round_trips_with_zero_constraints ... ok
+test prove::tests::tampered_mul_opening_is_rejected ... ok
+test prove::tests::tampered_opening_is_rejected ... ok
+test shift::tests::prove_and_verify_round_trip ... ok
+test test_utils::tests::circuit_matches_reference ... ok
+test value_table::tests::pack_lays_out_hidden_words_wire_major ... ok
+test shift::tests::phase_1_g_h_inner_product_matches_batched_evals ... ok
+test witness::instance_fold::tests::fold_bits_matches_the_scalar_contraction ... ok
+test value_table::tests::populate_batch_of_random_instances ... ok
+test witness::instance_fold::tests::fold_bits_rejects_a_tensor_that_is_not_one_weight_per_bit - should panic ... ok
+test witness::instance_fold::tests::fold_instances_commutes_with_evaluation ... ok
+test witness::operand_columns::tests::binmul_operand_columns_match_the_single_instance_reference ... ok
+test witness::operand_columns::tests::build_gives_an_empty_constraint_set_one_zero_stripe ... ok
+test witness::operand_columns::tests::build_matches_reference_with_shifted_operands ... ok
+test witness::operand_columns::tests::build_spans_multiple_instance_stripes ... ok
+test witness::operand_columns::tests::build_stops_at_the_last_constraint_for_a_non_power_of_two_count ... ok
+test witness::operand_columns::tests::columns_are_constraint_major_with_the_expected_shape ... ok
+test witness::operand_columns::tests::intmul_operand_columns_match_the_single_instance_reference ... ok
+test witness::operand_columns::tests::batch_rows_match_single_instance_reference ... ok
+test witness::operand_columns::tests::shifted_operands_match_the_reference_for_every_variant ... ok
+test witness::operand_columns::tests::single_instance_batch_matches_the_reference ... ok
+test witness::operand_columns::tests::small_batch_round_trips_with_only_pinned_challenges ... ok
+test witness::operand_columns::tests::tampered_proof_is_rejected ... ok
+test witness::operand_columns::tests::unpadded_columns_are_padded_ones_without_the_zero_tail ... ok
+test prove::tests::two_proofs_from_one_prover_are_byte_identical ... ok
+test witness::operand_columns::tests::reduction_round_trips_and_claims_match_columns ... ok
+
+test result: ok. 41 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/prove_hash_based_sig.rs (../yugen-proof-b2/target/release/deps/prove_hash_based_sig-bd93e6a3ff07c663)
+
+running 1 test
+test prove_hash_based_sig ... ignored, proving run for its timing tree; use --ignored --release
+
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/prove_hash_primitives.rs (../yugen-proof-b2/target/release/deps/prove_hash_primitives-db4cd60b31bc4d8e)
+
+running 9 tests
+test prove_blake3_compression ... ignored, proving run for its timing tree; use --ignored --release
+test prove_blake3_compression_3x ... ignored, proving run for its timing tree; use --ignored --release
+test prove_integer_multiplication ... ignored, proving run for its timing tree; use --ignored --release
+test prove_keccak_permutation ... ignored, proving run for its timing tree; use --ignored --release
+test prove_keccak_permutation_3x ... ignored, proving run for its timing tree; use --ignored --release
+test prove_secp256k1_add_incomplete ... ignored, proving run for its timing tree; use --ignored --release
+test prove_sha256_compression ... ignored, proving run for its timing tree; use --ignored --release
+test prove_sha256_compression_3x ... ignored, proving run for its timing tree; use --ignored --release
+test prove_integer_multiplication_single_instance ... ok
+
+test result: ok. 1 passed; 0 failed; 8 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_m4_verifier-daeda00b49c1a985)
+
+running 6 tests
+test commit::tests::non_power_of_two_hidden_count_rounds_up ... ok
+test commit::tests::power_of_two_hidden_count_needs_no_padding ... ok
+test commit::tests::tiny_hidden_count_floors_at_words_per_element ... ok
+test composite::tests::setup_rejects_an_invalid_system ... ok
+test composite::tests::setup_covers_every_sub_system ... ok
+test composite::tests::the_code_holds_every_sub_system ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_math-1525f161df1bec83)
+
+running 197 tests
+test batch_invert::tests::test_batch_inversion_packed ... ok
+test batch_invert::tests::test_batch_inversion_reuse ... ok
+test binary_subspace::tests::test_binary_subspace_range_error - should panic ... ok
+test binary_subspace::tests::test_default_binary_subspace ... ok
+test binary_subspace::tests::test_default_binary_subspace_iterates_elements ... ok
+test binary_subspace::tests::test_get_on_a_subspace_wider_than_a_usize ... ok
+test binary_subspace::tests::test_isomorphic_conversion ... ok
+test batch_invert::tests::test_batch_inversion_nonzero ... ok
+test binary_subspace::tests::test_iterate_subspace ... ok
+test binary_subspace::tests::test_iterator_clone ... ok
+test binary_subspace::tests::test_iterator_empty_subspace ... ok
+test binary_subspace::tests::test_iterator_exact_size ... ok
+test binary_subspace::tests::test_iterator_full_iteration ... ok
+test binary_subspace::tests::test_iterator_matches_get ... ok
+test binary_subspace::tests::test_iterator_nth ... ok
+test binary_subspace::tests::test_iterator_nth_skips_efficiently ... ok
+test binary_subspace::tests::test_iterator_partial_then_nth ... ok
+test binary_subspace::tests::test_iterator_size_hint ... ok
+test binary_subspace::tests::test_reduce_dim_invalid - should panic ... ok
+test binary_subspace::tests::test_reduce_dim_valid ... ok
+test batch_invert::tests::test_batch_inversion ... ok
+test binary_subspace::tests::test_with_dim_invalid - should panic ... ok
+test binary_subspace::tests::test_with_dim_valid ... ok
+test bit_reverse::tests::test_bit_reverse_groups_matches_reference ... ok
+test bit_reverse::tests::test_bit_reverse_indices_is_the_single_element_group_case ... ok
+test bit_reverse::tests::test_bit_reverse_packed_equivalence::case_1_single_element ... ok
+test bit_reverse::tests::test_bit_reverse_packed_equivalence::case_2_one_bit_is_identity ... ok
+test bit_reverse::tests::test_bit_reverse_packed_equivalence::case_3_naive_fallback_of_wide_packings ... ok
+test bit_reverse::tests::test_bit_reverse_packed_equivalence::case_4_tile_clamped_by_length ... ok
+test bit_reverse::tests::test_bit_reverse_packed_equivalence::case_5_odd_length_clamped_tile ... ok
+test bit_reverse::tests::test_bit_reverse_packed_equivalence::case_6_one_middle_index ... ok
+test bit_reverse::tests::test_bit_reverse_packed_equivalence::case_7_odd_length_full_tile ... ok
+test bit_reverse::tests::test_bit_reverse_packed_equivalence::case_8_several_middle_indices ... ok
+test bit_reverse::tests::test_bit_reverse_packed_equivalence::case_9_odd_length_several_middle_indices ... ok
+test bit_reverse::tests::test_transpose_tile_matches_scalar_transpose ... ok
+test field_buffer::chunks::tests::chunk ... ok
+test field_buffer::chunks::tests::chunk_invalid_index - should panic ... ok
+test field_buffer::chunks::tests::chunk_invalid_size - should panic ... ok
+test field_buffer::chunks::tests::chunk_mut ... ok
+test field_buffer::chunks::tests::chunk_mut_invalid_index - should panic ... ok
+test field_buffer::chunks::tests::chunk_mut_invalid_size - should panic ... ok
+test field_buffer::chunks::tests::chunk_mut_merges_like_direct_writes ... ok
+test field_buffer::chunks::tests::chunks ... ok
+test field_buffer::chunks::tests::chunks_below_packing_width ... ok
+test field_buffer::chunks::tests::chunks_invalid_size_too_large - should panic ... ok
+test field_buffer::chunks::tests::chunks_mut ... ok
+test field_buffer::chunks::tests::chunks_mut_invalid_size - should panic ... ok
+test field_buffer::chunks::tests::par_chunk_scalars_ignores_dead_lanes ... ok
+test bit_reverse::tests::prop_bit_reverse_packed_is_an_involution ... ok
+test field_buffer::chunks::tests::par_chunks ... ok
+test field_buffer::chunks::tests::par_chunks_invalid_size - should panic ... ok
+test field_buffer::chunks::tests::par_chunk_scalars_partitions_the_buffer ... ok
+test field_buffer::tests::a_copy_reproduces_every_word_on_both_sides_of_the_task_floor ... ok
+test field_buffer::tests::alloc_constructors_global ... ok
+test field_buffer::tests::alloc_constructors_pooled ... ok
+test field_buffer::chunks::tests::serial_and_parallel_chunks_agree ... ok
+test field_buffer::tests::borrowed_views ... ok
+test field_buffer::tests::from_iter_below_packing_width ... ok
+test field_buffer::tests::from_iter_empty - should panic ... ok
+test field_buffer::tests::from_iter_non_power_of_two - should panic ... ok
+test field_buffer::tests::from_values_above_packing_width ... ok
+test field_buffer::tests::from_iter_matches_from_values ... ok
+test field_buffer::tests::from_values_below_packing_width ... ok
+test field_buffer::tests::from_values_empty - should panic ... ok
+test field_buffer::tests::from_values_non_power_of_two - should panic ... ok
+test field_buffer::tests::from_view_with_capacity_rejects_a_capacity_below_the_source - should panic ... ok
+test field_buffer::tests::get_out_of_bounds - should panic ... ok
+test field_buffer::tests::get_set ... ok
+test field_buffer::tests::iter_packed_covers_the_live_words ... ok
+test field_buffer::tests::iter_packed_mut_writes_the_live_words ... ok
+test field_buffer::tests::iter_scalars ... ok
+test field_buffer::tests::new_above_packing_width ... ok
+test field_buffer::tests::new_below_packing_width ... ok
+test field_buffer::tests::new_wrong_packed_length - should panic ... ok
+test field_buffer::tests::repeat_extend_rejects_a_store_without_room - should panic ... ok
+test field_buffer::tests::repeat_extend_rejects_shrinking - should panic ... ok
+test field_buffer::tests::repeat_extend_repeats_the_live_scalars ... ok
+test field_buffer::tests::set_out_of_bounds - should panic ... ok
+test field_buffer::tests::split_half ... ok
+test field_buffer::tests::split_half_mut_no_closure ... ok
+test field_buffer::tests::split_half_mut_size_one - should panic ... ok
+test field_buffer::tests::split_half_size_one - should panic ... ok
+test field_buffer::tests::truncate_slice_backing ... ok
+test field_buffer::tests::truncate_vec_backing ... ok
+test field_buffer::tests::repeat_words_tiles_the_head_at_every_run_width ... ok
+test field_buffer::tests::unequal_length_buffers_are_never_equal ... ok
+test field_buffer::tests::zeros ... ok
+test inner_product::tests::test_inner_product_matches_subfield_at_the_full_field ... ok
+test inner_product::tests::test_inner_product_over_packed_is_lane_wise ... ok
+test inner_product::tests::test_inner_product_packed_below_the_packing_width ... ok
+test inner_product::tests::test_inner_product_packed_matches_naive ... ok
+test line::tests::extrapolate_line_matches_the_closed_form ... ok
+test line::tests::extrapolate_line_reads_the_endpoints_at_zero_and_one ... ok
+test multilinear::eq::tests::a_caller_reserved_store_matches_the_allocating_form ... ok
+test multilinear::eq::tests::a_scale_of_one_is_the_identity ... ok
+test multilinear::eq::tests::a_scale_of_zero_gives_all_zeros ... ok
+test multilinear::eq::tests::appending_in_batches_matches_one_full_expansion ... ok
+test multilinear::eq::tests::appending_onto_a_one_value_store_builds_from_scratch ... ok
+test multilinear::eq::tests::eq_ind_zero_is_the_product_of_complements ... ok
+test multilinear::eq::tests::every_storage_form_holds_the_same_values ... ok
+test inner_product::tests::the_two_buffer_inner_products_agree_with_the_scalar_reference ... ok
+test multilinear::eq::tests::expansion_holds_the_indicator_at_every_vertex ... ok
+test multilinear::eq::tests::expansion_of_one_coordinate_is_the_basis ... ok
+test multilinear::eq::tests::expansion_of_the_empty_point ... ok
+test multilinear::eq::tests::expansion_of_three_coordinates_fills_one_packed_word ... ok
+test multilinear::eq::tests::expansion_of_two_coordinates ... ok
+test multilinear::eq::tests::repeated_truncation_matches_expansion_of_the_prefix ... ok
+test multilinear::eq::tests::prepending_via_bit_reverse_matches_one_full_expansion ... ok
+test multilinear::eq::tests::the_scale_applies_to_every_storage_form_alike ... ok
+test multilinear::eq_prefix::tests::scalar_eval_endpoints ... ok
+test multilinear::eq_prefix::tests::scalar_eval_matches_naive_sum ... ok
+test multilinear::eq_prefix::tests::tensor_algebra_eval_matches_naive_sum ... ok
+test multilinear::eq_prefix::tests::partial_eval_inner_product_matches_scalar_eval ... ok
+test multilinear::eq_prefix::tests::tensor_algebra_eval_with_subfield_horizontal_matches_scalar ... ok
+test multilinear::evaluate::tests::evaluate_is_linear_in_every_coordinate ... ok
+test multilinear::evaluate::tests::evaluating_a_borrowed_view_matches_evaluating_its_owner ... ok
+test bit_reverse::tests::prop_bit_reverse_packed_matches_naive ... ok
+test multilinear::evaluate::tests::test_evaluate_inplace_scalars_consistency ... ok
+test multilinear::evaluate::tests::evaluate_at_a_hypercube_vertex_reads_that_coefficient ... ok
+test multilinear::fold::tests::folding_a_slice_backed_buffer_matches_folding_an_owned_one ... ok
+test multilinear::fold::tests::the_two_folds_agree ... ok
+test multilinear::hypercube::tests::contract_var_inverts_expand_var ... ok
+test multilinear::hypercube::tests::eq_one_var_matches_basis_definition ... ok
+test multilinear::hypercube::tests::expand_var_matches_scaled_basis ... ok
+test multilinear::hypercube::tests::extrapolate_line_matches_basis_definition ... ok
+test multilinear::evaluate::tests::the_two_evaluations_agree_with_the_definition ... ok
+test multilinear::hypercube::tests::inf_cube_eq_ind_zero_is_one ... ok
+test multilinear::hypercube::tests::inf_cube_expansion_holds_the_monomial_coefficients_of_the_indicator ... ok
+test multilinear::hypercube::tests::inf_cube_expansion_is_the_evaluation_functional ... ok
+test multilinear::hypercube::tests::inf_cube_expansion_matches_the_tensor_of_bases ... ok
+test multilinear::hypercube::tests::inf_cube_fold_fixes_the_highest_variable ... ok
+test multilinear::hypercube::tests::growth_above_the_split_threshold_matches_the_inline_path ... ok
+test multilinear::hypercube::tests::scaling_commutes_with_the_expansion ... ok
+test multilinear::hypercube::tests::the_split_agrees_with_the_doubling_rounds ... ok
+test multilinear::hypercube::tests::the_two_engines_agree ... ok
+test multilinear::hypercube::tests::truncation_above_the_split_threshold_matches_the_inline_path ... ok
+test multilinear::hypercube::tests::truncation_strips_trailing_variables ... ok
+test multilinear::sparse::tests::boolean_point_reads_the_bit ... ok
+test multilinear::sparse::tests::matches_dense_inner_product::case_1_empty ... ok
+test multilinear::sparse::tests::matches_dense_inner_product::case_2_zero_vars ... ok
+test multilinear::sparse::tests::matches_dense_inner_product::case_3_one_bit ... ok
+test multilinear::sparse::tests::matches_dense_inner_product::case_4_few_bits ... ok
+test multilinear::sparse::tests::matches_dense_inner_product::case_5_some_bits ... ok
+test multilinear::sparse::tests::matches_dense_inner_product::case_6_many_bits ... ok
+test multilinear::sparse::tests::matches_dense_inner_product::case_7_dense ... ok
+test multilinear::sparse::tests::new_rejects_out_of_range_index - should panic ... ok
+test multilinear::sparse::tests::repeated_indices_cancel_in_pairs ... ok
+test multilinear::sparse::tests::wide_point_matches_per_bit_indicator ... ok
+test multilinear::tests::eval_one_hot_matches_the_one_hot_buffer ... ok
+test ntt::domain_context::tests::test_gao_mateer ... ok
+test ntt::domain_context::tests::test_gao_mateer_over_every_field ... ok
+test ntt::domain_context::tests::test_generic ... ok
+test ntt::domain_context::tests::test_iter_layer ... ok
+test ntt::neighbors_last::tests::fused_shared_layers_match_per_layer_at_the_narrowest_plane ... ok
+test multilinear::fold::tests::fold_splits_above_the_task_threshold ... ok
+test multilinear::hypercube::tests::the_split_path_agrees_with_the_scalar_engine ... ok
+test ntt::neighbors_last::tests::multi_thread_transform_matches_the_reference ... ok
+test ntt::neighbors_last::tests::fused_shared_layers_match_per_layer_over_window_widths ... ok
+test ntt::neighbors_last::tests::test_with_middle_bit ... ok
+test ntt::subspace_polys::tests::domain_index_route_matches_arbitrary_point_route ... ok
+test ntt::subspace_polys::tests::evals_at_basis_elements_match_the_domain_context ... ok
+test ntt::subspace_polys::tests::evals_at_domain_index_rejects_an_out_of_range_index - should panic ... ok
+test ntt::subspace_polys::tests::evals_at_is_f2_linear ... ok
+test ntt::subspace_polys::tests::interleaved_lanes_are_independent_codewords ... ok
+test ntt::subspace_polys::tests::new_rejects_a_dependent_basis - should panic ... ok
+test ntt::subspace_polys::tests::tensor_row_matches_ntt_on_random_coefficients ... ok
+test ntt::subspace_polys::tests::tensor_row_matches_ntt_over_every_domain_context ... ok
+test ntt::subspace_polys::tests::tensor_row_matches_reed_solomon_encoding ... ok
+test ntt::subspace_polys::tests::what_k_is_normalized_and_vanishes_below_its_subspace ... ok
+test ntt::subspace_polys::tests::what_k_vanishes_at_zero ... ok
+test ntt::tests_evaluation::test_eval ... ok
+test ntt::tests_reference::test_composition_packings ... ok
+test ntt::neighbors_last::tests::prop_fused_shared_layers_match_per_layer ... ok
+test ntt::tests_reference::test_forward_transform_is_identity::case_1_neighbors_last_reference ... ok
+test ntt::tests_reference::test_forward_transform_is_identity::case_2_neighbors_last_breadth_first ... ok
+test ntt::tests_reference::test_forward_transform_is_identity::case_3_neighbors_last_single_thread ... ok
+test ntt::tests_reference::test_forward_transform_is_identity::case_4_neighbors_last_multi_thread_1_share ... ok
+test ntt::tests_reference::test_forward_transform_is_identity::case_5_neighbors_last_multi_thread_1000_share ... ok
+test reed_solomon::tests::test_encode_batch_above_packing_width ... ok
+test reed_solomon::tests::test_encode_batch_below_packing_width ... ok
+test reed_solomon::tests::test_lift_duplicate_identity ... ok
+test tensor_algebra::tests::test_tensor_product ... ok
+test tensor_algebra::tests::test_try_extract_vertical ... ok
+test test_utils::tests::different_seeds_produce_different_results ... ok
+test ntt::neighbors_last::tests::prop_multi_thread_transform_matches_the_reference ... ok
+test test_utils::tests::same_seed_produces_identical_results ... ok
+test univariate::tests::a_dependent_basis_is_rejected - should panic ... ok
+test univariate::tests::evaluate_univariate_matches_the_sum_over_powers ... ok
+test univariate::tests::extrapolate_matches_the_inner_product_with_the_basis ... ok
+test univariate::tests::extrapolate_matches_direct_evaluation ... ok
+test univariate::tests::lagrange_evals_buffer_holds_what_lagrange_evals_returns ... ok
+test univariate::tests::extrapolate_rejects_a_mismatched_value_count - should panic ... ok
+test univariate::tests::lagrange_evals_is_the_dual_basis_of_the_domain ... ok
+test univariate::tests::the_weight_crosses_fields_once_and_lands_on_the_same_value ... ok
+test univariate::tests::the_weight_recurrence_matches_the_product_over_the_subspace ... ok
+test univariate::tests::lagrange_evals_matches_the_per_point_weights ... ok
+test ntt::tests_reference::test_equivalence_ntts_domain_contexts_packings ... ok
+
+test result: ok. 197 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_prover-6075dabd6707c82b)
+
+running 92 tests
+test bit_matrix::tests::folding_no_groups_leaves_the_sums_at_zero ... ok
+test bit_matrix::tests::scaling_out_multiplies_every_column ... ok
+test bit_matrix::tests::sums_read_out_in_column_order ... ok
+test bit_matrix::tests::fold_matches_the_definition ... ok
+test bit_matrix::tests::weights_past_the_end_read_as_zero ... ok
+test fold_word::word_axis::tests::word_axis_drivers_agree ... ok
+test fold_word::bit_axis::tests::fused_bitand_fold_matches_three_separate_folds ... ok
+test fold_word::word_axis::tests::word_axis_fold_matches_the_definition ... ok
+test fold_word::word_axis::tests::word_axis_fold_reads_a_short_list_as_zero_padded ... ok
+test protocols::binmul::tests::prove_and_verify ... ok
+test protocols::binmul::tests::verify_rejects_tampered_c ... ok
+test protocols::bitand::ntt_lookup::test::test_against_ntt ... ok
+test protocols::binmul::tests::unpadded_columns_prove_identically_to_padded_ones ... ok
+test protocols::bitand::prover::test::test_transcript_prover_verifies ... ok
+test protocols::bitand::sumcheck_round_messages::test::test_first_round_message_matches_next_round_sum_claim ... ok
+test protocols::bitand::sumcheck_round_messages::test::test_first_round_message_with_unpadded_columns ... ok
+test protocols::bitand::prove::tests::unpadded_columns_reduce_identically_to_padded_ones ... ok
+test protocols::intmul::bit_column_mle::tests::test_matches_embedded_columns::case_1_one_var ... ok
+test protocols::intmul::bit_column_mle::tests::test_matches_embedded_columns::case_2_below_one_block ... ok
+test protocols::intmul::bit_column_mle::tests::test_matches_embedded_columns::case_3_exactly_one_block ... ok
+test protocols::intmul::bit_column_mle::tests::test_matches_embedded_columns::case_4_several_blocks ... ok
+test protocols::intmul::selector_mle::tests::test_selector_mlecheck_prove_verify::case_1_padded_single_block ... ok
+test fold_word::bit_axis::tests::bit_axis_fold_matches_the_definition ... ok
+test protocols::intmul::selector_mle::tests::test_selector_mlecheck_prove_verify::case_2_exactly_one_block ... ok
+test protocols::intmul::selector_mle::tests::test_selector_mlecheck_prove_verify::case_3_several_blocks ... ok
+test protocols::intmul::tests::prove_and_verify ... ok
+test protocols::intmul::transpose_bits::tests::transpose_bits_matches_bit_extraction ... ok
+test protocols::intmul::witness::tests::compute_b_leaves_matches_spec ... ok
+test protocols::intmul::witness::tests::power_table_matches_sequential ... ok
+test protocols::intmul::witness::tests::test_forwards ... ok
+test protocols::intmul::witness::tests::test_forwards_larger ... ok
+test protocols::intmul::witness::tests::test_forwards_multiple_random ... ok
+test protocols::rerand::tests::mutated_operand_eval_is_rejected ... ok
+test protocols::rerand::tests::mutated_per_bit_claim_is_rejected ... ok
+test protocols::rerand::tests::prover_and_verifier_agree ... ok
+test protocols::shift::claims::tests::prepare_draws_one_challenge_per_operand_axis_variable ... ok
+test protocols::shift::key_collection::builder::tests::a_key_code_round_trips_through_its_sequence ... ok
+test protocols::shift::key_collection::builder::tests::a_packed_reference_round_trips_its_key_code_and_constraint_index ... ok
+test protocols::shift::key_collection::builder::tests::a_system_with_no_constraints_yields_empty_segments ... ok
+test protocols::shift::key_collection::builder::tests::a_word_can_name_far_more_keys_than_a_real_one ... ok
+test protocols::shift::key_collection::builder::tests::a_word_past_the_reference_budget_is_grouped_on_its_own ... ok
+test protocols::intmul::tests::unpadded_columns_prove_identically_to_padded_ones ... ok
+test protocols::shift::key_collection::builder::tests::non_canonical_identity_spellings_name_distinct_keys ... ok
+test protocols::shift::key_collection::builder::tests::references_under_one_sequence_share_a_key_across_operations ... ok
+test protocols::shift::key_collection::builder::tests::repeated_references_share_one_key ... ok
+test protocols::shift::key_collection::builder::tests::word_chunks_bound_both_words_and_references ... ok
+test protocols::shift::key_collection::collection::tests::dense_shift_encoding_covers_the_sequences_its_segment_uses ... ok
+test protocols::shift::key_collection::collection::tests::dense_shift_encoding_distinguishes_sequences_sharing_an_inner_shift ... ok
+test protocols::shift::key_collection::collection::tests::dense_shift_encoding_survives_serialization ... ok
+test protocols::shift::key_collection::collection::tests::keys_index_their_segments_dense_encoding ... ok
+test protocols::shift::key_collection::dense_shift_encoding::tests::dense_shift_encoding_indexes_every_sequence_it_covers ... ok
+test protocols::shift::key_collection::dense_shift_encoding::tests::dense_shift_encoding_rejects_a_repeated_sequence ... ok
+test protocols::shift::key_collection::dense_shift_encoding::tests::dense_shift_encoding_rejects_an_out_of_range_outer_shift_amount ... ok
+test protocols::shift::key_collection::dense_shift_encoding::tests::dense_shift_encoding_rejects_an_out_of_range_shift_amount ... ok
+test protocols::shift::key_collection::dense_shift_encoding::tests::dense_shift_encoding_rejects_an_unordered_serialization ... ok
+test protocols::shift::key_collection::key::tests::accumulate_matches_grouped_operand_accumulation ... ok
+test protocols::shift::key_collection::key::tests::key_accepts_an_empty_range ... ok
+test protocols::shift::key_collection::key::tests::key_rejects_a_reversed_range ... ok
+test protocols::shift::key_collection::key_segment::tests::key_segment_rejects_a_key_indexing_past_the_shift_encoding ... ok
+test protocols::shift::key_collection::key_segment::tests::key_segment_rejects_a_key_range_past_the_constraint_indices ... ok
+test protocols::shift::key_collection::key_segment::tests::key_segment_rejects_a_reversed_word_range ... ok
+test protocols::shift::key_collection::key_segment::tests::key_segment_rejects_a_word_range_past_the_keys ... ok
+test protocols::shift::key_collection::key_segment::tests::key_segment_round_trips_a_well_formed_segment ... ok
+test protocols::shift::monster::tests::h_op_consistency ... ok
+test protocols::shift::monster::tests::shift_operator_row_matches_its_slice_of_the_table ... ok
+test protocols::shift::monster::tests::shift_operator_table_is_linear_in_the_weights ... ok
+test protocols::shift::monster::tests::shift_operator_table_matches_the_indicator_definition ... ok
+test protocols::shift::monster::tests::the_zero_amount_slice_returns_the_weights_unchanged ... ok
+test protocols::shift::outer::tests::round_messages_match_a_directly_folded_reference ... ok
+test protocols::shift::outer::tests::the_folded_table_stays_the_size_of_one_shift_slot ... ok
+test protocols::shift::phase_1::tests::a_sequence_is_keyed_outer_major ... ok
+test protocols::shift::phase_1::tests::from_segments_concatenates_the_two_encodings ... ok
+test protocols::shift::phase_1::tests::scatter_places_rows_at_their_shift_index ... ok
+test protocols::shift::phase_1::tests::sparse_rounds_match_the_dense_prover ... ok
+test protocols::shift::phase_1::tests::sparse_rounds_match_the_dense_prover_with_an_empty_g ... ok
+test protocols::shift::shift_ind::tests::build_matches_the_verifier_point_evaluation ... ok
+test protocols::shift::shift_ind::tests::claimed_sum_is_the_weighted_indicator_sum ... ok
+test protocols::shift::shift_ind::tests::rotr_matches_reference ... ok
+test protocols::shift::shift_ind::tests::sll_matches_reference ... ok
+test protocols::shift::shift_ind::tests::sra_matches_reference ... ok
+test protocols::shift::shift_ind::tests::srl_matches_reference ... ok
+test prove::tests::build_operation_columns_gives_an_empty_set_one_zero_row ... ok
+test prove::tests::build_operation_columns_stops_at_the_last_constraint ... ok
+test prove::tests::test_pack_witness_unaligned_pair_count_with_remainder ... ok
+test prove::tests::test_pack_witness_various_lengths ... ok
+test ring_switch::test::a_short_oracle_with_surplus_coordinates_ring_switches ... ok
+test ring_switch::test::test_out_of_range_evaluation ... ok
+test ring_switch::test::test_row_fold_composes_into_the_claim ... ok
+test protocols::intmul::switchover::tests::matches_folded_bit_columns ... ok
+test ring_switch::test::test_split_fold_matches_definition ... ok
+test ring_switch::test::test_rs_eq_ind_from_factors ... ok
+test protocols::shift::key_collection::builder::tests::counting_sort_matches_the_one_pass_builder ... ok
+
+test result: ok. 92 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.98s
+
+     Running tests/prove_verify.rs (../yugen-proof-b2/target/release/deps/prove_verify-c7b6d2b2e1e495e0)
+
+running 17 tests
+test test_padded_constraint_lists_produce_an_identical_proof ... ok
+test test_prove_verify_fewer_zero_than_and_constraints ... ok
+test test_prove_verify_non_power_of_two_constraint_counts ... ok
+test test_prove_verify_binmul_seventh_power ... ok
+test test_prove_verify_rejects_violated_zero_constraint ... ok
+test test_prove_verify_sha256_preimage ... ok
+test test_plain_proof_rejects_message ... ok
+test test_prove_verify_zero_constraints ... ok
+test test_prove_verify_public_wider_than_hidden ... ok
+test test_signature_of_knowledge_missing_message_fails ... ok
+test test_prove_verify_zero_imul_constraints ... ok
+test test_signature_of_knowledge_wrong_message_fails ... ok
+test test_signature_of_knowledge_roundtrip ... ok
+test test_zk_prove_verify_serialized ... ok
+test test_zk_prove_verify_aggregate_public_segment_at_power_of_two ... ok
+test test_zk_prove_verify_aggregate_public_segment_over_power_of_two ... ok
+test test_zk_prove_verify_sha256_preimage ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.72s
+
+     Running tests/shift.rs (../yugen-proof-b2/target/release/deps/shift-4fa1df6fea84f38a)
+
+running 1 test
+test test_shift_prove_and_verify ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_recursion-70410e2ea627ff4d)
+
+running 34 tests
+test challenger::tests::matches_native_at_every_sample_bits_width ... ok
+test challenger::tests::an_observed_block_costs_about_one_core ... ok
+test challenger::tests::no_multiplication_constraints_are_emitted ... ok
+test challenger::tests::seed_matches_sha256_of_empty_string ... ok
+test challenger::tests::the_seed_digest_needs_no_compression ... ok
+test challenger::tests::matches_native_on_recorded_script ... ok
+test channel::tests::a_challenge_after_a_bit_sample_matches_the_native_challenger ... ok
+test channel::tests::a_challenge_after_a_grind_matches_the_native_challenger ... ok
+test channel::tests::a_zero_difficulty_grind_records_nothing ... ok
+test channel::tests::a_sampled_index_is_the_native_one_and_fits_its_width ... ok
+test merkle::tests::a_shared_core_barely_beats_two_lone_leaves ... ok
+test merkle::tests::a_shared_core_costs_what_two_lone_nodes_cost ... ok
+test merkle::tests::compress_node_2x_matches_sha256_compression ... ok
+test merkle::tests::compression_iv_is_the_domain_separator ... ok
+test merkle::tests::digest_words_carry_the_message_words ... ok
+test merkle::tests::element_words_split_the_serialization ... ok
+test challenger::tests::matches_native_on_random_scripts ... ok
+test merkle::tests::compress_node_matches_sha256_compression ... ok
+test merkle::tests::verify_layer_accepts_prover_layers ... ok
+test merkle::tests::leaf_digest_matches_hash_serialize ... ok
+test merkle::tests::leaf_digest_2x_matches_hash_serialize ... ok
+test merkle::tests::verify_layer_rejects_a_corrupted_digest ... ok
+test merkle::tests::verify_layer_costs_one_paired_node_per_inner_node ... ok
+test merkle::tests::verify_opening_2x_matches_two_solo_openings ... ok
+test merkle::tests::verify_opening_2x_follows_the_documented_cost_model ... ok
+test merkle::tests::verify_opening_rejects_a_corrupted_leaf_value ... ok
+test merkle::tests::verify_opening_rejects_a_corrupted_sibling ... ok
+test merkle::tests::verify_opening_rejects_a_wrong_index ... ok
+test merkle::tests::verify_vector_accepts_prover_commitments ... ok
+test merkle::tests::verify_opening_follows_the_documented_cost_model ... ok
+test symbolic::elem::tests::square_transpose_matches_native_at_one_and_per_exchange ... ok
+test symbolic::elem::tests::the_inverse_constraints_admit_exactly_the_inverse ... ok
+test merkle::tests::verify_vector_rejects_a_corrupted_value ... ok
+test merkle::tests::verify_opening_accepts_prover_openings ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+
+     Running tests/basefold_opening.rs (../yugen-proof-b2/target/release/deps/basefold_opening-feea2d02681d5ce7)
+
+running 9 tests
+test a_corrupted_round_polynomial_moves_the_query_indices ... ok
+test a_corrupted_commitment_root_is_rejected ... ok
+test a_corrupted_terminal_codeword_is_rejected ... ok
+test a_native_opening_verifies_in_circuit ... ok
+test a_tampered_statement_is_rejected ... ok
+test an_odd_query_count_verifies_in_circuit ... ok
+test one_circuit_verifies_two_different_openings ... ok
+test every_corrupted_byte_across_the_tape_is_rejected ... ok
+test the_cost_surface_over_shapes ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.86s
+
+     Running tests/channel_builds.rs (../yugen-proof-b2/target/release/deps/channel_builds-8b0066accd2f25b2)
+
+running 2 tests
+test folds_constants_without_constraints ... ok
+test records_received_arithmetic_as_constraints ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/claim_fold_in_circuit.rs (../yugen-proof-b2/target/release/deps/claim_fold_in_circuit-120ffc528d38d2d8)
+
+running 1 test
+test the_fold_verifier_records_constraints_rather_than_checking_values ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/fri_profile.rs (../yugen-proof-b2/target/release/deps/fri_profile-007ad7714bb7413f)
+
+running 2 tests
+test the_cost_surface_at_node_scale ... ignored, four proofs at 2^13 and 2^15 index bits, about forty seconds
+test the_cost_surface_over_inner_rates ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 8.63s
+
+     Running tests/recursion_end_to_end.rs (../yugen-proof-b2/target/release/deps/recursion_end_to_end-69d5bdf6311f7358)
+
+running 13 tests
+test a_deferred_claim_that_disagrees_with_the_circuit_is_rejected ... ok
+test a_malformed_proof_is_rejected_rather_than_crashing ... ok
+test a_public_input_that_disagrees_with_the_statement_is_rejected ... ok
+test a_statement_of_the_wrong_length_is_rejected ... ok
+test a_tampered_deferred_claim_is_rejected ... ok
+test a_tampered_committed_vector_leaves_the_circuit_unsatisfied ... ok
+test deferring_shrinks_a_level_by_the_cost_of_the_level_below ... ignored, builds two multi-million-row circuits; run explicitly to re-measure per-level growth
+test a_tampered_layer_digest_leaves_the_circuit_unsatisfied ... ok
+test an_in_circuit_discharge_leaves_nothing_deferred ... ok
+test recursive_circuit_is_satisfied_by_a_real_proof ... ok
+test the_recursive_circuit_proves_and_verifies ... ok
+test deferring_the_wiring_claim_removes_its_cost_and_keeps_it_checkable ... ok
+test verify_outer_settles_the_deferred_claim ... ok
+
+test result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 5.35s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_spartan_frontend-3979ccb2f75ebf78)
+
+running 27 tests
+test circuit_builder::tests::test_assertion_failure_captured ... ok
+test circuit_builder::tests::test_derived_wire_in_constraint_maps_to_public ... ok
+test circuit_builder::tests::test_derived_elision_no_private_wires ... ok
+test circuit_builder::tests::test_fibonacci ... ok
+test circuit_builder::tests::test_fibonacci_with_precommit ... ok
+test circuit_builder::tests::test_hint_varsize_syncs_with_witness ... ok
+test circuit_builder::tests::test_pruned_derived_intermediate_has_no_slot ... ok
+test circuit_builder::tests::test_zero_constant_not_in_final_operands ... ok
+test circuit_builder::tests::test_instance_generator_syncs_with_witness ... ok
+test circuits::tests::test_assert_is_bit_one ... ok
+test circuits::tests::test_assert_is_bit_zero ... ok
+test circuits::tests::test_evaluate_univariate ... ok
+test circuits::tests::test_extrapolate_line ... ok
+test circuits::tests::test_invert ... ok
+test circuits::tests::test_evaluate_multilinear ... ok
+test circuits::tests::test_invert_or_zero_nonzero ... ok
+test circuits::tests::test_invert_or_zero_zero ... ok
+test circuits::tests::test_powers ... ok
+test circuits::tests::test_square ... ok
+test constraint_system::tests::test_merge ... ok
+test constraint_system::tests::test_sorting_when_no_duplicates ... ok
+test constraint_system::tests::test_wires_added_mod2 ... ok
+test wire_elimination::tests::test_chain_of_adds ... ok
+test wire_elimination::tests::test_grouped_adds_into_mul ... ok
+test wire_elimination::tests::test_long_chain_of_adds ... ok
+test wire_elimination::tests::test_two_inout_equality ... ok
+test wire_elimination::tests::test_wire_elimination_fibonacci ... ok
+
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_spartan_prover-4ffeae5c88f7e009)
+
+running 4 tests
+test wiring::tests::test_wiring_transpose_equivalence ... ok
+test wiring::tests::test_fold_constraints_equivalence ... ok
+test wiring::tests::test_wiring_prove_verify ... ok
+test wrapper::replay_channel::tests::test_square_transpose_wires ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/integration_test.rs (../yugen-proof-b2/target/release/deps/integration_test-82d6786aefcc82d0)
+
+running 2 tests
+test test_tampered_derived_value_fails_verification ... ok
+test test_power7_circuit_prover_verifier ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/proof_size_exactness_test.rs (../yugen-proof-b2/target/release/deps/proof_size_exactness_test-b06362532d9304cc)
+
+running 1 test
+test size_tracking_matches_real_proof_bytes ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/wrapper_integration_test.rs (../yugen-proof-b2/target/release/deps/wrapper_integration_test-0d15220148e3bfe7)
+
+running 1 test
+test test_zk_wrapped_prove_verify ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_spartan_verifier-13d6e635a2a44fee)
+
+running 14 tests
+test wrapper::tests::test_channel_assert_zero ... ok
+test constraint_system::tests::every_committed_segment_reserves_one_wire_beyond_the_fri_queries ... ok
+test constraint_system::tests::every_committed_segment_masks_its_revealed_evaluations ... ok
+test wrapper::tests::test_channel_integration_simple_circuit ... ok
+test wrapper::tests::test_channel_recv_and_sample ... ok
+test wrapper::tests::test_constant_arithmetic ... ok
+test wrapper::tests::test_constant_identity_shortcuts ... ok
+test wrapper::tests::test_invert_creates_constraints ... ok
+test wrapper::tests::test_pack_words_allocates_inout_wires ... ok
+test wrapper::tests::test_square_transpose_constants ... ok
+test wrapper::tests::test_invert_or_zero_is_unimplemented - should panic ... ok
+test wrapper::tests::test_verify_iop_builds_constraint_system ... ok
+test wrapper::tests::test_wire_addition_creates_constraint ... ok
+test wrapper::tests::test_wire_multiplication_creates_constraint ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/proof_size_test.rs (../yugen-proof-b2/target/release/deps/proof_size_test-a0beb47b93b80b87)
+
+running 1 test
+test test_ip_proof_size ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_transcript-359027e938aea87d)
+
+running 10 tests
+test fiat_shamir::hasher_challenger::tests::test_starting_observer ... ok
+test fiat_shamir::hasher_challenger::tests::test_starting_sampler ... ok
+test transcript::tests::an_empty_tape_has_no_nonce_to_read ... ok
+test transcript::tests::a_difficulty_past_the_sampler_width_is_rejected - should panic ... ok
+test transcript::tests::test_transcript_debug ... ok
+test transcript::tests::test_transcript_debug_fail - should panic ... ok
+test transcript::tests::test_transcript_interactions ... ok
+test transcript::tests::zero_difficulty_is_met_by_the_first_nonce ... ok
+test transcript::tests::a_tampered_nonce_is_rejected ... ok
+test transcript::tests::grinding_round_trips_and_keeps_both_challengers_in_step ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_utils-f958941bbbc456e3)
+
+running 34 tests
+test checked_arithmetics::tests::test_checked_int_div_success ... ok
+test checked_arithmetics::tests::test_checked_int_div_fail - should panic ... ok
+test checked_arithmetics::tests::test_checked_log2_success ... ok
+test checked_arithmetics::tests::test_checked_log2_fail - should panic ... ok
+test checked_arithmetics::tests::test_checked_log2_zero_panics - should panic ... ok
+test checked_arithmetics::tests::test_log2_ceil_usize_boundaries ... ok
+test checked_arithmetics::tests::test_min_bits_boundaries ... ok
+test checked_arithmetics::tests::test_powers_of_two_agree ... ok
+test checked_arithmetics::tests::test_strict_log_2_boundaries ... ok
+test iter::tests::test_map_skippable ... ok
+test platform_diagnostics::tests::test_detect_vendor ... ok
+test checked_arithmetics::tests::test_bit_counts_match_reference ... ok
+test rayon::config::tests::physical_core_count_is_within_available_parallelism ... ok
+test rayon::task_size::tests::adapters_preserve_iteration ... ok
+test rayon::task_size::tests::byte_floor_boundary_items ... ok
+test rayon::task_size::tests::byte_floor_scales_inversely_with_item_size ... ok
+test rayon::task_size::tests::chunk_len_matches_byte_floor ... ok
+test rayon::task_size::tests::work_classes_are_ordered_by_cost ... ok
+test rayon::task_size::tests::work_floor_scales_inversely_with_item_cost ... ok
+test serialization::tests::test_generic_array_serialize_deserialize ... ok
+test strided_array::tests::a_mutable_row_may_not_be_a_shared_row - should panic ... ok
+test strided_array::tests::a_row_covers_only_the_columns_the_view_holds ... ok
+test strided_array::tests::split_rows_alias_nothing_and_write_through ... ok
+test strided_array::tests::test_col_mut_indexing ... ok
+test strided_array::tests::test_indexing ... ok
+test strided_array::tests::test_iter_cols ... ok
+test strided_array::tests::test_iter_column_mut ... ok
+test strided_array::tests::test_par_iter_cols ... ok
+test strided_array::tests::test_parallel_strides ... ok
+test strided_array::tests::test_strides ... ok
+test strided_array::tests::test_views_are_send_and_sync ... ok
+test strided_array::tests::two_mutable_rows_may_not_name_one_row - should panic ... ok
+test platform_diagnostics::tests::test_sanity ... ok
+test platform_diagnostics::tests::test_platform_diagnostics ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_verifier-754a44cc35ed025a)
+
+running 11 tests
+test protocols::shift::verify::tests::test_evaluate_words_mle_matches_naive ... ok
+test protocols::shift::shift_ind::tests::evaluations_are_multilinear_in_every_coordinate ... ok
+test protocols::shift::wiring::tests::a_repeated_term_cancels ... ok
+test protocols::shift::shift_ind::tests::hypercube_vertices_match_the_shift_relations ... ok
+test protocols::shift::wiring::tests::the_widest_address_that_fits_is_63_bits ... ok
+test protocols::zero::tests::test_reduction_point_extends_when_zero_set_is_larger ... ok
+test protocols::shift::wiring::tests::a_system_whose_address_does_not_fit_is_rejected - should panic ... FAILED
+test protocols::zero::tests::test_reduction_point_of_an_empty_zero_set_is_empty ... ok
+test protocols::zero::tests::test_reduction_point_of_equal_sets_is_the_bitand_point ... ok
+test protocols::zero::tests::test_reduction_point_truncates_when_zero_set_is_smaller ... ok
+test protocols::shift::wiring::tests::the_wiring_bits_evaluate_to_the_contracted_tensor ... ok
+
+failures:
+
+---- protocols::shift::wiring::tests::a_system_whose_address_does_not_fit_is_rejected stdout ----
+note: test did not panic as expected at crates/verifier/src/protocols/shift/wiring.rs:340:5
+
+failures:
+    protocols::shift::wiring::tests::a_system_whose_address_does_not_fit_is_rejected
+
+test result: FAILED. 10 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p binius-verifier --lib`
+error: 1 target failed:
+    `-p binius-verifier --lib`
+guard: peak 4728 MB (largest single process, sampled 10/s); exit 101
+done-rc=101

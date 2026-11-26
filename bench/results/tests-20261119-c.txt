@@ -1,0 +1,44 @@
+guard: 13.29 12.92 10.97 load before; limit 5600 MB
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-840cde2ab8dee794)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/falcon.rs (target/release/deps/falcon-f967cbc5c2e21bb4)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+     Running tests/ntt.rs (target/release/deps/ntt-a43d96271c102edd)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-5a6506af234628c3)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.14s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-3de7e814a2da7ebb)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.94s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-6bd53f61012bb132)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.05s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-f3eb76cf3e2f4210)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.90s
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-10cc977e0d8688ee)
+guard: KILLED at 5685 MB (limit 5600 MB)
+done
+guard: 4.54 5.72 8.14 load before; limit 5800 MB
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+guard: peak 230 MB (largest single process, sampled 10/s); exit 101
+guard: 6.45 5.98 8.03 load before; limit 5800 MB
+     Running tests/bundle_statement.rs (target/release/deps/bundle_statement-69d5bc23b4b842e5)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-6bd53f61012bb132)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.46s
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-10cc977e0d8688ee)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.49s
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-c6ae8ca5391e87ab)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 48.04s
+guard: peak 5789 MB (largest single process, sampled 10/s); exit 0
+== recursion crate, all tests, after changes 8 to 13 load averages: 5.80 6.31 7.65
+guard: 5.80 6.31 7.65 load before; limit 5800 MB
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.55s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 8.62s
+guard: KILLED at 6595 MB (limit 5800 MB)
+== recursion_end_to_end and zk_recursion with two test threads
+guard: 7.20 6.77 7.67 load before; limit 5800 MB
+test result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 7.45s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.00s
+guard: peak 3877 MB (largest single process, sampled 10/s); exit 0

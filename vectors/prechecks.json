@@ -1,0 +1,307 @@
+{
+  "construction": "public-input prechecks of every leaf-proof verifier, bundle circuits included",
+  "spec_section": "11.1.1",
+  "spec_version": "0.3.2",
+  "vectors": [
+    {
+      "consensus_auth_mode": 0,
+      "expect": "accept",
+      "leaf_constraints_hold": true,
+      "name": "valid-shape-0",
+      "public": {
+        "anchor_root": "0af6fdd22040a26037a548b90728c4aedf9c3d47a73f0625dab7fcb68193b6dc",
+        "auth_mode": 0,
+        "cm_1": "facd4b9f973ab06067e95b5cff4d37bd108e6e78b712f56440bcabef3e9fce5f",
+        "cm_2": "bdb2aefbc998859a8acd26385424d8f93725cd35a32180d1a73f6143c27761fa",
+        "fee": "100000",
+        "nf_1": "317f85dc19343c8f3dbc77797c5b3e6a805e16b7a4cc34e626dfbc8fb96daff6",
+        "nf_2": "2f2c0a8dd43404d11be216732bf4bb497555a4d107af0012e20b81609052634d",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "e12c3d0ab49b36fb0158097305e979686375fa32ddcb72acaf6d0ff169e905c999ccafd931f68334486cba101f70a6d02f8377ef441843d4240f8c674e762640",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "valid-shape-0"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "accept",
+      "leaf_constraints_hold": true,
+      "name": "valid-shape-1",
+      "public": {
+        "anchor_root": "9cd5474729512233cc33372dd6d376a9732617bc91ccd145b6e16a6ebc641381",
+        "auth_mode": 0,
+        "cm_1": "a5b3f1982899ce99926060d7fae7c161b8cb398f9b08d907f0d02b2db7d4ca73",
+        "cm_2": "d457af5d11bde96860f27355cabb4f779e9ed4c1fcf39b7189e21df035e25ade",
+        "fee": "100000",
+        "nf_1": "5de9765a7bb4a00e20af6604e3cd1ccbbd463d7296d7e1ed08bd55ee3489c829",
+        "nf_2": "7d4622da4a7c07ccc80709692dd8a07cf478c90500dcd46a77fece9fbc87283d",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "6ae30c41bba42fe6f8979eda9845159e46c9ebdf79abf66403dd66683f6944af42b02dd5ad1f185c24f6263c38a6d29614eca74a96e385a43357f4e42c0642cc",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "valid-shape-1"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "accept",
+      "leaf_constraints_hold": true,
+      "name": "valid-shape-2",
+      "public": {
+        "anchor_root": "c899f755033818c22b1afe7abe06236809520842c649524d37e3fdce1cb839e5",
+        "auth_mode": 0,
+        "cm_1": "eae5cbf2441db25e37993c9f7911cc8534a9fafc91dea1b5093056daba2c5e25",
+        "cm_2": "b810b726bc61040330a542f798c03c4811ffca0305841857da64c52f46d1cceb",
+        "fee": "100000",
+        "nf_1": "38c79717457ebb3149a0a949d9bee081d18bc1d6367a1223ac8774493d217e36",
+        "nf_2": "2d4eee89c4d524958da55d98d06217cc3fe7ab8ee4ff952ee682e3b081318ab2",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "eedee09a03d2f37626f3e580c6836e4a592073e6fb1ea440a86d08f98f702e5462fc5bc91da78056461a391ae4245bcece03285d0631463f8f8a917556e2ff0e",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "valid-shape-2"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "accept",
+      "leaf_constraints_hold": true,
+      "name": "valid-shape-3",
+      "public": {
+        "anchor_root": "945c9e18314c0c9afd2cf68b28845ad5c0dfc52707ac2f35957eca5a78f47ff2",
+        "auth_mode": 0,
+        "cm_1": "157fa89340bcdf5e3cd4ada113fbf6954e97daade4c622c3ad7c133219195c52",
+        "cm_2": "ea5b945b2db1eddf9335bfc6a92ceb7ff3863eefdf5f82de840db3a9bdfad90a",
+        "fee": "100000",
+        "nf_1": "ec7a5f2264ac6286248ef09ff9765552935c08f6b1f632c9bf646008cb86409c",
+        "nf_2": "2fcc659418dd33540ac32e6713aef84f8d07be79652d393e7210e7b68c21190c",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "daff2bda19865a68c574eddb56042cf84d573afaf1131ed7e0d52089dbc87eebe8bdd3e87a3b3c311c1ddc06bbea8ba7ccd492546e0af4f738876e50b6972420",
+        "vb_in": "7000000003",
+        "vb_out": "0"
+      },
+      "statement_vector": "valid-shape-3"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "accept",
+      "leaf_constraints_hold": true,
+      "name": "valid-shape-4",
+      "public": {
+        "anchor_root": "1e25f5e2818cde937f755ce779b857aca7fd95cead3b0e1ff4743e4517fb3289",
+        "auth_mode": 0,
+        "cm_1": "c1f5d5d461f8bb832845be0c72450ff3c976e13c4fe8e17169a6e2a02dc82ec5",
+        "cm_2": "e6e0177aaf463730deb549f69a2b721bfc8d9f2ff10340ec9c95a429324aa757",
+        "fee": "100000",
+        "nf_1": "4fee8bc5106b7fbdf230138d97a969139700db74828a9a71d190b921d5359125",
+        "nf_2": "4439c6c40c1313656ab6a79b527f7fa89c000ff3a68f9c98bac228e9ae7483a2",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "fe8d27b7e7e2e2ba2c6f0dc01a9c8d9afecfc36a0c573338660296154c52154bf59975ec977bb3e1f6a30ba40c3acad48246ce62eb3a8e3e8fa271e95c52d85f",
+        "vb_in": "0",
+        "vb_out": "2000000000"
+      },
+      "statement_vector": "valid-shape-4"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "accept",
+      "leaf_constraints_hold": true,
+      "name": "valid-shape-5",
+      "public": {
+        "anchor_root": "3d7a564bb75337fffce11be87646f3959eb0d0ffe553a863b3a4999a7445b4cb",
+        "auth_mode": 0,
+        "cm_1": "fb0868b4304372e75aabfc7159b0fe3d4a76a656f87186b2719053960ac70fc4",
+        "cm_2": "c4c267b3ea1bf5857b714225604e1653a52ceff09c24986b273e7f93e363eee5",
+        "fee": "100000",
+        "nf_1": "bb66b0454181b5a5533128eaf9cff8eb22af8fd7c232450ce27c215c53510424",
+        "nf_2": "7bdf24eabdf488a3dec2e62364e6ab20877269102112627a99c043ddf8ae3df6",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "0331d676ab8bc8bc8cd0cd36efb8b04a727d253a8f8b681025d9912fcf0774ec404dbf0f04308af6247f5ba49ba25d1a8a611a26b32ed20e7f3aa893bd6ecab7",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "valid-shape-5"
+    },
+    {
+      "consensus_auth_mode": 1,
+      "expect": "accept",
+      "leaf_constraints_hold": true,
+      "name": "valid-shape-6",
+      "public": {
+        "anchor_root": "c9d633a0c8fd0b0af5ad4dbfe196df6f73c98b10039beb596122f6062b96abb9",
+        "auth_mode": 1,
+        "cm_1": "89e2bb587ccad8a01da84a81fe4edecb1db41a943941618a1ad3ae4adaf3e24b",
+        "cm_2": "b0ad8c46e7556a06ed080523b6e49917ad00b770042aae35f4350cf27e4f4622",
+        "fee": "100000",
+        "nf_1": "eee993356339f08c3ce1965fead0844fcff051f607aa6c72696ed860fd3d8df9",
+        "nf_2": "d6e716a2d353f946be0b68b8a9770f7920bd77153b4d0cca5df68153a56e76a0",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "91bc1cf3a97facae5926123b5ff967d2ea69c576e99a4aeee21248469b084d69a309e04cd0ae8a8f3240f322a2aab3a803c0e5e0ee192bc318bdcb9021e3b582",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "valid-shape-6"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "accept",
+      "leaf_constraints_hold": true,
+      "name": "valid-shape-7",
+      "public": {
+        "anchor_root": "9fb8710b065dd68b8740406c186a3db65e1bc8f3f94ddccebad3eba9d250ef46",
+        "auth_mode": 0,
+        "cm_1": "ccd748b9870640b869470501eeedc128dfbbc05e698ab50f6c16d26fa30ed971",
+        "cm_2": "d53091ad4e34a242a9f968edbf17e0ac45888d1ce134531367477c62747eeb78",
+        "fee": "800000",
+        "nf_1": "9b6f66d0354028d98b1d1554b5ef0a3fd404dc58b51652f044bbbbb821177457",
+        "nf_2": "59c1f77659796c95c2d7b5bcc454f02c37a0425a8d0e43d0a721355010e29675",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "4c9b4687cf576a274b0c71bd0c37aaee4f337b91666f35cc96051de9fef700af3a8ef92cfe6ef844168ce18d2267666f086d3aaff81f990e8c9ca807da5fe7fc",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "valid-shape-7"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "accept",
+      "leaf_constraints_hold": true,
+      "name": "valid-shape-8",
+      "public": {
+        "anchor_root": "10499c03bd59fd213b8223b8d369c8266f5eff5068c711ff32076d3f940c7fda",
+        "auth_mode": 0,
+        "cm_1": "0a07b742e19b28cca1d3de98097183bc78b2b2349ae17532a1266aa6ea975638",
+        "cm_2": "9a83ee3eec09f239a16a77497040c0bc3da3c8709410439ae0b9d6d6a3dec717",
+        "fee": "200000",
+        "nf_1": "194f4ca8a8b81fbe87336cee4576ee63a9f5c11cf10d529f5e8d3003404c340e",
+        "nf_2": "4b792551a7f64f6673c8a8727c704686fe2c95595ac73bc8e3f2108da5c1fb2b",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "fd091263d893af045d99d51c618e713a4a5d2ef692fbc7c3aeb9bf77c2741b4b4afb94d6fb29309700cdc120e8f846b41c67b08ffe6b8f32cacd0c7003fcf668",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "valid-shape-8"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "accept",
+      "leaf_constraints_hold": true,
+      "name": "valid-shape-9",
+      "public": {
+        "anchor_root": "e393facf715becf9d58d593adb290b6a8c4f5f89646440fb1fc808b59b8631cb",
+        "auth_mode": 0,
+        "cm_1": "2ad8184e66405cd3607ce5d207114a9a45922b1800abdb3865f3ab6b290c74e7",
+        "cm_2": "acabcf94d114f7700ae3a6d89fc6be74d4dffda5aa7192a342a28bd61ccb7f76",
+        "fee": "400000",
+        "nf_1": "9bb2e1b745f1515ae717bc6c856008cf7d04e48debc68c10751c3462841f9d65",
+        "nf_2": "da8b3c349de87dbffa32107323459816d097e838dcbf637fcd0ed36cffbf0af5",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "f41c74ad6c63f91c2f18e25dbfee2e6278ea521bb4ff5046ca07ebc0096930981f831f001a2b0d32795bc577cb3e3b8394ed6bc803eb786f631571c6bcad4092",
+        "vb_in": "0",
+        "vb_out": "6999822210"
+      },
+      "statement_vector": "valid-shape-9"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "C0",
+      "leaf_constraints_hold": true,
+      "name": "same-note-spent-twice",
+      "public": {
+        "anchor_root": "9cd5474729512233cc33372dd6d376a9732617bc91ccd145b6e16a6ebc641381",
+        "auth_mode": 0,
+        "cm_1": "a5b3f1982899ce99926060d7fae7c161b8cb398f9b08d907f0d02b2db7d4ca73",
+        "cm_2": "2f1ce84d4af833801020c827b6256ba8890539dd0a2c7338e225dc45951b91c0",
+        "fee": "100000",
+        "nf_1": "5de9765a7bb4a00e20af6604e3cd1ccbbd463d7296d7e1ed08bd55ee3489c829",
+        "nf_2": "5de9765a7bb4a00e20af6604e3cd1ccbbd463d7296d7e1ed08bd55ee3489c829",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "6ae30c41bba42fe6f8979eda9845159e46c9ebdf79abf66403dd66683f6944af42b02dd5ad1f185c24f6263c38a6d29614eca74a96e385a43357f4e42c0642cc",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "same-note-spent-twice"
+    },
+    {
+      "consensus_auth_mode": 1,
+      "expect": "C0",
+      "leaf_constraints_hold": true,
+      "name": "same-note-spent-twice-recovery",
+      "public": {
+        "anchor_root": "c9d633a0c8fd0b0af5ad4dbfe196df6f73c98b10039beb596122f6062b96abb9",
+        "auth_mode": 1,
+        "cm_1": "89e2bb587ccad8a01da84a81fe4edecb1db41a943941618a1ad3ae4adaf3e24b",
+        "cm_2": "5f1a6ed339a3e07c5d77f06271448c43d0a4b69070825251f902637f95b712b6",
+        "fee": "100000",
+        "nf_1": "eee993356339f08c3ce1965fead0844fcff051f607aa6c72696ed860fd3d8df9",
+        "nf_2": "eee993356339f08c3ce1965fead0844fcff051f607aa6c72696ed860fd3d8df9",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "91bc1cf3a97facae5926123b5ff967d2ea69c576e99a4aeee21248469b084d69a309e04cd0ae8a8f3240f322a2aab3a803c0e5e0ee192bc318bdcb9021e3b582",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "same-note-spent-twice-recovery"
+    },
+    {
+      "consensus_auth_mode": 1,
+      "expect": "P8",
+      "leaf_constraints_hold": true,
+      "name": "mode-0-proof-where-consensus-is-mode-1",
+      "public": {
+        "anchor_root": "9cd5474729512233cc33372dd6d376a9732617bc91ccd145b6e16a6ebc641381",
+        "auth_mode": 0,
+        "cm_1": "a5b3f1982899ce99926060d7fae7c161b8cb398f9b08d907f0d02b2db7d4ca73",
+        "cm_2": "d457af5d11bde96860f27355cabb4f779e9ed4c1fcf39b7189e21df035e25ade",
+        "fee": "100000",
+        "nf_1": "5de9765a7bb4a00e20af6604e3cd1ccbbd463d7296d7e1ed08bd55ee3489c829",
+        "nf_2": "7d4622da4a7c07ccc80709692dd8a07cf478c90500dcd46a77fece9fbc87283d",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "6ae30c41bba42fe6f8979eda9845159e46c9ebdf79abf66403dd66683f6944af42b02dd5ad1f185c24f6263c38a6d29614eca74a96e385a43357f4e42c0642cc",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "valid-shape-1"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "P8",
+      "leaf_constraints_hold": true,
+      "name": "mode-1-proof-where-consensus-is-mode-0",
+      "public": {
+        "anchor_root": "c9d633a0c8fd0b0af5ad4dbfe196df6f73c98b10039beb596122f6062b96abb9",
+        "auth_mode": 1,
+        "cm_1": "89e2bb587ccad8a01da84a81fe4edecb1db41a943941618a1ad3ae4adaf3e24b",
+        "cm_2": "b0ad8c46e7556a06ed080523b6e49917ad00b770042aae35f4350cf27e4f4622",
+        "fee": "100000",
+        "nf_1": "eee993356339f08c3ce1965fead0844fcff051f607aa6c72696ed860fd3d8df9",
+        "nf_2": "d6e716a2d353f946be0b68b8a9770f7920bd77153b4d0cca5df68153a56e76a0",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "91bc1cf3a97facae5926123b5ff967d2ea69c576e99a4aeee21248469b084d69a309e04cd0ae8a8f3240f322a2aab3a803c0e5e0ee192bc318bdcb9021e3b582",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "valid-shape-6"
+    },
+    {
+      "consensus_auth_mode": 0,
+      "expect": "P8",
+      "leaf_constraints_hold": false,
+      "name": "auth-mode-2",
+      "public": {
+        "anchor_root": "9cd5474729512233cc33372dd6d376a9732617bc91ccd145b6e16a6ebc641381",
+        "auth_mode": 2,
+        "cm_1": "a5b3f1982899ce99926060d7fae7c161b8cb398f9b08d907f0d02b2db7d4ca73",
+        "cm_2": "d457af5d11bde96860f27355cabb4f779e9ed4c1fcf39b7189e21df035e25ade",
+        "fee": "100000",
+        "nf_1": "5de9765a7bb4a00e20af6604e3cd1ccbbd463d7296d7e1ed08bd55ee3489c829",
+        "nf_2": "7d4622da4a7c07ccc80709692dd8a07cf478c90500dcd46a77fece9fbc87283d",
+        "reg_root": "e31d54972eab375602b1968016c89dbe513f9575eb8f2f95dfd0854030fd7e50",
+        "sig_digest": "6ae30c41bba42fe6f8979eda9845159e46c9ebdf79abf66403dd66683f6944af42b02dd5ad1f185c24f6263c38a6d29614eca74a96e385a43357f4e42c0642cc",
+        "vb_in": "0",
+        "vb_out": "0"
+      },
+      "statement_vector": "auth-mode-2"
+    }
+  ]
+}

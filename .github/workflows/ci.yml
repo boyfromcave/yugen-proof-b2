@@ -1,0 +1,38 @@
+# CI for yugen-proof-b2: fmt (report only), clippy and the test suite. The toolchain comes from
+# rust-toolchain.toml. No scheduled, sleeping or polling jobs.
+name: ci
+
+on:
+  push:
+    branches: [upgrade/yugen]
+  pull_request:
+    branches: [upgrade/yugen]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  rust:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: rustup show active-toolchain || rustup toolchain install; rustup component add rustfmt clippy
+      # The published sources are kept byte-identical to the revision the node and wallet pin,
+      # so formatting is reported, not enforced.
+      - name: fmt (report only)
+        continue-on-error: true
+        run: cargo fmt -p yugen-proof-b2 -- --check
+      - name: clippy
+        run: cargo clippy -p yugen-proof-b2 --all-targets --locked --no-deps
+      - name: test
+        run: cargo test --release --locked -- --test-threads=2

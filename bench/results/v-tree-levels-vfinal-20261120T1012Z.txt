@@ -1,0 +1,7 @@
+# vfinal of target/v6 (N=2 K=2 RATE=2 LEVELS=3 PAD=23,22,24, 3 threads, nice 19), head d28b108, log target/logs/v-tree-levels.log sha256 106948334b1f81b4507fa6ccad049eaccd4082427842732c4b54fc99dd4d1fcd
+== vfinal target/v6 2 2 2 ; load averages: 6.25 6.57 6.62
+VFINAL W* = sum_k eq(s, k) W_k at a random point; 81052349 terms in four shapes
+VFINAL stacked W* evaluator = the discharge at a random point; terms read (61150367, 81052349) (once, in the four shapes); 83.0 ms
+VFINAL root: level-3 top (merge depth 3)
+VFINAL root (n 2, k 2) verified, 3 threads, flag fW true: 112.9 ms best of [116.8, 112.9, 121.3, 117.9, 116.2] = proof with own wiring 28.8 + keys, leaf claims and the folded wiring claim 84.1; proof 777712 bytes; 5205 MB
+VFINAL REFUSED: digest, K0, KM, KI, KI0, fW, last claim word; the root under the other three identifiers

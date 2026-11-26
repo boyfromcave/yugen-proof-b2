@@ -1,0 +1,60 @@
+=== 2026-11-19T13:14:47Z b2-node0-1: env ZKREC_PASSES=none /usr/bin/time -l target/release/examples/recbench node0 1 target/slot 1 4 (try 1, exit 0)
+heavy slot: b2-node0-1, load 4.88, free 82%
+PASSES off: none
+BATCH families of the leaf key built in 0.46s: terms [2882692, 1343714, 995, 295399], variables [57, 39, 29, 36]; 566 MB
+BUILD node0 k=1: 0.48s, 2595 MB; main circuit rows AND 140073 BMUL 500 ZERO 38247; whole AND 4374591 BMUL 792372 ZERO 1043812; public words 340
+BATCH main witness with the four batching sumchecks over 1 slots: 0.04s wall, 0.30 core-seconds, 2661 MB
+BATCH the four carried claims hold; checked natively in 5.5 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.46s wall 0.77s cpu, 4167 MB
+OUTER node0 k=1 rate 1/2: prove 0.25s wall, 1.88 core-seconds, proof 406224 bytes, 340 public words (2720 bytes); 5161 MB resident after
+          5412618240  maximum resident set size
+          5289054624  peak memory footprint
+heavy slot done: rc 0, peak 4544 MB, 4 s
+=== 2026-11-19T13:14:52Z b2-node0-1v: env ZKREC_PASSES=none /usr/bin/time -l target/release/examples/recbench node0 1 target/slot 1 4 verifyonly (try 1, exit 0)
+heavy slot: b2-node0-1v, load 4.73, free 82%
+PASSES off: none
+BATCH families of the leaf key built in 0.43s: terms [2882692, 1343714, 995, 295399], variables [57, 39, 29, 36]; 565 MB
+BUILD node0 k=1: 0.47s, 2593 MB; main circuit rows AND 140073 BMUL 500 ZERO 38247; whole AND 4374591 BMUL 792372 ZERO 1043812; public words 340
+VERIFY tables: one slot and main 65007836 terms, leaf families 4522800 terms; 4752 MB
+VERIFY node0 k=1 as a final proof, 1 thread(s): 124.5 ms = reduction 0.4 + own wiring 94.5 + opening 0.6 + four carried claims 29.1
+VERIFY node0 k=1 as a final proof, 4 thread(s): 34.1 ms = reduction 0.4 + own wiring 25.6 + opening 0.6 + four carried claims 7.6
+VERIFY refused: a changed carried claim word
+          5038686208  maximum resident set size
+          4546842632  peak memory footprint
+heavy slot done: rc 0, peak 4806 MB, 5 s
+=== 2026-11-19T13:14:57Z b2-node0-2: env ZKREC_PASSES=none /usr/bin/time -l target/release/examples/recbench node0 2 target/slot 1 4 (try 1, exit 0)
+heavy slot: b2-node0-2, load 4.59, free 82%
+PASSES off: none
+BATCH families of the leaf key built in 0.42s: terms [2882692, 1343714, 995, 295399], variables [57, 39, 29, 36]; 564 MB
+BUILD node0 k=2: 0.75s, 3926 MB; main circuit rows AND 154586 BMUL 677 ZERO 42173; whole AND 12777712 BMUL 1841125 ZERO 2096314; public words 340
+BATCH main witness with the four batching sumchecks over 2 slots: 0.05s wall, 0.42 core-seconds, 4056 MB
+BATCH the four carried claims hold; checked natively in 5.9 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.98s wall 1.59s cpu, 7311 MB
+OUTER node0 k=2 rate 1/2: prove 0.57s wall, 4.08 core-seconds, proof 444256 bytes, 340 public words (2720 bytes); 9283 MB resident after
+          9734225920  maximum resident set size
+          9614056912  peak memory footprint
+heavy slot done: rc 0, peak 9223 MB, 5 s
+=== 2026-11-19T13:15:03Z b2-node0-2v: env ZKREC_PASSES=none /usr/bin/time -l target/release/examples/recbench node0 2 target/slot 1 4 verifyonly (try 1, exit 0)
+heavy slot: b2-node0-2v, load 4.46, free 82%
+PASSES off: none
+BATCH families of the leaf key built in 0.46s: terms [2882692, 1343714, 995, 295399], variables [57, 39, 29, 36]; 564 MB
+BUILD node0 k=2: 0.79s, 3942 MB; main circuit rows AND 154586 BMUL 677 ZERO 42173; whole AND 12777712 BMUL 1841125 ZERO 2096314; public words 340
+VERIFY tables: one slot and main 65265752 terms, leaf families 4522800 terms; 6784 MB
+VERIFY node0 k=2 as a final proof, 1 thread(s): 126.9 ms = reduction 0.4 + own wiring 96.2 + opening 0.6 + four carried claims 29.7
+VERIFY node0 k=2 as a final proof, 4 thread(s): 54.3 ms = reduction 0.4 + own wiring 40.4 + opening 0.7 + four carried claims 12.7
+VERIFY refused: a changed carried claim word
+          7169736704  maximum resident set size
+          6140007992  peak memory footprint
+heavy slot done: rc 0, peak 6838 MB, 6 s
+=== 2026-11-19T13:15:06Z b2-node0-1r8: env ZKREC_PASSES=none /usr/bin/time -l target/release/examples/recbench node0 1 target/slot 3 4 (try 1, exit 0)
+heavy slot: b2-node0-1r8, load 4.59, free 82%
+PASSES off: none
+BATCH families of the leaf key built in 0.48s: terms [2882692, 1343714, 995, 295399], variables [57, 39, 29, 36]; 566 MB
+BUILD node0 k=1: 0.51s, 2587 MB; main circuit rows AND 140073 BMUL 500 ZERO 38247; whole AND 4374591 BMUL 792372 ZERO 1043812; public words 340
+BATCH main witness with the four batching sumchecks over 1 slots: 0.04s wall, 0.31 core-seconds, 2653 MB
+BATCH the four carried claims hold; checked natively in 8.3 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.47s wall 0.76s cpu, 4156 MB
+OUTER node0 k=1 rate 1/8: prove 0.37s wall, 2.73 core-seconds, proof 275536 bytes, 340 public words (2720 bytes); 5688 MB resident after
+          5964349440  maximum resident set size
+          5840032544  peak memory footprint
+heavy slot done: rc 0, peak 5292 MB, 3 s

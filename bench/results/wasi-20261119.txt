@@ -1,0 +1,9 @@
+=== 2026-11-19T10:58:28Z wasm32-wasip1 in Node v23.3.0, one thread, no SIMD flags; load averages: 5.16 4.94 4.44
+SETUP build 0.288s fill 0.010s setup 0.768s
+PROVE rate 1/2 plain threads 1: prove median 0.326s (first 0.339s, min 0.326s) verify median 333.95ms proof 182480 B rss-end 0 MB
+WASI wall 3.102s; node rss 401 MB; wasm memory 369 MB
+guard: peak 399 MB (largest single process, sampled 10/s); exit 0
+SETUP build 0.287s fill 0.010s setup 0.958s
+PROVE rate 1/2 zk threads 1: prove median 1.289s (first 1.316s, min 1.288s) verify median 683.55ms proof 394288 B rss-end 0 MB
+WASI wall 7.257s; node rss 862 MB; wasm memory 834 MB
+guard: peak 861 MB (largest single process, sampled 10/s); exit 0

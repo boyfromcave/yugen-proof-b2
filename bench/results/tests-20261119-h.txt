@@ -1,0 +1,111 @@
+== this repository, default build (pin field, 96-bit rows), every test but the ignored one (load averages: 8.27 7.76 7.45)
+guard: 8.27 7.76 7.45 load before; limit 5800 MB
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-1f4ed71007c23641)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/batch.rs (target/release/deps/batch-b5a69c7236fa14af)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+     Running tests/bundle_statement.rs (target/release/deps/bundle_statement-45eceb555ced4c42)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+     Running tests/falcon.rs (target/release/deps/falcon-d4db4014134a0544)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.47s
+     Running tests/field256.rs (target/release/deps/field256-f37c2af777ccaca9)
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+     Running tests/node_main.rs (target/release/deps/node_main-95970e705b7d2630)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.54s
+     Running tests/ntt.rs (target/release/deps/ntt-68def2ad7ba30446)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+     Running tests/stamp.rs (target/release/deps/stamp-308df1396eaab44f)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-9b583f918dc59ada)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.07s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-c095d7c3622fc92e)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.57s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-997a1a036bfae10e)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.07s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-809e4e084b89a3ed)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.95s
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-e7afd554cac4e495)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.55s
+     Running tests/zk_recursion_leaf.rs (target/release/deps/zk_recursion_leaf-838cc1a99d324c17)
+test the_bundle_side_circuit_accepts_a_real_zero_knowledge_leaf_proof ... ignored, about 5 GB resident; run under bench/guard.sh with ZKREC_PASSES=fusion,cse
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-bd0c0f6c5eead0b6)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 22.17s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+guard: peak 4130 MB (largest single process, sampled 10/s); exit 0
+== this repository, cat1 build (256-bit field, category 1 rows; node circuits compiled out)
+guard: 10.14 9.13 8.12 load before; limit 5800 MB
+     Running unittests src/lib.rs (target/release/deps/yugen_proof_b2-28ca334a48334920)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/batch.rs (target/release/deps/batch-8ff5154ed9ac0a06)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.77s
+     Running tests/bundle_statement.rs (target/release/deps/bundle_statement-9c27da20ea0d5a72)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/falcon.rs (target/release/deps/falcon-c4a4f85df61df42c)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s
+     Running tests/field256.rs (target/release/deps/field256-b97b038a0777f959)
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+     Running tests/node_main.rs (target/release/deps/node_main-732b72ae264462f2)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/ntt.rs (target/release/deps/ntt-d68e246c4e15ba21)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+     Running tests/stamp.rs (target/release/deps/stamp-00369c0469d005cf)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-1f0fa44cbe01eadd)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 56.55s
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-0bf70694cf435b20)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.59s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-8eef5ed2f07e395b)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.82s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-89e058c5b023f68d)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 32.76s
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-7a0dac5a668203ef)
+test pad_is_independent_at_leaf_size_rate_eighth ... guard: KILLED at 5990 MB (limit 5800 MB)
+== vendored: binius-recursion lib (with symbolic::ext), default field
+guard: 5.58 7.57 7.70 load before; limit 5800 MB
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_recursion-068d43fbef697dff)
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.40s
+guard: peak 102 MB (largest single process, sampled 10/s); exit 0
+== vendored: prove_verify with binius-field/challenge256, one test thread
+guard: 5.58 7.57 7.70 load before; limit 5800 MB
+     Running tests/prove_verify.rs (../yugen-proof-b2/target/release/deps/prove_verify-504fb3eba11471b6)
+test test_padded_constraint_lists_produce_an_identical_proof ... ok
+test test_plain_proof_rejects_message ... ok
+test test_prove_verify_binmul_seventh_power ... ok
+test test_prove_verify_fewer_zero_than_and_constraints ... ok
+test test_prove_verify_non_power_of_two_constraint_counts ... ok
+test test_prove_verify_public_wider_than_hidden ... guard: KILLED at 6177 MB (limit 5800 MB)
+done
+== heavy slot (tests the 5,800 MB guard killed in the 256-bit build), 2026-11-19T14:00:41Z
+-- vendored prove_verify, challenge256, one test thread
+heavy slot: b2-pv256, load 4.32, free 85%
+test test_padded_constraint_lists_produce_an_identical_proof ... ok
+test test_plain_proof_rejects_message ... ok
+test test_prove_verify_binmul_seventh_power ... ok
+test test_prove_verify_fewer_zero_than_and_constraints ... ok
+test test_prove_verify_non_power_of_two_constraint_counts ... ok
+test test_prove_verify_public_wider_than_hidden ... ok
+test test_prove_verify_rejects_violated_zero_constraint ... ok
+test test_prove_verify_sha256_preimage ... ok
+test test_prove_verify_zero_constraints ... ok
+test test_prove_verify_zero_imul_constraints ... ok
+test test_signature_of_knowledge_missing_message_fails ... ok
+test test_signature_of_knowledge_roundtrip ... ok
+test test_signature_of_knowledge_wrong_message_fails ... ok
+test test_zk_prove_verify_aggregate_public_segment_at_power_of_two ... ok
+test test_zk_prove_verify_aggregate_public_segment_over_power_of_two ... ok
+test test_zk_prove_verify_serialized ... ok
+test test_zk_prove_verify_sha256_preimage ... ok
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 31.48s
+         10658668776  peak memory footprint
+heavy slot done: rc 0, peak 10125 MB, 32 s
+-- this repository, cat1 build: zk_pad_rank
+heavy slot: b2-padrank, load 4.69, free 84%
+test pad_is_independent_at_leaf_size_rate_eighth ... ok
+test pad_is_independent_at_leaf_size_rate_half ... KILLED: 12297 MB over 12288 MB
+-- this repository, cat1 build: zk_statistics
+heavy slot: b2-zkstat, load 6.48, free 83%
+test proof_bits_do_not_depend_on_the_witness ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 107.24s
+          3506228272  peak memory footprint
+heavy slot done: rc 0, peak 3480 MB, 108 s

@@ -1,0 +1,72 @@
+## k4 (target/logs/k4-chain.log)
+UPLAN level-0 system, main built for 64 wiring variables: natural rows ZERO 16005863 AND 16606186 IMUL 0 BMUL 4029147, private words 32829131; stated rows [16777216, 16777216, 0, 4194304], private words 32833536; wiring variables 72
+UPLAN level-0 system, main built for 72 wiring variables: natural rows ZERO 16005927 AND 16606186 IMUL 0 BMUL 4029147, private words 32829131; stated rows [16777216, 16777216, 0, 4194304], private words 32833536; wiring variables 72
+UPLAN level-0 main k=4: rows AND 233376 BMUL 3848 ZERO 67684, private words 310798
+UPLAN merge main a=4: rows AND 509159 BMUL 8725 ZERO 161849, private words 695660, public words 1226 (level-0 main: 1226)
+UPLAN round 1: table 3913 of 8192 words; merge slot recorded in 2.83s wall 2.77s cpu, 7032 constants, 3119 not in the table; 4899 MB
+UPLAN round 2: table 7032 of 8192 words; merge slot recorded in 2.89s wall 2.75s cpu, 7032 constants, 0 not in the table; 4903 MB
+USLOT merge slot: 235 queries in 47 groups of 5; AND 6669755 BMUL 921773 ZERO 3269170 words 7262804 (inout 1519)
+thread 'main' (21245417) panicked at src/stamp.rs:205:13:
+          6619944240  peak memory footprint
+heavy slot done: rc 101, peak 6061 MB, 20 s
+STOPPED at plan 2026-11-20T05:08:48Z
+## r3k4 (target/logs/kplan-r3k4.log)
+UPLAN level-0 system, main built for 64 wiring variables: natural rows ZERO 16005863 AND 16606186 IMUL 0 BMUL 4029147, private words 32829131; stated rows [16777216, 16777216, 0, 4194304], private words 32833536; wiring variables 72
+UPLAN level-0 system, main built for 72 wiring variables: natural rows ZERO 16005927 AND 16606186 IMUL 0 BMUL 4029147, private words 32829131; stated rows [16777216, 16777216, 0, 4194304], private words 32833536; wiring variables 72
+UPLAN level-0 main k=4: rows AND 233376 BMUL 3848 ZERO 67684, private words 310798
+UPLAN merge main a=4: rows AND 509159 BMUL 8725 ZERO 161849, private words 695660, public words 1226 (level-0 main: 1226)
+UPLAN round 1: table 3913 of 8192 words; merge slot recorded in 2.36s wall 2.30s cpu, 7034 constants, 3121 not in the table; 4659 MB
+UPLAN round 2: table 7034 of 8192 words; merge slot recorded in 2.63s wall 2.38s cpu, 7034 constants, 0 not in the table; 4664 MB
+USLOT merge slot: 192 queries in 39 groups of 5; AND 5588999 BMUL 785879 ZERO 2724874 words 11130196 (inout 1519)
+thread 'main' (21287659) panicked at src/stamp.rs:205:13:
+          6434034776  peak memory footprint
+heavy slot done: rc 101, peak 5574 MB, 19 s
+STOPPED at plan 2026-11-20T05:13:20Z
+## r3k3 (target/logs/kplan-r3k3.log)
+UPLAN level-0 system, main built for 64 wiring variables: natural rows ZERO 11803169 AND 12385741 IMUL 0 BMUL 2979906, private words 24404153; stated rows [16777216, 16777216, 0, 4194304], private words 24444928; wiring variables 72
+UPLAN level-0 system, main built for 72 wiring variables: natural rows ZERO 11803233 AND 12385741 IMUL 0 BMUL 2979906, private words 24404153; stated rows [16777216, 16777216, 0, 4194304], private words 24444928; wiring variables 72
+UPLAN level-0 main k=3: rows AND 207235 BMUL 3183 ZERO 59294, private words 274428
+UPLAN merge main a=3: rows AND 433087 BMUL 7126 ZERO 135793, private words 588823, public words 1226 (level-0 main: 1226)
+UPLAN round 1: table 3894 of 8192 words; merge slot recorded in 2.75s wall 2.65s cpu, 7018 constants, 3124 not in the table; 4892 MB
+UPLAN round 2: table 7018 of 8192 words; merge slot recorded in 2.61s wall 2.33s cpu, 7018 constants, 0 not in the table; 4896 MB
+USLOT merge slot: 192 queries in 39 groups of 5; AND 5588999 BMUL 785863 ZERO 2724874 words 11130164 (inout 1519)
+thread 'main' (21290435) panicked at src/stamp.rs:205:13:
+          6521197632  peak memory footprint
+heavy slot done: rc 101, peak 5739 MB, 18 s
+STOPPED at plan 2026-11-20T05:13:38Z
+## r3k2 (target/logs/kplan-r3k2.log)
+UPLAN level-0 system, main built for 64 wiring variables: natural rows ZERO 7600752 AND 8166264 IMUL 0 BMUL 1930665, private words 15980420; stated rows [8388608, 8388608, 0, 2097152], private words 15990784; wiring variables 70
+UPLAN level-0 system, main built for 70 wiring variables: natural rows ZERO 7600800 AND 8166264 IMUL 0 BMUL 1930665, private words 15980420; stated rows [8388608, 8388608, 0, 2097152], private words 15990784; wiring variables 70
+UPLAN level-0 main k=2: rows AND 182062 BMUL 2518 ZERO 51165, private words 239303
+UPLAN merge main a=2: rows AND 350981 BMUL 5447 ZERO 107507, private words 473498, public words 1210 (level-0 main: 1210)
+UPLAN round 1: table 3905 of 8192 words; merge slot recorded in 2.75s wall 2.68s cpu, 7009 constants, 3104 not in the table; 5062 MB
+UPLAN round 2: table 7009 of 8192 words; merge slot recorded in 2.71s wall 2.44s cpu, 7009 constants, 0 not in the table; 5066 MB
+USLOT merge slot: 192 queries in 39 groups of 5; AND 5612120 BMUL 779575 ZERO 2739476 words 6177492 (inout 1495)
+thread 'main' (21293220) panicked at src/stamp.rs:208:17:
+          4927099128  peak memory footprint
+heavy slot done: rc 101, peak 4545 MB, 16 s
+STOPPED at plan 2026-11-20T05:13:54Z
+## r2k3 (target/logs/kplan-r2k3.log)
+UPLAN level-0 system, main built for 64 wiring variables: natural rows ZERO 11803169 AND 12385741 IMUL 0 BMUL 2979906, private words 24404153; stated rows [16777216, 16777216, 0, 4194304], private words 24444928; wiring variables 72
+UPLAN level-0 system, main built for 72 wiring variables: natural rows ZERO 11803233 AND 12385741 IMUL 0 BMUL 2979906, private words 24404153; stated rows [16777216, 16777216, 0, 4194304], private words 24444928; wiring variables 72
+UPLAN level-0 main k=3: rows AND 207235 BMUL 3183 ZERO 59294, private words 274428
+UPLAN merge main a=3: rows AND 433087 BMUL 7126 ZERO 135793, private words 588823, public words 1226 (level-0 main: 1226)
+UPLAN round 1: table 3894 of 8192 words; merge slot recorded in 2.83s wall 2.73s cpu, 7015 constants, 3121 not in the table; 6118 MB
+UPLAN round 2: table 7015 of 8192 words; merge slot recorded in 2.68s wall 2.41s cpu, 7015 constants, 0 not in the table; 6123 MB
+USLOT merge slot: 235 queries in 47 groups of 5; AND 6669755 BMUL 921757 ZERO 3269170 words 7262772 (inout 1519)
+thread 'main' (21295434) panicked at src/stamp.rs:205:13:
+          6410179840  peak memory footprint
+heavy slot done: rc 101, peak 5082 MB, 18 s
+STOPPED at plan 2026-11-20T05:14:12Z
+## r2k2 (target/logs/kplan-r2k2.log)
+UPLAN level-0 system, main built for 64 wiring variables: natural rows ZERO 7600752 AND 8166264 IMUL 0 BMUL 1930665, private words 15980420; stated rows [8388608, 8388608, 0, 2097152], private words 15990784; wiring variables 70
+UPLAN level-0 system, main built for 70 wiring variables: natural rows ZERO 7600800 AND 8166264 IMUL 0 BMUL 1930665, private words 15980420; stated rows [8388608, 8388608, 0, 2097152], private words 15990784; wiring variables 70
+UPLAN level-0 main k=2: rows AND 182062 BMUL 2518 ZERO 51165, private words 239303
+UPLAN merge main a=2: rows AND 350981 BMUL 5447 ZERO 107507, private words 473498, public words 1210 (level-0 main: 1210)
+UPLAN round 1: table 3905 of 8192 words; merge slot recorded in 2.76s wall 2.62s cpu, 7008 constants, 3103 not in the table; 5050 MB
+UPLAN round 2: table 7008 of 8192 words; merge slot recorded in 2.48s wall 2.37s cpu, 7008 constants, 0 not in the table; 5054 MB
+USLOT merge slot: 235 queries in 47 groups of 5; AND 3642020 BMUL 912150 ZERO 3261439 words 7222990 (inout 1495)
+thread 'main' (21298097) panicked at src/stamp.rs:205:13:
+          4914581704  peak memory footprint
+heavy slot done: rc 101, peak 4292 MB, 16 s
+STOPPED at plan 2026-11-20T05:14:28Z

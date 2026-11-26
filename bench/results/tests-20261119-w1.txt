@@ -1,0 +1,35 @@
+=== cargo test -j 3 --release --test wallet_prove --test transcript_binding --test wallet_vectors --test wallet_mode1_vectors --test zk_statistics -- --test-threads=2
+guard: 112.68 102.49 82.67 load before; limit 5600 MB
+     Running tests/transcript_binding.rs (target/release/deps/transcript_binding-9b583f918dc59ada)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.68s
+     Running tests/wallet_mode1_vectors.rs (target/release/deps/wallet_mode1_vectors-008eb6096a6d2520)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.27s
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-997a1a036bfae10e)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.55s
+     Running tests/wallet_vectors.rs (target/release/deps/wallet_vectors-809e4e084b89a3ed)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.14s
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-bd0c0f6c5eead0b6)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 52.73s
+guard: peak 2305 MB (largest single process, sampled 10/s); exit 0
+=== vendored spartan-frontend spartan-verifier spartan-prover lib+tests; recursion zk_recursion; prover prove_verify
+guard: 58.84 77.49 78.98 load before; limit 5600 MB
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_spartan_frontend-c90bd0298601b116)
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_spartan_prover-2c4a9a1556372e08)
+test wrapper::replay_channel::tests::test_square_transpose_wires ... FAILED
+thread 'wrapper::replay_channel::tests::test_square_transpose_wires' (9958318) panicked at crates/spartan-prover/src/wrapper/replay_channel.rs:247:9:
+assertion failed: !cs.mul_constraints().is_empty()
+test result: FAILED. 3 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+error: test failed, to rerun pass `-p binius-spartan-prover --lib`
+guard: peak 632 MB (largest single process, sampled 10/s); exit 101
+guard: 85.87 80.12 79.69 load before; limit 5600 MB
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_recursion-068d43fbef697dff)
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.78s
+     Running tests/zk_recursion.rs (../yugen-proof-b2/target/release/deps/zk_recursion-6d62d367fab9463f)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.68s
+guard: peak 3122 MB (largest single process, sampled 10/s); exit 0
+guard: 70.83 80.91 80.47 load before; limit 5600 MB
+     Running tests/prove_verify.rs (../yugen-proof-b2/target/release/deps/prove_verify-49f9ed192789ce7f)
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 24.62s
+guard: peak 2277 MB (largest single process, sampled 10/s); exit 0
+DONE

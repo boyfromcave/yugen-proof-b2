@@ -1,0 +1,220 @@
+# Category 1, baseline before vendored changes 34 to 36 (commit b8871ff): UNTIMED, timings void
+c1-slot.log:heavy slot: b2-c1-slot, load 15.65, free 84%
+c1-slot.log:BUILD slot circuit 8.65s wall 7.79s cpu, 7764 MB
+c1-slot.log:STAT slot (leaf verifier, pin's wrapper layout, four claims deferred): gates 12105725 AND 2919198 IMUL 0 BMUL 2161151 ZERO 1495146 rows(AND+BMUL+ZERO) 6575495 words: const 3578 inout 512 witness 73112 internal 6703598
+c1-slot.log:SLOT constraint system 1309392566 bytes
+c1-slot.log:          9353011216  peak memory footprint
+c1-slot.log:heavy slot done: rc 0, peak 8919 MB, 14 s
+c1-node0-1.log:SLOT claim layout: inner inputs 57, r_x 18, points [11, 10, 18]; 1372 MB
+c1-node0-1.log:heavy slot: b2-c1-node0-1, load 14.74, free 84%
+c1-node0-1.log:BATCH families of the leaf key built in 0.52s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 233 MB
+c1-node0-1.log:BUILD node0 k=1: 1.35s, 5156 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 3186415 BMUL 2163016 ZERO 1558101; public words 632
+c1-node0-1.log:BATCH main witness with the four batching sumchecks over 1 slots: 0.31s wall, 0.61 core-seconds, 5200 MB
+c1-node0-1.log:BATCH the four carried claims hold; checked natively in 52.3 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+c1-node0-1.log:OUTER node0 setup 1.24s wall 1.48s cpu, 6217 MB
+c1-node0-1.log:OUTER node0 k=1 rate 1/8: prove 2.58s wall, 5.81 core-seconds, proof 577472 bytes, 632 public words (5056 bytes); 6616 MB resident after
+c1-node0-1.log:VERIFY tables: one slot and main 91097331 terms, leaf families 3802287 terms; 9066 MB
+c1-node0-1.log:VERIFY node0 k=1 as a final proof, 1 thread(s): 765.4 ms = reduction 1.5 + own wiring 674.2 + opening 2.3 + four carried claims 87.3
+c1-node0-1.log:VERIFY node0 k=1 as a final proof, 4 thread(s): 237.9 ms = reduction 1.5 + own wiring 205.0 + opening 4.0 + four carried claims 27.4
+c1-node0-1.log:VERIFY refused: a changed carried claim word
+c1-node0-1.log:          9603604232  peak memory footprint
+c1-node0-1.log:heavy slot done: rc 0, peak 9158 MB, 20 s
+=== 2026-11-19T20:00:51Z light: target/release/examples/recbench proofs 2 3 target/c1 ; load averages: 18.95 20.21 19.46
+guard: 18.95 20.21 19.46 load before; limit 5800 MB
+PROOFS 2 written
+guard: peak 1175 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T20:00:53Z light: target/release/examples/recbench census 3 pub ; load averages: 18.95 20.21 19.46
+guard: 18.95 20.21 19.46 load before; limit 5800 MB
+CENSUS rate 1/8 derive_public true: 184 queries, fold arities [3, 3, 3, 2], log batch 2, log len 23
+CENSUS gates {"AssertEq": 36516, "AssertZero": 3724, "Band": 287840, "Bmul": 234744, "Bxor": 4352629, "BxorMulti": 18240, "Fax": 91200, "Hint": 3022, "Iadd32": 2766576, "Select": 731768, "Shift": 3495707}; AND-row gates (Band + Iadd32) 3054416, BMUL-row gates (Select + Bmul) 966512; 2153 MB
+guard: peak 2153 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T20:01:01Z UNTIMED heavy: target/release/examples/recbench slot 3 target/c1 2 ; load averages: 19.18 20.23 19.48
+heavy slot: b2-c1-slot, load 19.18, free 83%
+BUILD slot circuit 10.16s wall 8.73s cpu, 6530 MB
+STAT slot (leaf verifier, pin's wrapper layout, four claims deferred): gates 12022478 AND 3116286 IMUL 0 BMUL 938473 ZERO 1636689 rows(AND+BMUL+ZERO) 5691448 words: const 3578 inout 512 witness 81816 internal 5889473
+DEFERRED 476 public words after the 36 statement words
+SLOT constraint system 1291392374 bytes
+DEFERRED claims checked natively in 67.8 ms
+WITNESS slot 0: 0.08s, 6403 MB
+WITNESS slot 1: 0.07s, 6362 MB
+          7443087360  maximum resident set size
+          8994053800  peak memory footprint
+heavy slot done: rc 0, peak 8375 MB, 15 s
+=== 2026-11-19T20:01:16Z light: target/release/examples/recbench slotmeta 3 target/c1 ; load averages: 17.98 19.91 19.38
+guard: 17.98 19.91 19.38 load before; limit 5800 MB
+SLOT claim layout: inner inputs 57, r_x 18, points [11, 10, 18]; 1372 MB
+guard: peak 1193 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T20:01:21Z UNTIMED heavy: target/release/examples/recbench node0 1 target/c1 3 2 verify ; load averages: 17.18 19.72 19.31
+heavy slot: b2-c1-node0-1, load 17.18, free 72%
+BATCH families of the leaf key built in 0.55s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 299 MB
+BUILD node0 k=1: 1.23s, 4617 MB; main circuit rows AND 267217 BMUL 1865 ZERO 62955; whole AND 3383503 BMUL 940338 ZERO 1699644; public words 632
+BATCH main witness with the four batching sumchecks over 1 slots: 0.26s wall, 0.63 core-seconds, 4704 MB
+BATCH the four carried claims hold; checked natively in 67.8 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 1.09s wall 1.29s cpu, 6015 MB
+OUTER node0 k=1 rate 1/8: prove 2.37s wall, 5.38 core-seconds, proof 582784 bytes, 632 public words (5056 bytes); 5759 MB resident after
+VERIFY tables: one slot and main 91358873 terms, leaf families 3802287 terms; 7393 MB
+VERIFY node0 k=1 as a final proof, 1 thread(s): 834.1 ms = reduction 1.4 + own wiring 703.6 + opening 2.6 + four carried claims 126.5
+VERIFY node0 k=1 as a final proof, 4 thread(s): 243.6 ms = reduction 1.5 + own wiring 193.1 + opening 4.9 + four carried claims 44.1
+VERIFY refused: a changed carried claim word
+          7759282176  maximum resident set size
+          7831492608  peak memory footprint
+heavy slot done: rc 0, peak 7244 MB, 19 s
+=== 2026-11-19T20:01:46Z UNTIMED heavy: target/release/examples/recbench lslot 1 target/c1 3 1 ; load averages: 16.94 19.41 19.21
+heavy slot: b2-c1-lslot1, load 16.94, free 73%
+CHILD verifier of level 0 (no wiring matrix) set up, 2747 MB
+BR-5 level-1 slot: batched openings recorded [(1, [0])]
+BUILD level-1 slot circuit 9.47s wall 8.17s cpu, 7177 MB
+STAT level-1 slot (verifier of a level-0 node proof, wiring claim deferred): gates 11766227 AND 2855641 IMUL 0 BMUL 874420 ZERO 1442174 rows(AND+BMUL+ZERO) 5172235 words: const 4314 inout 908 witness 73920 internal 5419147
+SLOT constraint system 1165622796 bytes; 276 claim words after the child's 632 public words
+WITNESS level-1 slot: 7472 MB
+REFUSED by the slot: a changed carried claim of the child, a changed child proof
+          8198569984  maximum resident set size
+         10039419976  peak memory footprint
+heavy slot done: rc 0, peak 9106 MB, 20 s
+=== 2026-11-19T20:02:06Z UNTIMED heavy: target/release/examples/recbench lnode 1 target/c1 3 1 1 ; load averages: 16.91 19.23 19.14
+heavy slot: b2-c1-lnode1, load 16.91, free 72%
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519], variables [57, 29, 28, 36, 68]; 4876 MB
+BUILD level-1 node a=1: 4757 MB; main circuit rows AND 393007 BMUL 2693 ZERO 94405; whole AND 3248648 BMUL 877113 ZERO 1536579; public words 908
+BATCH main witness with 5 batching sumchecks over 1 slots: 9.68s wall, 23.84 core-seconds, 4078 MB
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+OUTER level-1 setup 1.01s wall 1.25s cpu, 6378 MB
+OUTER level-1 a=1 rate 1/8: prove 2.17s wall, 5.13 core-seconds, proof 581856 bytes, 908 public words (7264 bytes); 7931 MB resident after
+BR-1 node proof of level 1: batched openings [(1, [0])]
+VERIFY level-1 a=1 as a final proof: accepted (own proof 230.7 ms, 5 carried claims 6525.4 ms, tables built one at a time: not a timing); REFUSED a changed claim word, a changed proof byte; 5068 MB
+          8981364736  maximum resident set size
+          9531727336  peak memory footprint
+heavy slot done: rc 0, peak 9080 MB, 61 s
+=== 2026-11-19T20:03:11Z UNTIMED heavy: target/release/examples/recbench lslot 2 target/c1 3 1 1 ; load averages: 15.88 18.60 18.92
+heavy slot: b2-c1-lslot2, load 15.88, free 73%
+CHILD verifier of level 1 (no wiring matrix) set up, 3671 MB
+BR-5 level-2 slot: batched openings recorded [(1, [0])]
+BUILD level-2 slot circuit 9.89s wall 9.01s cpu, 7158 MB
+STAT level-2 slot (verifier of a level-1 node proof, wiring claim deferred): gates 11904744 AND 2881409 IMUL 0 BMUL 877998 ZERO 1451042 rows(AND+BMUL+ZERO) 5210449 words: const 5332 inout 1184 witness 74196 internal 5460663
+SLOT constraint system 1171834064 bytes; 276 claim words after the child's 908 public words
+WITNESS level-2 slot: 7082 MB
+REFUSED by the slot: a changed carried claim of the child, a changed child proof
+          8661106688  maximum resident set size
+         12215708112  peak memory footprint
+heavy slot done: rc 0, peak 11264 MB, 24 s
+=== 2026-11-19T20:03:35Z UNTIMED heavy: target/release/examples/recbench lnode 2 target/c1 3 1 1 1 ; load averages: 15.08 18.19 18.76
+heavy slot: b2-c1-lnode2, load 15.08, free 70%
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519, 87462937], variables [57, 29, 28, 36, 68, 68]; 4396 MB
+BUILD level-2 node a=1: 4326 MB; main circuit rows AND 513446 BMUL 3509 ZERO 123454; whole AND 3394855 BMUL 881507 ZERO 1574496; public words 1184
+BATCH main witness with 6 batching sumchecks over 1 slots: 17.56s wall, 45.38 core-seconds, 6193 MB
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+OUTER level-2 setup 1.07s wall 1.27s cpu, 7729 MB
+OUTER level-2 a=1 rate 1/8: prove 2.81s wall, 5.03 core-seconds, proof 580800 bytes, 1184 public words (9472 bytes); 6580 MB resident after
+BR-1 node proof of level 2: batched openings [(1, [0])]
+VERIFY level-2 a=1 as a final proof: accepted (own proof 271.3 ms, 6 carried claims 14606.8 ms, tables built one at a time: not a timing); REFUSED a changed claim word, a changed proof byte; 6175 MB
+          8709767168  maximum resident set size
+         13689121088  peak memory footprint
+heavy slot done: rc 0, peak 12288 MB, 109 s
+### NOTE: the two level-2 runs above passed 12 GB of physical footprint (12.2 and 13.7 GB): over the heavy slot's limit. recbench was changed (lverify as its own process; the lower levels' families dropped before the outer prover; n_vars cached) and level 2 is run again below.
+=== 2026-11-19T20:06:59Z UNTIMED heavy: target/release/examples/recbench lslot 2 target/c1 3 1 1 ; load averages: 15.73 17.43 18.34
+heavy slot: b2-c1-lslot2, load 15.73, free 77%
+CHILD verifier of level 1 (no wiring matrix) set up, 3666 MB
+BR-5 level-2 slot: batched openings recorded [(1, [0])]
+BUILD level-2 slot circuit 10.52s wall 8.17s cpu, 8583 MB
+STAT level-2 slot (verifier of a level-1 node proof, wiring claim deferred): gates 11904744 AND 2881409 IMUL 0 BMUL 877998 ZERO 1451042 rows(AND+BMUL+ZERO) 5210449 words: const 5332 inout 1184 witness 74196 internal 5460663
+SLOT constraint system 1171834064 bytes; 276 claim words after the child's 908 public words
+WITNESS level-2 slot: 8392 MB
+REFUSED by the slot: a changed carried claim of the child, a changed child proof
+          9460826112  maximum resident set size
+         11558234120  peak memory footprint
+heavy slot done: rc 0, peak 10240 MB, 26 s
+=== 2026-11-19T20:07:25Z UNTIMED heavy: target/release/examples/recbench lnode 2 target/c1 3 1 1 1 ; load averages: 17.27 17.64 18.38
+heavy slot: b2-c1-lnode2, load 17.27, free 73%
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519, 87462937], variables [57, 29, 28, 36, 68, 68]; 4214 MB
+BUILD level-2 node a=1: 4103 MB; main circuit rows AND 513446 BMUL 3509 ZERO 123454; whole AND 3394855 BMUL 881507 ZERO 1574496; public words 1184
+BATCH main witness with 6 batching sumchecks over 1 slots: 21.02s wall, 42.94 core-seconds, 6796 MB
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+OUTER level-2 setup 1.31s wall 1.37s cpu, 6756 MB
+OUTER level-2 a=1 rate 1/8: prove 2.53s wall, 4.73 core-seconds, proof 580864 bytes, 1184 public words (9472 bytes); 6698 MB resident after
+          7690289152  maximum resident set size
+          8560532152  peak memory footprint
+heavy slot done: rc 0, peak 8015 MB, 102 s
+=== 2026-11-19T20:09:07Z UNTIMED heavy: target/release/examples/recbench lverify 2 target/c1 3 1 1 1 ; load averages: 27.78 20.95 19.56
+heavy slot: b2-c1-lverify2, load 27.78, free 75%
+BR-1 node proof of level 2: batched openings [(1, [0])]
+VERIFY level-2 a=1 as a final proof: accepted (own proof 394.7 ms, 6 carried claims 15229.9 ms, tables built one at a time: not a timing); REFUSED a changed claim word, a changed proof byte; 6584 MB
+          6904922112  maximum resident set size
+          8090409320  peak memory footprint
+heavy slot done: rc 0, peak 7670 MB, 34 s
+=== 2026-11-19T20:09:49Z UNTIMED heavy: target/release/examples/recbench lslot 3 target/c1 3 1 1 1 ; load averages: 28.41 22.04 20.02
+heavy slot: b2-c1-lslot3, load 28.41, free 72%
+CHILD verifier of level 2 (no wiring matrix) set up, 4023 MB
+BR-5 level-3 slot: batched openings recorded [(1, [0])]
+BUILD level-3 slot circuit 10.44s wall 8.29s cpu, 8481 MB
+STAT level-3 slot (verifier of a level-2 node proof, wiring claim deferred): gates 11951486 AND 2895253 IMUL 0 BMUL 878004 ZERO 1455864 rows(AND+BMUL+ZERO) 5229121 words: const 7315 inout 1460 witness 74472 internal 5479065
+SLOT constraint system 1174723684 bytes; 276 claim words after the child's 1184 public words
+WITNESS level-3 slot: 7628 MB
+REFUSED by the slot: a changed carried claim of the child, a changed child proof
+          8962719744  maximum resident set size
+         11075118128  peak memory footprint
+heavy slot done: rc 0, peak 9928 MB, 28 s
+=== 2026-11-19T20:10:17Z UNTIMED heavy: target/release/examples/recbench lnode 3 target/c1 3 1 1 1 1 ; load averages: 25.28 21.94 20.06
+heavy slot: b2-c1-lnode3, load 25.28, free 70%
+BATCH families: terms [2882692, 328033, 995, 590567, 93391519, 87462937, 90497437], variables [57, 29, 28, 36, 68, 68, 68]; 5185 MB
+BUILD level-3 node a=1: 4760 MB; main circuit rows AND 634249 BMUL 4325 ZERO 152623; whole AND 3529502 BMUL 882329 ZERO 1608487; public words 1460
+BATCH main witness with 7 batching sumchecks over 1 slots: 40.72s wall, 63.17 core-seconds, 6123 MB
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+OUTER level-3 setup 2.50s wall 1.55s cpu, 5957 MB
+OUTER level-3 a=1 rate 1/8: prove 4.31s wall, 4.83 core-seconds, proof 580544 bytes, 1460 public words (11680 bytes); 6219 MB resident after
+          6871449600  maximum resident set size
+         12004271464  peak memory footprint
+heavy slot done: rc 0, peak 11264 MB, 221 s
+=== 2026-11-19T20:13:58Z UNTIMED heavy: target/release/examples/recbench lverify 3 target/c1 3 1 1 1 1 ; load averages: 95.32 56.53 34.98
+refused: load 95.32 above 30 (HEAVY_UNTIMED=1 allows up to 30 for runs whose timings are discarded)
+=== 2026-11-19T20:51:34Z UNTIMED heavy (rc 101, after 8 refusals): target/release/examples/recbench lverify 3 target/c1 3 1 1 1 1 ; load averages: 25.86 49.66 53.64
+heavy slot: b2-c1-lverify3, load 27.42, free 81%
+thread 'main' (16132995) panicked at examples/recbench.rs:223:5:
+          3039592448  maximum resident set size
+          2972584648  peak memory footprint
+heavy slot done: rc 101, peak 1497 MB, 4 s
+=== 2026-11-19T20:51:43Z UNTIMED heavy (rc 0, after 0 refusals): target/release/deps/zk_recursion_leaf-7ea1d3f22973d7a2 --test-threads 1 --include-ignored ; load averages: 24.57 48.60 53.22
+heavy slot: b2-c1-test-zk_recursion_leaf, load 25.86, free 81%
+test the_bundle_side_circuit_accepts_a_real_zero_knowledge_leaf_proof ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.86s
+          4904288256  maximum resident set size
+          4841361512  peak memory footprint
+heavy slot done: rc 0, peak 3300 MB, 8 s
+### NOTE: the lverify 3 run above (rc 101) used a recbench that a default-features 'cargo test' had rebuilt for the pin's field; it is not a result. recbench was rebuilt with cat1t,blake3 and the run repeated below. The zk_recursion_leaf result above is the cat1t,blake3 test binary's.
+=== 2026-11-19T20:54:38Z UNTIMED heavy (rc 0, after 0 refusals): target/release/examples/recbench lverify 3 target/c1 3 1 1 1 1 ; load averages: 30.39 38.59 48.00
+heavy slot: b2-c1-lverify3, load 24.59, free 80%
+BR-1 node proof of level 3: batched openings [(1, [0])]
+VERIFY level-3 a=1 as a final proof: accepted (own proof 378.6 ms, 7 carried claims 31236.7 ms, tables built one at a time: not a timing); REFUSED a changed claim word, a changed proof byte; 6247 MB
+          7049117696  maximum resident set size
+          9504480648  peak memory footprint
+heavy slot done: rc 0, peak 9064 MB, 66 s
+=== 2026-11-19T20:55:07Z UNTIMED heavy (rc 0, after 1 refusals): target/release/deps/zk_recursion_leaf-7ea1d3f22973d7a2 --test-threads 1 --include-ignored ; load averages: 26.06 36.71 46.99
+heavy slot: b2-c1-test-zk_recursion_leaf, load 26.87, free 72%
+test the_bundle_side_circuit_accepts_a_real_zero_knowledge_leaf_proof ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.77s
+          4902207488  maximum resident set size
+          4835381376  peak memory footprint
+heavy slot done: rc 0, peak 3731 MB, 9 s
+=== 2026-11-19T20:56:04Z UNTIMED heavy (rc 0, after 0 refusals): target/release/deps/zk_statistics-eb605923f6ed396d --test-threads 1 --include-ignored ; load averages: 22.54 33.83 45.26
+heavy slot: b2-c1-test-zk_statistics, load 26.06, free 73%
+test proof_bits_do_not_depend_on_the_witness ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 55.59s
+          1104609280  maximum resident set size
+          1031849184  peak memory footprint
+heavy slot done: rc 0, peak 951 MB, 57 s
+=== 2026-11-19T20:56:36Z UNTIMED heavy (rc 0, after 0 refusals): target/release/deps/zk_pad_rank-23424ecde3e49686 --test-threads 1 --include-ignored ; load averages: 19.91 32.15 44.26
+heavy slot: b2-c1-test-zk_pad_rank, load 22.54, free 75%
+test pad_is_independent_at_leaf_size_rate_eighth ... ok
+test pad_is_independent_at_leaf_size_rate_half ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 31.09s
+          6921895936  maximum resident set size
+         13601482736  peak memory footprint
+heavy slot done: rc 0, peak 12288 MB, 32 s
+=== 2026-11-19T20:56:50Z UNTIMED heavy (rc 137, after 0 refusals): target/release/examples/recbench node0 3 target/c1 3 2 verify ; load averages: 20.12 31.59 43.84
+heavy slot: b2-c1-node0-3, load 19.91, free 76%
+BATCH families of the leaf key built in 0.56s: terms [2882692, 328033, 995, 590567], variables [57, 29, 28, 36]; 281 MB
+BUILD node0 k=3: 2.13s, 6378 MB; main circuit rows AND 317935 BMUL 3203 ZERO 79517; whole AND 11822829 BMUL 3038828 ZERO 5910510; public words 632
+BATCH main witness with the four batching sumchecks over 3 slots: 0.45s wall, 1.03 core-seconds, 6466 MB
+BATCH the four carried claims hold; checked natively in 134.5 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 5.21s wall 4.40s cpu, 9683 MB
+KILLED: 17408 MB over 12288 MB
+ALLDONE
+### NOTE: zk_pad_rank passed with a peak footprint of 12.67 GiB, over the 12 GiB limit (not killed: the guard samples once a second). node0 K=3 was killed at 17.4 GiB: K above 1 does not fit this machine at category 1.

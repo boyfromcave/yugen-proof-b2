@@ -1,0 +1,8 @@
+guard: 26.34 41.31 32.25 load before; limit 5800 MB
+test pad_is_independent_at_leaf_size_rate_eighth ... PADRANK rate 1/8 round 0 log_len 17 q 192: rank 192 at 0..q and 6 random sets; unrelabeled rank at 0..q 0
+PADRANK rate 1/8 round 1 log_len 18 q 192: rank 192 at 0..q and 6 random sets; unrelabeled rank at 0..q 0
+test pad_is_independent_at_leaf_size_rate_half ... PADRANK rate 1/2 round 0 log_len 17 q 385: rank 385 at 0..q and 6 random sets; unrelabeled rank at 0..q 1
+PADRANK rate 1/2 round 1 log_len 18 q 385: rank 385 at 0..q and 6 random sets; unrelabeled rank at 0..q 0
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 29.72s
+guard: peak 798 MB (largest single process, sampled 10/s); exit 0
+             1097992  peak memory footprint

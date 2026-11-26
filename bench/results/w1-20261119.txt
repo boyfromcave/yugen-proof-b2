@@ -1,0 +1,204 @@
+=== 2026-11-19T17:06:48Z target/release/examples/leafbench prove 3 zkpub 5 (threads 1); load averages: 5.27 13.39 41.85
+guard: 5.27 13.39 41.85 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+WRAPPER derive_public true: mul constraints 131072 (log 17), public 2^11 (constants 255, inout 1075, derived 134), precommit 503 (2^10), private 98354 (2^17)
+SETUP build 0.185s fill 0.006s setup 0.188s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 7 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 36 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 18 elements, 116 indices
+ROW Pin96 queries 116 field 128 bits; verifier sampled 170 field elements and 116 query indices
+PROVE rate 1/8 zk threads 1: prove median 0.262s (first 0.283s, min 0.259s) verify median 24.11ms proof 283152 B rss-end 678 MB
+           651019152  peak memory footprint
+guard: peak 678 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T17:06:50Z target/release/examples/leafbench prove 3 zkpub 5 (threads 4); load averages: 5.27 13.39 41.85
+guard: 5.27 13.39 41.85 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+WRAPPER derive_public true: mul constraints 131072 (log 17), public 2^11 (constants 255, inout 1075, derived 134), precommit 503 (2^10), private 98354 (2^17)
+SETUP build 0.187s fill 0.006s setup 0.186s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 7 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 36 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 18 elements, 116 indices
+ROW Pin96 queries 116 field 128 bits; verifier sampled 170 field elements and 116 query indices
+PROVE rate 1/8 zk threads 4: prove median 0.115s (first 0.127s, min 0.113s) verify median 23.60ms proof 283152 B rss-end 684 MB
+           657228688  peak memory footprint
+guard: peak 684 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T17:06:51Z target/release/examples/leafbench prove 3 zkpub 5 (threads 10); load averages: 5.27 13.39 41.85
+guard: 5.27 13.39 41.85 load before; limit 5600 MB
+STAT wallet/mode0: AND 112710 IMUL 0 BMUL 0 ZERO 18700 rows(AND+BMUL+ZERO) 131410 words: const 877 inout 36 witness 1493 internal 129191
+WRAPPER derive_public true: mul constraints 131072 (log 17), public 2^11 (constants 255, inout 1075, derived 134), precommit 503 (2^10), private 98354 (2^17)
+SETUP build 0.183s fill 0.006s setup 0.196s
+ROW phase inner: IntMul reduction: 0 elements, 0 indices
+ROW phase inner: BinMul reduction: 0 elements, 0 indices
+ROW phase inner: BitAnd reduction (univariate skip, sumcheck, re-randomisation): 33 elements, 0 indices
+ROW phase inner: Zero reduction (point extension): 0 elements, 0 indices
+ROW phase inner: shift reduction: 58 elements, 0 indices
+ROW phase inner: public input (ring switch and sumcheck): 16 elements, 0 indices
+ROW phase inner: ring switch of the trace claim: 7 elements, 0 indices
+ROW phase wrapper: IronSpartan verifier: 36 elements, 0 indices
+ROW phase opening: relation batch (mu) and mask (gamma): 2 elements, 0 indices
+ROW phase opening: sumcheck and fold rounds, query indices: 18 elements, 116 indices
+ROW Pin96 queries 116 field 128 bits; verifier sampled 170 field elements and 116 query indices
+PROVE rate 1/8 zk threads 10: prove median 0.093s (first 0.109s, min 0.091s) verify median 24.10ms proof 283152 B rss-end 686 MB
+           659997608  peak memory footprint
+guard: peak 686 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T17:06:52Z target/release/examples/recbench proofs 4 3 target/w1 (threads 10); load averages: 6.13 13.43 41.69
+guard: 6.13 13.43 41.69 load before; limit 5600 MB
+PROOFS 4 written
+           604046224  peak memory footprint
+guard: peak 638 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T17:06:54Z target/release/examples/recbench census 3 pub (threads 10); load averages: 6.13 13.43 41.69
+guard: 6.13 13.43 41.69 load before; limit 5600 MB
+CENSUS rate 1/8 derive_public true: 116 queries, fold arities [4, 4, 3], log batch 2, log len 22
+CENSUS gates {"AssertEq": 4792, "AssertZero": 950, "Band": 717416, "Bmul": 23389, "Bxor": 3551009, "BxorMulti": 478, "Hint": 220, "Iadd32": 2403900, "Select": 493000, "Shift": 3355014}; AND-row gates (Band + Iadd32) 3121316, BMUL-row gates (Select + Bmul) 516389; 1861 MB
+          1886832608  peak memory footprint
+guard: peak 1861 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T17:06:59Z b2-w1-slot: /usr/bin/time -l target/release/examples/recbench slot 3 target/w1 4 (try 1, exit 0)
+heavy slot: b2-w1-slot, load 6.13, free 82%
+PASSES off: fusion,cse
+LEAF verifier set up, 284 MB
+BUILD slot circuit 1.89s wall 1.89s cpu, 3607 MB
+STAT slot (leaf verifier, pin's wrapper layout, four claims deferred): gates 10550438 AND 3106402 IMUL 0 BMUL 516355 ZERO 9269075 rows(AND+BMUL+ZERO) 12891832 words: const 2474 inout 270 witness 35484 internal 12911623
+DEFERRED 234 public words after the 36 statement words
+SLOT constraint system 729144170 bytes
+DEFERRED claims checked natively in 18.1 ms
+WITNESS slot 0: 0.04s, 3657 MB
+WITNESS slot 1: 0.03s, 3657 MB
+WITNESS slot 2: 0.03s, 3657 MB
+WITNESS slot 3: 0.03s, 3657 MB
+          3928195072  maximum resident set size
+          3864481104  peak memory footprint
+heavy slot done: rc 0, peak 3747 MB, 4 s
+=== 2026-11-19T17:06:59Z target/release/examples/recbench slotmeta 3 target/w1 (threads 10); load averages: 5.88 13.25 41.47
+guard: 5.88 13.25 41.47 load before; limit 5600 MB
+SLOT claim layout: inner inputs 57, r_x 17, points [11, 10, 17]; 1079 MB
+          1403078144  peak memory footprint
+guard: peak 1267 MB (largest single process, sampled 10/s); exit 0
+=== 2026-11-19T17:07:06Z b2-w1-node0-1: /usr/bin/time -l target/release/examples/recbench node0 1 target/w1 3 4 verify (try 1, exit 0)
+heavy slot: b2-w1-node0-1, load 5.88, free 80%
+PASSES off: fusion,cse
+BATCH families of the leaf key built in 0.36s: terms [2882692, 164193, 995, 295399], variables [57, 28, 27, 34]; 321 MB
+BUILD node0 k=1: 0.38s, 3148 MB; main circuit rows AND 127977 BMUL 457 ZERO 373767; whole AND 3234379 BMUL 516812 ZERO 9642842; public words 310
+BATCH main witness with the four batching sumchecks over 1 slots: 0.03s wall, 0.24 core-seconds, 3354 MB
+BATCH the four carried claims hold; checked natively in 4.8 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.51s wall 0.82s cpu, 4715 MB
+OUTER node0 k=1 rate 1/8: prove 1.11s wall, 4.88 core-seconds, proof 300768 bytes, 310 public words (2480 bytes); 5058 MB resident after
+VERIFY tables: one slot and main 47657950 terms, leaf families 3343279 terms; 6274 MB
+VERIFY node0 k=1 as a final proof, 1 thread(s): 105.2 ms = reduction 0.4 + own wiring 82.0 + opening 0.4 + four carried claims 22.3
+VERIFY node0 k=1 as a final proof, 4 thread(s): 30.3 ms = reduction 0.4 + own wiring 23.6 + opening 0.4 + four carried claims 5.9
+VERIFY refused: a changed carried claim word
+          6673629184  maximum resident set size
+          7522195288  peak memory footprint
+heavy slot done: rc 0, peak 6364 MB, 6 s
+=== 2026-11-19T17:07:16Z b2-w1-node0-2: /usr/bin/time -l target/release/examples/recbench node0 2 target/w1 3 4 verify (try 1, exit 0)
+heavy slot: b2-w1-node0-2, load 5.73, free 72%
+PASSES off: fusion,cse
+BATCH families of the leaf key built in 0.36s: terms [2882692, 164193, 995, 295399], variables [57, 28, 27, 34]; 320 MB
+BUILD node0 k=2: 0.60s, 3688 MB; main circuit rows AND 141311 BMUL 621 ZERO 414261; whole AND 7442017 BMUL 1041264 ZERO 26460552; public words 310
+BATCH main witness with the four batching sumchecks over 2 slots: 0.04s wall, 0.33 core-seconds, 3996 MB
+BATCH the four carried claims hold; checked natively in 4.3 ms (family evaluation, all threads); REFUSED a false claim in the last slot
+OUTER node0 setup 0.89s wall 1.54s cpu, 6857 MB
+OUTER node0 k=2 rate 1/8: prove 2.09s wall, 9.67 core-seconds, proof 323568 bytes, 310 public words (2480 bytes); 7839 MB resident after
+VERIFY tables: one slot and main 47843136 terms, leaf families 3343279 terms; 4560 MB
+VERIFY node0 k=2 as a final proof, 1 thread(s): 106.5 ms = reduction 0.4 + own wiring 82.5 + opening 0.5 + four carried claims 23.1
+VERIFY node0 k=2 as a final proof, 4 thread(s): 31.0 ms = reduction 0.4 + own wiring 24.2 + opening 0.5 + four carried claims 5.9
+VERIFY refused: a changed carried claim word
+          9050062848  maximum resident set size
+         12407842200  peak memory footprint
+heavy slot done: rc 0, peak 8471 MB, 10 s
+=== 2026-11-19T17:07:22Z b2-w1-mslot: /usr/bin/time -l target/release/examples/recbench mslot 1 3 target/w1 (try 1, exit 0)
+heavy slot: b2-w1-mslot, load 5.54, free 62%
+PASSES off: fusion,cse
+CHILD verifier (no wiring matrix) set up, 1883 MB
+BUILD level-1 slot circuit 1.80s wall 1.80s cpu, 4830 MB
+STAT level-1 slot (verifier of a level-0 node proof, wiring claim deferred): gates 10791924 AND 3168366 IMUL 0 BMUL 473071 ZERO 9516000 rows(AND+BMUL+ZERO) 13157437 words: const 2957 inout 454 witness 37906 internal 13184330
+SLOT constraint system 739772254 bytes; 144 claim words after the child's 310 public words
+WITNESS slot 0: 0.03s, 4949 MB
+REFUSED by the slot: a changed carried claim of the child, a changed child proof
+          5257674752  maximum resident set size
+          4725903632  peak memory footprint
+heavy slot done: rc 0, peak 5014 MB, 5 s
+=== 2026-11-19T17:07:33Z b2-w1-node1-1: /usr/bin/time -l target/release/examples/recbench node1 1 1 3 target/w1 3 (try 1, exit 0)
+heavy slot: b2-w1-node1-1, load 5.18, free 63%
+PASSES off: fusion,cse
+BATCH families: terms [2882692, 164193, 995, 295399, 47657950], variables [57, 28, 27, 34, 71]; 2641 MB
+BUILD node1 a=1: 4437 MB; main circuit rows AND 190879 BMUL 674 ZERO 555194; whole AND 3359245 BMUL 473745 ZERO 10071194; public words 454
+BATCH main witness with five batching sumchecks over 1 slots: 0.53s wall, 4.81 core-seconds, 4953 MB
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+OUTER node1 setup 0.40s wall 0.75s cpu, 6135 MB
+OUTER node1 a=1 lift=false rate 1/8: prove 0.97s wall, 5.13 core-seconds, proof 300768 bytes, 454 public words (3632 bytes); 6588 MB resident after
+VERIFY node1 a=1 as a final proof, 1 thread(s): 193.3 ms, of which own wiring 86.7, four leaf claims 22.8, level-0 wiring claim 82.9
+VERIFY node1 a=1 as a final proof, 4 thread(s): 62.4 ms, of which own wiring 27.3, four leaf claims 6.8, level-0 wiring claim 27.3
+VERIFY refused: a changed level-0 claim word
+          7973421056  maximum resident set size
+          9351912720  peak memory footprint
+heavy slot done: rc 0, peak 7332 MB, 11 s
+=== 2026-11-19T17:07:45Z b2-w1-node1-1x: /usr/bin/time -l target/release/examples/recbench node1 1 1 3 target/w1 3 expanded (try 1, exit 0)
+heavy slot: b2-w1-node1-1x, load 5.39, free 63%
+PASSES off: fusion,cse
+BATCH families: terms [2882692, 164193, 995, 295399, 47657950], variables [57, 28, 27, 34, 71]; 2833 MB
+BUILD node1 a=1: 4500 MB; main circuit rows AND 190879 BMUL 674 ZERO 555194; whole AND 3359245 BMUL 473745 ZERO 10071194; public words 454
+BATCH main witness with five batching sumchecks over 1 slots: 0.51s wall, 4.89 core-seconds, 4811 MB
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+OUTER node1 setup 0.38s wall 0.72s cpu, 6205 MB
+OUTER node1 a=1 lift=false rate 1/8: prove 0.94s wall, 5.12 core-seconds, proof 300768 bytes, 454 public words (3632 bytes); 6795 MB resident after
+VERIFY node1 a=1 as a final proof, 1 thread(s): 191.6 ms, of which own wiring 85.6, four leaf claims 23.1, level-0 wiring claim 82.0
+VERIFY node1 a=1 as a final proof, 4 thread(s): 56.7 ms, of which own wiring 24.9, four leaf claims 6.8, level-0 wiring claim 24.0
+VERIFY refused: a changed level-0 claim word
+          8175632384  maximum resident set size
+          9371131176  peak memory footprint
+heavy slot done: rc 0, peak 7486 MB, 12 s
+=== 2026-11-19T17:08:03Z b2-w1-node1-2: /usr/bin/time -l target/release/examples/recbench node1 2 1 3 target/w1 3 (try 1, exit 0)
+heavy slot: b2-w1-node1-2, load 4.86, free 63%
+PASSES off: fusion,cse
+BATCH families: terms [2882692, 164193, 995, 295399, 47657950], variables [57, 28, 27, 34, 71]; 2637 MB
+BUILD node1 a=2: 4998 MB; main circuit rows AND 213723 BMUL 914 ZERO 622900; whole AND 7576393 BMUL 998273 ZERO 26916116; public words 454
+BATCH main witness with five batching sumchecks over 2 slots: 0.77s wall, 6.93 core-seconds, 5552 MB
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+OUTER node1 setup 1.15s wall 1.84s cpu, 7017 MB
+OUTER node1 a=2 lift=false rate 1/8: prove 3.12s wall, 12.79 core-seconds, proof 323568 bytes, 454 public words (3632 bytes); 4885 MB resident after
+VERIFY node1 a=2 as a final proof, 1 thread(s): 190.8 ms, of which own wiring 85.3, four leaf claims 22.1, level-0 wiring claim 82.4
+VERIFY node1 a=2 as a final proof, 4 thread(s): 55.8 ms, of which own wiring 24.6, four leaf claims 6.3, level-0 wiring claim 23.8
+VERIFY refused: a changed level-0 claim word
+          8579039232  maximum resident set size
+         14902226104  peak memory footprint
+heavy slot done: rc 0, peak 8169 MB, 18 s
+=== 2026-11-19T17:08:20Z b2-w1-node1-2l: /usr/bin/time -l target/release/examples/recbench node1 2 1 3 target/w1 3 lift (try 1, exit 0)
+heavy slot: b2-w1-node1-2l, load 4.98, free 61%
+PASSES off: fusion,cse
+BATCH families: terms [2882692, 164193, 995, 295399, 47657950], variables [57, 28, 27, 34, 71]; 2638 MB
+BUILD node1 a=2: 4999 MB; main circuit rows AND 213723 BMUL 914 ZERO 622900; whole AND 7576393 BMUL 998273 ZERO 26916116; public words 454
+BATCH main witness with five batching sumchecks over 2 slots: 0.77s wall, 7.03 core-seconds, 5550 MB
+REFUSED by main: a changed proof-count cell, a changed depth cell, a false wiring claim of the child proof
+OUTER node1 setup 0.95s wall 1.63s cpu, 8043 MB
+OUTER node1 a=2 lift=true rate 1/8: prove 2.06s wall, 9.68 core-seconds, proof 323568 bytes, 454 public words (3632 bytes); 7460 MB resident after
+VERIFY node1 a=2 as a final proof, 1 thread(s): 191.9 ms, of which own wiring 85.5, four leaf claims 23.1, level-0 wiring claim 82.4
+VERIFY node1 a=2 as a final proof, 4 thread(s): 58.9 ms, of which own wiring 26.5, four leaf claims 6.6, level-0 wiring claim 24.8
+VERIFY refused: a changed level-0 claim word
+          8956624896  maximum resident set size
+         14896852128  peak memory footprint
+heavy slot done: rc 0, peak 8192 MB, 17 s
+=== 2026-11-19T17:08:20Z done
+t4: heavy slot: b2-w1-node0-1-t4, load 5.65, free 73%
+t4: BATCH main witness with the four batching sumchecks over 1 slots: 0.14s wall, 0.26 core-seconds, 3362 MB
+t4: OUTER node0 k=1 rate 1/8: prove 1.48s wall, 3.75 core-seconds, proof 300768 bytes, 310 public words (2480 bytes); 4293 MB resident after
+t4:           7023761144  peak memory footprint
+t4: heavy slot done: rc 0, peak 4839 MB, 6 s
+t1: heavy slot: b2-w1-node0-1-t1, load 6.31, free 70%
+t1: BATCH main witness with the four batching sumchecks over 1 slots: 0.27s wall, 0.22 core-seconds, 3361 MB
+t1: OUTER node0 k=1 rate 1/8: prove 3.66s wall, 3.24 core-seconds, proof 300768 bytes, 310 public words (2480 bytes); 6707 MB resident after
+t1:           7495292736  peak memory footprint
+t1: heavy slot done: rc 0, peak 6703 MB, 8 s

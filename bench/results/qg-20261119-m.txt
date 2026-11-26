@@ -1,0 +1,20 @@
+=== 2026-11-19T23:31:46Z UNTIMED qslot1 (rc 0, after 0 refusals):RAYON_NUM_THREADS=3 RECBENCH_DIRECT=1 RECBENCH_QCHECK=1 target/release/examples/recbench qslot 1 target/c1 3 1 1 ; load averages: 38.74 40.33 27.45
+UNTIMED run: timings from this run are void and must not be reported
+heavy slot: qslot1, load 29.42, free 73%
+QBUILD level-1 slot with query groups: 7.77s wall 3.38s cpu, 1880 MB
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 4796723 AND 923273 IMUL 0 BMUL 138970 ZERO 337293 rows(AND+BMUL+ZERO) 1399536 words: const 4314 inout 908 witness 12144 internal 1536734
+STAT level-1 query group (2 queries): gates 75948 AND 21008 IMUL 0 BMUL 8122 ZERO 12027 rows(AND+BMUL+ZERO) 41157 words: const 220 inout 3162 witness 680 internal 42469
+QSLOT level-1: 184 queries in 92 groups; shared words 3160; group block 2^16 words, rows 2^[14, 15, 0, 13]; slot AND 3926169 BMUL 892564 ZERO 1840264 words 7555805 (inout 908); terms: group 643523 residue 19870211
+QWITNESS level-1 slot (residue replay and 92 group witnesses): 0.14s wall, 0.07 core-seconds, 3310 MB
+QSLOT holds on the replayed child proof; REFUSED: a changed carried claim, a changed proof byte, a changed opening byte
+QSHAPE level-1 node a=1: built 4.89s wall 2.32 core-seconds; 69 variables (words 2^23, rows 2^23); terms read 28200211 = group 643523 + residue 19870211 + main 8565381; block 2^23 words, rows 2^[21, 22, 0, 20]; main rows AND 393007 BMUL 2693 ZERO 94405
+QCHECK the nested shape equals the whole system's wiring at a random point (28200211 terms against 85507370)
+QEVAL level-1 node shape, 3 threads: 170.6 ms best of [183.9235, 429.062458, 208.8525, 170.583709, 183.529959]
+QBATCH level-1 node shape, 1 claims: 1.191s wall, 2.050 core-seconds (2.050 a claim)
+QBATCH level-1 node shape, 4 claims: 3.885s wall, 6.490 core-seconds (1.622 a claim)
+FOOTPRINT at exit 0.06 GiB, largest of the process 5.57 GiB
+       48.90 real        27.16 user         5.32 sys
+          5733040128  maximum resident set size
+          5981738624  peak memory footprint
+heavy slot done: rc 0, peak 5241 MB, 50 s
+DONE q1 2026-11-19T23:31:46Z

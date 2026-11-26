@@ -1,0 +1,169 @@
+guard: 7.20 9.65 13.56 load before; limit 5800 MB
+PASSES off: none (fused circuit: true)
+ZKREC-CENSUS total before fusion: AND 267217 BMUL 1865 IMUL 0 LINEAR 903867 ZERO 7535
+ZKREC-CENSUS op AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 7042
+ZKREC-CENSUS op AssertNonZero: AND 1 BMUL 0 IMUL 0 LINEAR 0 ZERO 1
+ZKREC-CENSUS op AssertZero: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 492
+ZKREC-CENSUS op Band: AND 40430 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Bmul: AND 0 BMUL 1864 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Bor: AND 3 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 414030 ZERO 0
+ZKREC-CENSUS op BxorMulti: AND 0 BMUL 0 IMUL 0 LINEAR 19202 ZERO 0
+ZKREC-CENSUS op Fax: AND 92682 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Iadd32: AND 134100 BMUL 0 IMUL 0 LINEAR 134100 ZERO 0
+ZKREC-CENSUS op IcmpEq: AND 1 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Select: AND 0 BMUL 1 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Shift: AND 0 BMUL 0 IMUL 0 LINEAR 336535 ZERO 0
+ZKREC-CENSUS path : AND 10501 BMUL 1865 IMUL 0 LINEAR 59452 ZERO 497
+ZKREC-CENSUS path .bind_public_elem: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 628
+ZKREC-CENSUS path .compress: AND 162708 BMUL 0 IMUL 0 LINEAR 508498 ZERO 6408
+ZKREC-CENSUS path .keccak_f: AND 89745 BMUL 0 IMUL 0 LINEAR 322555 ZERO 0
+ZKREC-CENSUS path .leaf: AND 1783 BMUL 0 IMUL 0 LINEAR 6542 ZERO 2
+ZKREC-CENSUS path .spbcs_message: AND 2480 BMUL 0 IMUL 0 LINEAR 6820 ZERO 0
+ZKREC-CENSUS path+op  AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 5
+ZKREC-CENSUS path+op  AssertZero: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 492
+ZKREC-CENSUS path+op  Band: AND 9342 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op  Bmul: AND 0 BMUL 1864 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op  Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 20376 ZERO 0
+ZKREC-CENSUS path+op  BxorMulti: AND 0 BMUL 0 IMUL 0 LINEAR 241 ZERO 0
+ZKREC-CENSUS path+op  Fax: AND 1158 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op  IcmpEq: AND 1 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op  Select: AND 0 BMUL 1 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op  Shift: AND 0 BMUL 0 IMUL 0 LINEAR 38835 ZERO 0
+ZKREC-CENSUS path+op .bind_public_elem AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 628
+ZKREC-CENSUS path+op .compress AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 6408
+ZKREC-CENSUS path+op .compress Band: AND 28608 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .compress Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 187957 ZERO 0
+ZKREC-CENSUS path+op .compress Iadd32: AND 134100 BMUL 0 IMUL 0 LINEAR 134100 ZERO 0
+ZKREC-CENSUS path+op .compress Shift: AND 0 BMUL 0 IMUL 0 LINEAR 186441 ZERO 0
+ZKREC-CENSUS path+op .keccak_f Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 199175 ZERO 0
+ZKREC-CENSUS path+op .keccak_f BxorMulti: AND 0 BMUL 0 IMUL 0 LINEAR 18600 ZERO 0
+ZKREC-CENSUS path+op .keccak_f Fax: AND 89745 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .keccak_f Shift: AND 0 BMUL 0 IMUL 0 LINEAR 104780 ZERO 0
+ZKREC-CENSUS path+op .leaf AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 1
+ZKREC-CENSUS path+op .leaf AssertNonZero: AND 1 BMUL 0 IMUL 0 LINEAR 0 ZERO 1
+ZKREC-CENSUS path+op .leaf Bor: AND 3 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .leaf Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 4042 ZERO 0
+ZKREC-CENSUS path+op .leaf BxorMulti: AND 0 BMUL 0 IMUL 0 LINEAR 361 ZERO 0
+ZKREC-CENSUS path+op .leaf Fax: AND 1779 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .leaf Shift: AND 0 BMUL 0 IMUL 0 LINEAR 2139 ZERO 0
+ZKREC-CENSUS path+op .spbcs_message Band: AND 2480 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .spbcs_message Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 2480 ZERO 0
+ZKREC-CENSUS path+op .spbcs_message Shift: AND 0 BMUL 0 IMUL 0 LINEAR 4340 ZERO 0
+QROW rate 1/8: 184 queries, cap layer 7 (counted, not replayed)
+BR-4 node shape at rate 1/8: 184 queries, log_terminal_dim 7, fold arities [3, 3, 3, 2], index bits 21
+ZKREC-CENSUS total before fusion: AND 21008 BMUL 8122 IMUL 0 LINEAR 65427 ZERO 256
+ZKREC-CENSUS op AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 216
+ZKREC-CENSUS op AssertZero: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 40
+ZKREC-CENSUS op Bmul: AND 0 BMUL 1392 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 23706 ZERO 0
+ZKREC-CENSUS op Iadd32: AND 21008 BMUL 0 IMUL 0 LINEAR 21008 ZERO 0
+ZKREC-CENSUS op Select: AND 0 BMUL 6730 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Shift: AND 0 BMUL 0 IMUL 0 LINEAR 20713 ZERO 0
+ZKREC-CENSUS path : AND 0 BMUL 2386 IMUL 0 LINEAR 7814 ZERO 40
+ZKREC-CENSUS path .opening.verify_opening_2x: AND 0 BMUL 5080 IMUL 0 LINEAR 80 ZERO 40
+ZKREC-CENSUS path .opening.verify_opening_2x.climb: AND 13616 BMUL 656 IMUL 0 LINEAR 36904 ZERO 0
+ZKREC-CENSUS path .opening.verify_opening_2x.leaf: AND 0 BMUL 0 IMUL 0 LINEAR 1216 ZERO 0
+ZKREC-CENSUS path .opening.verify_opening_2x.leaf.blake3_chunk: AND 0 BMUL 0 IMUL 0 LINEAR 160 ZERO 0
+ZKREC-CENSUS path .opening.verify_opening_2x.leaf.blake3_chunk.blake3_chunk_compress: AND 7392 BMUL 0 IMUL 0 LINEAR 19253 ZERO 176
+ZKREC-CENSUS path+op  AssertZero: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 40
+ZKREC-CENSUS path+op  Bmul: AND 0 BMUL 1392 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op  Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 7660 ZERO 0
+ZKREC-CENSUS path+op  Select: AND 0 BMUL 994 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op  Shift: AND 0 BMUL 0 IMUL 0 LINEAR 154 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 40
+ZKREC-CENSUS path+op .opening.verify_opening_2x Select: AND 0 BMUL 5080 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x Shift: AND 0 BMUL 0 IMUL 0 LINEAR 80 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x.climb Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 10414 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x.climb Iadd32: AND 13616 BMUL 0 IMUL 0 LINEAR 13616 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x.climb Select: AND 0 BMUL 656 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x.climb Shift: AND 0 BMUL 0 IMUL 0 LINEAR 12874 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x.leaf Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 40 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x.leaf Shift: AND 0 BMUL 0 IMUL 0 LINEAR 1176 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x.leaf.blake3_chunk Shift: AND 0 BMUL 0 IMUL 0 LINEAR 160 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x.leaf.blake3_chunk.blake3_chunk_compress AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 176
+ZKREC-CENSUS path+op .opening.verify_opening_2x.leaf.blake3_chunk.blake3_chunk_compress Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 5592 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x.leaf.blake3_chunk.blake3_chunk_compress Iadd32: AND 7392 BMUL 0 IMUL 0 LINEAR 7392 ZERO 0
+ZKREC-CENSUS path+op .opening.verify_opening_2x.leaf.blake3_chunk.blake3_chunk_compress Shift: AND 0 BMUL 0 IMUL 0 LINEAR 6269 ZERO 0
+BR-5 level-1 slot with query groups: batched openings recorded [(1, [0])]
+ZKREC-CENSUS total before fusion: AND 607291 BMUL 159150 IMUL 0 LINEAR 2435903 ZERO 11260
+ZKREC-CENSUS op AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 11204
+ZKREC-CENSUS op AssertZero: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 56
+ZKREC-CENSUS op Band: AND 77872 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Bmul: AND 0 BMUL 159150 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 1275389 ZERO 0
+ZKREC-CENSUS op BxorMulti: AND 0 BMUL 0 IMUL 0 LINEAR 18840 ZERO 0
+ZKREC-CENSUS op Fax: AND 91275 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS op Iadd32: AND 438144 BMUL 0 IMUL 0 LINEAR 438144 ZERO 0
+ZKREC-CENSUS op Shift: AND 0 BMUL 0 IMUL 0 LINEAR 703530 ZERO 0
+ZKREC-CENSUS path : AND 21072 BMUL 159150 IMUL 0 LINEAR 664517 ZERO 56
+ZKREC-CENSUS path .bind_public_elem: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 276
+ZKREC-CENSUS path .compress: AND 292656 BMUL 0 IMUL 0 LINEAR 882508 ZERO 7216
+ZKREC-CENSUS path .keccak_f: AND 91275 BMUL 0 IMUL 0 LINEAR 329073 ZERO 0
+ZKREC-CENSUS path .layer.verify_layer: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 20
+ZKREC-CENSUS path .layer.verify_layer.fold: AND 105544 BMUL 0 IMUL 0 LINEAR 285754 ZERO 80
+ZKREC-CENSUS path .query_groups: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 784
+ZKREC-CENSUS path .spbcs_message: AND 2272 BMUL 0 IMUL 0 LINEAR 6414 ZERO 0
+ZKREC-CENSUS path .square_transpose: AND 3072 BMUL 0 IMUL 0 LINEAR 15360 ZERO 0
+ZKREC-CENSUS path .statement: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 632
+ZKREC-CENSUS path .vector.verify_vector: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 4
+ZKREC-CENSUS path .vector.verify_vector.fold: AND 1188 BMUL 0 IMUL 0 LINEAR 3268 ZERO 16
+ZKREC-CENSUS path .vector.verify_vector.leaf: AND 0 BMUL 0 IMUL 0 LINEAR 12416 ZERO 0
+ZKREC-CENSUS path .vector.verify_vector.leaf.blake3_chunk: AND 0 BMUL 0 IMUL 0 LINEAR 512 ZERO 0
+ZKREC-CENSUS path .vector.verify_vector.leaf.blake3_chunk.blake3_chunk_compress: AND 86016 BMUL 0 IMUL 0 LINEAR 224932 ZERO 2048
+ZKREC-CENSUS path .vector.verify_vector.leaf.blake3_tree_level: AND 2660 BMUL 0 IMUL 0 LINEAR 6748 ZERO 0
+ZKREC-CENSUS path .vector.verify_vector.leaf.blake3_tree_root: AND 1536 BMUL 0 IMUL 0 LINEAR 4401 ZERO 128
+ZKREC-CENSUS path+op  AssertZero: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 56
+ZKREC-CENSUS path+op  Band: AND 21072 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op  Bmul: AND 0 BMUL 159150 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op  Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 582397 ZERO 0
+ZKREC-CENSUS path+op  Shift: AND 0 BMUL 0 IMUL 0 LINEAR 82120 ZERO 0
+ZKREC-CENSUS path+op .bind_public_elem AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 276
+ZKREC-CENSUS path+op .compress AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 7216
+ZKREC-CENSUS path+op .compress Band: AND 51456 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .compress Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 327068 ZERO 0
+ZKREC-CENSUS path+op .compress Iadd32: AND 241200 BMUL 0 IMUL 0 LINEAR 241200 ZERO 0
+ZKREC-CENSUS path+op .compress Shift: AND 0 BMUL 0 IMUL 0 LINEAR 314240 ZERO 0
+ZKREC-CENSUS path+op .keccak_f Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 203741 ZERO 0
+ZKREC-CENSUS path+op .keccak_f BxorMulti: AND 0 BMUL 0 IMUL 0 LINEAR 18840 ZERO 0
+ZKREC-CENSUS path+op .keccak_f Fax: AND 91275 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .keccak_f Shift: AND 0 BMUL 0 IMUL 0 LINEAR 106492 ZERO 0
+ZKREC-CENSUS path+op .layer.verify_layer AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 20
+ZKREC-CENSUS path+op .layer.verify_layer.fold AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 80
+ZKREC-CENSUS path+op .layer.verify_layer.fold Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 80860 ZERO 0
+ZKREC-CENSUS path+op .layer.verify_layer.fold Iadd32: AND 105544 BMUL 0 IMUL 0 LINEAR 105544 ZERO 0
+ZKREC-CENSUS path+op .layer.verify_layer.fold Shift: AND 0 BMUL 0 IMUL 0 LINEAR 99350 ZERO 0
+ZKREC-CENSUS path+op .query_groups AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 784
+ZKREC-CENSUS path+op .spbcs_message Band: AND 2272 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .spbcs_message Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 2422 ZERO 0
+ZKREC-CENSUS path+op .spbcs_message Shift: AND 0 BMUL 0 IMUL 0 LINEAR 3992 ZERO 0
+ZKREC-CENSUS path+op .square_transpose Band: AND 3072 BMUL 0 IMUL 0 LINEAR 0 ZERO 0
+ZKREC-CENSUS path+op .square_transpose Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 9216 ZERO 0
+ZKREC-CENSUS path+op .square_transpose Shift: AND 0 BMUL 0 IMUL 0 LINEAR 6144 ZERO 0
+ZKREC-CENSUS path+op .statement AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 632
+ZKREC-CENSUS path+op .vector.verify_vector AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 4
+ZKREC-CENSUS path+op .vector.verify_vector.fold AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 16
+ZKREC-CENSUS path+op .vector.verify_vector.fold Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 932 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.fold Iadd32: AND 1188 BMUL 0 IMUL 0 LINEAR 1188 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.fold Shift: AND 0 BMUL 0 IMUL 0 LINEAR 1148 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 32 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf Shift: AND 0 BMUL 0 IMUL 0 LINEAR 12384 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_chunk Shift: AND 0 BMUL 0 IMUL 0 LINEAR 512 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_chunk.blake3_chunk_compress AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 2048
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_chunk.blake3_chunk_compress Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 65417 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_chunk.blake3_chunk_compress Iadd32: AND 86016 BMUL 0 IMUL 0 LINEAR 86016 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_chunk.blake3_chunk_compress Shift: AND 0 BMUL 0 IMUL 0 LINEAR 73499 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_tree_level Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 1976 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_tree_level Iadd32: AND 2660 BMUL 0 IMUL 0 LINEAR 2660 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_tree_level Shift: AND 0 BMUL 0 IMUL 0 LINEAR 2112 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_tree_root AssertEq: AND 0 BMUL 0 IMUL 0 LINEAR 0 ZERO 128
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_tree_root Bxor: AND 0 BMUL 0 IMUL 0 LINEAR 1328 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_tree_root Iadd32: AND 1536 BMUL 0 IMUL 0 LINEAR 1536 ZERO 0
+ZKREC-CENSUS path+op .vector.verify_vector.leaf.blake3_tree_root Shift: AND 0 BMUL 0 IMUL 0 LINEAR 1537 ZERO 0
+QBUILD level-1 slot with query groups: 2.01s wall 2.01s cpu, 4404 MB
+STAT level-1 residue (transcript, sumchecks, cap layers, terminal codeword): gates 2941117 AND 607291 IMUL 0 BMUL 159150 ZERO 261714 rows(AND+BMUL+ZERO) 1028155 words: const 7169 inout 908 witness 12144 internal 1185533
+STAT level-1 query group (2 queries): gates 75948 AND 21008 IMUL 0 BMUL 8122 ZERO 12027 rows(AND+BMUL+ZERO) 41157 words: const 220 inout 3162 witness 680 internal 42469
+QSLOT level-1: 184 queries in 92 groups; shared words 3160; group block 2^16 words, rows 2^[14, 15, 0, 13]; slot AND 3610187 BMUL 912744 ZERO 1764685 words 7204604 (inout 908); terms: group 643523 residue 16682256
+QCOUNT rate 1/8 184 queries cap 7 unit 2: residue AND 607291 BMUL 159150 words 1197677; group AND 21008 (pad 32768) BMUL 8122 (pad 8192) words 43151 (pad 65536); slot AND 3610187 (2^22) BMUL 912744 (2^20) words 7205512 (2^23); terms group 643523 residue 16682256
+FOOTPRINT at exit 2.10 GiB, largest of the process 4.14 GiB
+guard: peak 5182 MB (largest single process, sampled 10/s); exit 0

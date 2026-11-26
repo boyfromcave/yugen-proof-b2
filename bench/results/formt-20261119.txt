@@ -1,0 +1,66 @@
+=== 2026-11-19T17:19:07Z leafbench-cat1t prove 3 zkpub 5 (threads 1); exit 0
+heavy slot: b2-formt-leafbench-cat1t, load 7.58, free 76%
+WRAPPER derive_public true: mul constraints 262144 (log 18), public 2^11 (constants 383, inout 1077, derived 134), precommit 503 (2^10), private 196658 (2^18)
+SETUP build 0.243s fill 0.007s setup 0.310s
+ROW Cat1 queries 184 field 256 bits; verifier sampled 175 field elements and 184 query indices
+PROVE rate 1/8 zk threads 1: prove median 0.794s (first 0.855s, min 0.773s) verify median 75.61ms proof 583680 B rss-end 1111 MB
+          1165672448  maximum resident set size
+          1103365368  peak memory footprint
+heavy slot done: rc 0, peak 1112 MB, 6 s
+=== 2026-11-19T17:19:10Z leafbench-cat1t prove 3 zkpub 5 (threads 4); exit 0
+heavy slot: b2-formt-leafbench-cat1t, load 7.45, free 76%
+WRAPPER derive_public true: mul constraints 262144 (log 18), public 2^11 (constants 383, inout 1077, derived 134), precommit 503 (2^10), private 196658 (2^18)
+SETUP build 0.261s fill 0.008s setup 0.307s
+ROW Cat1 queries 184 field 256 bits; verifier sampled 175 field elements and 184 query indices
+PROVE rate 1/8 zk threads 4: prove median 0.360s (first 0.371s, min 0.344s) verify median 76.54ms proof 583680 B rss-end 1105 MB
+          1159675904  maximum resident set size
+          1095206136  peak memory footprint
+heavy slot done: rc 0, peak 1107 MB, 3 s
+=== 2026-11-19T17:19:42Z leafbench-cat1t prove 3 zkpub 5 (threads 10); exit 0
+heavy slot: b2-formt-leafbench-cat1t, load 7.51, free 76%
+WRAPPER derive_public true: mul constraints 262144 (log 18), public 2^11 (constants 383, inout 1077, derived 134), precommit 503 (2^10), private 196658 (2^18)
+SETUP build 0.206s fill 0.011s setup 0.277s
+ROW Cat1 queries 184 field 256 bits; verifier sampled 175 field elements and 184 query indices
+PROVE rate 1/8 zk threads 10: prove median 0.280s (first 0.286s, min 0.261s) verify median 72.06ms proof 583680 B rss-end 1112 MB
+          1166901248  maximum resident set size
+          1105544464  peak memory footprint
+heavy slot done: rc 0, peak 1113 MB, 2 s
+=== 2026-11-19T17:19:43Z leafbench-cat1t prove 3 plain 5 (threads 4); exit 0
+heavy slot: b2-formt-leafbench-cat1t, load 7.51, free 76%
+SETUP build 0.214s fill 0.012s setup 0.172s
+ROW Cat1 queries 184 field 256 bits; verifier sampled 133 field elements and 184 query indices
+PROVE rate 1/8 plain threads 4: prove median 0.057s (first 0.060s, min 0.052s) verify median 41.59ms proof 304224 B rss-end 442 MB
+           464420864  maximum resident set size
+           402440936  peak memory footprint
+heavy slot done: rc 0, peak 443 MB, 1 s
+=== 2026-11-19T17:19:51Z leafbench-cat1 prove 3 zkpub 5 (threads 1); exit 0
+heavy slot: b2-formt-leafbench-cat1, load 7.51, free 76%
+WRAPPER derive_public true: mul constraints 524288 (log 19), public 2^11 (constants 383, inout 1102, derived 134), precommit 757 (2^10), private 393008 (2^19)
+SETUP build 0.214s fill 0.007s setup 0.440s
+ROW Cat1 queries 184 field 256 bits; verifier sampled 177 field elements and 184 query indices
+PROVE rate 1/8 zk threads 1: prove median 1.121s (first 1.182s, min 1.114s) verify median 92.54ms proof 633152 B rss-end 1126 MB
+          1818607616  maximum resident set size
+          1759086320  peak memory footprint
+heavy slot done: rc 0, peak 1735 MB, 8 s
+=== 2026-11-19T17:19:55Z leafbench-cat1 prove 3 zkpub 5 (threads 4); exit 0
+heavy slot: b2-formt-leafbench-cat1, load 7.66, free 76%
+WRAPPER derive_public true: mul constraints 524288 (log 19), public 2^11 (constants 383, inout 1102, derived 134), precommit 757 (2^10), private 393008 (2^19)
+SETUP build 0.223s fill 0.006s setup 0.457s
+ROW Cat1 queries 184 field 256 bits; verifier sampled 177 field elements and 184 query indices
+PROVE rate 1/8 zk threads 4: prove median 0.528s (first 0.552s, min 0.514s) verify median 96.00ms proof 633152 B rss-end 1126 MB
+          1818968064  maximum resident set size
+          1756071664  peak memory footprint
+heavy slot done: rc 0, peak 1735 MB, 4 s
+=== 2026-11-19T17:19:58Z leafbench-cat1 prove 3 zkpub 5 (threads 10); exit 0
+heavy slot: b2-formt-leafbench-cat1, load 7.69, free 76%
+WRAPPER derive_public true: mul constraints 524288 (log 19), public 2^11 (constants 383, inout 1102, derived 134), precommit 757 (2^10), private 393008 (2^19)
+SETUP build 0.215s fill 0.007s setup 0.492s
+ROW Cat1 queries 184 field 256 bits; verifier sampled 177 field elements and 184 query indices
+PROVE rate 1/8 zk threads 10: prove median 0.436s (first 0.435s, min 0.424s) verify median 93.92ms proof 633152 B rss-end 1133 MB
+          1825996800  maximum resident set size
+          1763690272  peak memory footprint
+heavy slot done: rc 0, peak 1742 MB, 3 s
+=== 2026-11-19T17:24:15Z stopped by the agent: load above 8; runs after leafbench-cat1 zkpub 10 threads not made (cat1 plain, pin, rates 1/2, 1/4, 1/16 of cat1t)
+=== 2026-11-19T17:34:25Z leafbench-cat1t-johnson prove 3 zkpub 5 (threads 4): candidate row, 107 queries
+refused: load 12.00 above 8
+=== size only (load above 8, times not a measurement): proof 371488 B at 107 queries

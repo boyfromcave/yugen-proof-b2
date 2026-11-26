@@ -1,0 +1,44 @@
+== repository tests: zk_*, wallet_prove, wallet_mutation (load averages: 5.99 5.41 7.53)
+guard: 5.99 5.41 7.53 load before; limit 5800 MB
+     Running tests/wallet_prove.rs (target/release/deps/wallet_prove-ffc08087fabd0918)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.01s
+guard: peak 1197 MB (largest single process, sampled 10/s); exit 0
+guard: 5.60 5.35 7.48 load before; limit 5800 MB
+     Running tests/wallet_mutation.rs (target/release/deps/wallet_mutation-529f45405fbeda6e)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.87s
+guard: peak 703 MB (largest single process, sampled 10/s); exit 0
+guard: 5.59 5.36 7.43 load before; limit 5800 MB
+     Running tests/zk_pad_rank.rs (target/release/deps/zk_pad_rank-a4e2ea88c3e80c5b)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.33s
+guard: peak 4181 MB (largest single process, sampled 10/s); exit 0
+guard: 6.03 5.47 7.44 load before; limit 5800 MB
+     Running tests/zk_statistics.rs (target/release/deps/zk_statistics-8d942d215fdfbf7b)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 29.39s
+guard: peak 1260 MB (largest single process, sampled 10/s); exit 0
+== vendored: binius-verifier, binius-spartan-verifier (lib and tests)
+guard: 7.83 5.99 7.52 load before; limit 5800 MB
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_spartan_verifier-7d4f4eca61412a56)
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/proof_size_test.rs (../yugen-proof-b2/target/release/deps/proof_size_test-77f618a9c1511bc8)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_verifier-83f8f460138f3d8b)
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+guard: peak 273 MB (largest single process, sampled 10/s); exit 0
+== vendored: binius-recursion (lib and tests, two test threads)
+guard: 7.25 5.92 7.48 load before; limit 5800 MB
+     Running unittests src/lib.rs (../yugen-proof-b2/target/release/deps/binius_recursion-6c1ec2d4bfc44ce6)
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.59s
+     Running tests/basefold_opening.rs (../yugen-proof-b2/target/release/deps/basefold_opening-35e4b6e81e3fdbd8)
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.48s
+     Running tests/channel_builds.rs (../yugen-proof-b2/target/release/deps/channel_builds-bb2204f4915cbcea)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/claim_fold_in_circuit.rs (../yugen-proof-b2/target/release/deps/claim_fold_in_circuit-d6840d2df6fcf549)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running tests/fri_profile.rs (../yugen-proof-b2/target/release/deps/fri_profile-a11b99d486c7f346)
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 9.34s
+     Running tests/recursion_end_to_end.rs (../yugen-proof-b2/target/release/deps/recursion_end_to_end-750c18dcfd9bfdd9)
+test result: ok. 12 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 8.01s
+     Running tests/zk_recursion.rs (../yugen-proof-b2/target/release/deps/zk_recursion-ed5479ef61c531f2)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.02s
+guard: peak 3971 MB (largest single process, sampled 10/s); exit 0
+done

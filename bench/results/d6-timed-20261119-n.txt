@@ -1,0 +1,14 @@
+=== 2026-11-20T00:50:45Z TIMED (rc 0) recbench qslot 1 ../yugen-proof-b2/target/q5 3 1 1 ; load averages: 6.70 10.24 11.72
+heavy slot: b2-n-d6, load 6.11, free 77%
+QSHAPE level-1 node a=1: built 1.27s wall 1.67 core-seconds; 68 variables (words 2^23, rows 2^22); terms read 23112172 = group 716173 + residue 14560938 + main 8565381; block 2^23 words, rows 2^[21, 22, 0, 20]; main rows AND 393007 BMUL 2693 ZERO 94405
+QEVAL level-1 node shape, 4 threads: 102.8 ms best of [103.30816700000001, 106.6975, 103.76716599999999, 106.966167, 102.846625]
+QBATCH level-1 node shape, 1 claims: 0.799s wall, 1.780 core-seconds (1.780 a claim)
+QBATCH level-1 node shape, 4 claims: 2.570s wall, 5.870 core-seconds (1.467 a claim)
+          4185543408  peak memory footprint
+heavy slot done: rc 0, peak 3099 MB, 15 s
+=== 2026-11-20T00:50:51Z TIMED (rc 0) recbench qleaf ../yugen-proof-b2/target/q5 3 ; load averages: 6.81 10.20 11.69
+heavy slot: b2-n-d6, load 6.70, free 77%
+QSHAPE level-0 node k=1: 68 variables (words 2^23, rows 2^22); terms read 20790783 = group 852610 + residue 14647207 + main 5898792; main rows AND 267217 BMUL 1865 ZERO 62955
+QEVAL level-0 node shape, 4 threads: 53.3 ms best of [60.966792, 54.941959, 62.331084000000004, 68.370208, 53.27875]
+          3303361392  peak memory footprint
+heavy slot done: rc 0, peak 2497 MB, 6 s

@@ -1,0 +1,95 @@
+=== 2026-11-20T01:12:47Z UNTIMED (rc 0): RECBENCH_QUERIES=111,5 RECBENCH_UNIT=2 target/release/examples/recbench-c1 qleaf target/q6 3
+QROW leaf rate 1/8: 111 queries, cap layer 5, unit 2 (counted, not replayed)
+QBUILD leaf slot with query groups: 2.00s wall 1.89s cpu, 1944 MB
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): gates 3340445 AND 626332 IMUL 0 BMUL 93419 ZERO 201462 rows(AND+BMUL+ZERO) 921213 words: const 3042 inout 512 witness 5784 internal 1013600
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): operand terms AND 8812493 BMUL 2080890 ZERO 2410097: 13303480
+STAT leaf query group (2 queries): gates 94573 AND 29840 IMUL 0 BMUL 4464 ZERO 16993 rows(AND+BMUL+ZERO) 51297 words: const 162 inout 1106 witness 904 internal 52129
+STAT leaf query group (2 queries): operand terms AND 477338 BMUL 44962 ZERO 328947: 851247
+QCOUNT leaf rate 1/8 111 queries cap 5 unit 2: 56 groups; residue AND 626332 BMUL 93419 words 1019384; group AND 29840 (pad 32768) BMUL 4464 (pad 8192) words 54139 (pad 65536); slot AND 2458412 (2^22) BMUL 548443 (2^20) ZERO 2020695 words 4677411 (2^23), inout 512; terms group 851247 residue 13303480
+QSHAPE level-0 node k=1: 68 variables (words 2^23, rows 2^22); terms read 19478795 = group 851247 + residue 13303480 + main 5898792; main rows AND 267217 BMUL 1865 ZERO 62955
+QEVAL level-0 node shape, 3 threads: 55.0 ms best of [57.721917, 59.360749999999996, 62.187583999999994, 54.9865, 61.375375000000005]
+          3748613528  peak memory footprint
+=== 2026-11-20T01:12:56Z UNTIMED (rc 0): RECBENCH_QUERIES=111,5 RECBENCH_UNIT=4 target/release/examples/recbench-c1 qleaf target/q6 3
+QROW leaf rate 1/8: 111 queries, cap layer 5, unit 4 (counted, not replayed)
+QBUILD leaf slot with query groups: 2.00s wall 1.93s cpu, 1780 MB
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): gates 3340445 AND 626332 IMUL 0 BMUL 93419 ZERO 201462 rows(AND+BMUL+ZERO) 921213 words: const 3042 inout 512 witness 5784 internal 1013600
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): operand terms AND 8812493 BMUL 2080890 ZERO 2410097: 13303480
+STAT leaf query group (4 queries): gates 188969 AND 59676 IMUL 0 BMUL 8864 ZERO 33979 rows(AND+BMUL+ZERO) 102519 words: const 162 inout 1108 witness 1808 internal 104119
+STAT leaf query group (4 queries): operand terms AND 954652 BMUL 89572 ZERO 657874: 1702098
+QCOUNT leaf rate 1/8 111 queries cap 5 unit 4: 28 groups; residue AND 626332 BMUL 93419 words 1019384; group AND 59676 (pad 65536) BMUL 8864 (pad 16384) words 107035 (pad 131072); slot AND 2455480 (2^22) BMUL 544651 (2^20) ZERO 2004913 words 4664771 (2^23), inout 512; terms group 1702098 residue 13303480
+QSHAPE level-0 node k=1: 68 variables (words 2^23, rows 2^22); terms read 20313656 = group 1702098 + residue 13303480 + main 5898792; main rows AND 267217 BMUL 1865 ZERO 62955
+QEVAL level-0 node shape, 3 threads: 49.5 ms best of [73.236417, 55.260959, 58.180375, 56.086459, 49.505834]
+          3796307280  peak memory footprint
+=== 2026-11-20T01:13:02Z UNTIMED (rc 0): RECBENCH_QUERIES=111,5 RECBENCH_UNIT=5 target/release/examples/recbench-c1 qleaf target/q6 3
+QROW leaf rate 1/8: 111 queries, cap layer 5, unit 5 (counted, not replayed)
+QBUILD leaf slot with query groups: 1.60s wall 1.60s cpu, 1929 MB
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): gates 3340448 AND 626332 IMUL 0 BMUL 93419 ZERO 201465 rows(AND+BMUL+ZERO) 921216 words: const 3042 inout 512 witness 5787 internal 1013600
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): operand terms AND 8812493 BMUL 2080890 ZERO 2410103: 13303486
+STAT leaf query group (5 queries): gates 250402 AND 76284 IMUL 0 BMUL 11064 ZERO 45787 rows(AND+BMUL+ZERO) 133135 words: const 171 inout 1109 witness 2260 internal 135119
+STAT leaf query group (5 queries): operand terms AND 1206179 BMUL 117718 ZERO 834463: 2158360
+QCOUNT leaf rate 1/8 111 queries cap 5 unit 5: 23 groups; residue AND 626332 BMUL 93419 words 1019387; group AND 76284 (pad 131072) BMUL 11064 (pad 16384) words 138488 (pad 262144); slot AND 3586200 (2^22) BMUL 464931 (2^19) ZERO 1689044 words 6924451 (2^23), inout 512; terms group 2158360 residue 13303486
+QSHAPE level-0 node k=1: 68 variables (words 2^23, rows 2^22); terms read 20764464 = group 2158360 + residue 13303486 + main 5898792; main rows AND 267217 BMUL 1865 ZERO 62955
+QEVAL level-0 node shape, 3 threads: 50.8 ms best of [50.784667, 51.410458, 52.865375, 51.049417, 53.50275]
+          3561377032  peak memory footprint
+=== 2026-11-20T01:13:03Z UNTIMED (rc 101): RECBENCH_QUERIES=82,5 RECBENCH_UNIT=2 target/release/examples/recbench-c1 qleaf target/q6 4
+QROW leaf rate 1/16: 82 queries, cap layer 5, unit 2 (counted, not replayed)
+thread 'main' (18707476) panicked at src/params.rs:411:28:
+           283378264  peak memory footprint
+=== 2026-11-20T01:13:05Z UNTIMED (rc 101): RECBENCH_QUERIES=82,5 RECBENCH_UNIT=4 target/release/examples/recbench-c1 qleaf target/q6 4
+QROW leaf rate 1/16: 82 queries, cap layer 5, unit 4 (counted, not replayed)
+thread 'main' (18707704) panicked at src/params.rs:411:28:
+           283378288  peak memory footprint
+=== 2026-11-20T01:13:13Z UNTIMED (rc 0): RECBENCH_SINGLE=1 RECBENCH_QUERIES=111,5 target/release/examples/recbench-c1 qleaf target/q6 3
+QROW leaf rate 1/8: 111 queries, cap layer 5, unit 2 (counted, not replayed)
+STAT leaf slot as a single circuit, 111 queries, cap 5: gates 8592656 AND 2283920 IMUL 0 BMUL 337683 ZERO 1147168 rows(AND+BMUL+ZERO) 3768771 words: const 3067 inout 512 witness 55508 internal 3904294
+STAT leaf slot as a single circuit, 111 queries, cap 5: operand terms AND 35259090 BMUL 4562938 ZERO 20634111: 60456139
+          7408015336  peak memory footprint
+=== 2026-11-20T01:13:15Z UNTIMED (rc 101): RECBENCH_SINGLE=1 RECBENCH_QUERIES=82,5 target/release/examples/recbench-c1 qleaf target/q6 4
+QROW leaf rate 1/16: 82 queries, cap layer 5, unit 2 (counted, not replayed)
+thread 'main' (18708907) panicked at src/params.rs:411:28:
+           283542104  peak memory footprint
+DONE j8-groups j16-groups j8-single j16-single 2026-11-20T01:13:15Z
+=== 2026-11-20T01:16:29Z UNTIMED (rc 0): RECBENCH_QUERIES=82,5 RECBENCH_UNIT=2 target/release/examples/recbench-c1 qleaf target/q6 4
+QROW leaf rate 1/16: 82 queries, cap layer 5, unit 2 (counted, not replayed)
+QBUILD leaf slot with query groups: 1.89s wall 1.84s cpu, 1908 MB
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): gates 3279683 AND 609210 IMUL 0 BMUL 91771 ZERO 190988 rows(AND+BMUL+ZERO) 891969 words: const 2791 inout 512 witness 4670 internal 982894
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): operand terms AND 8530311 BMUL 2045131 ZERO 2228872: 12804314
+STAT leaf query group (2 queries): gates 104625 AND 33884 IMUL 0 BMUL 4656 ZERO 19255 rows(AND+BMUL+ZERO) 57795 words: const 120 inout 1042 witness 1024 internal 58323
+STAT leaf query group (2 queries): operand terms AND 541628 BMUL 39926 ZERO 373066: 954620
+QCOUNT leaf rate 1/16 82 queries cap 5 unit 2: 41 groups; residue AND 609210 BMUL 91771 words 987564; group AND 33884 (pad 65536) BMUL 4656 (pad 8192) words 60389 (pad 65536); slot AND 3264534 (2^22) BMUL 424107 (2^19) ZERO 1520963 words 3668865 (2^22), inout 512; terms group 954620 residue 12804314
+QSHAPE level-0 node k=1: 67 variables (words 2^22, rows 2^22); terms read 19097910 = group 954620 + residue 12804314 + main 5898792; main rows AND 267217 BMUL 1865 ZERO 62955
+QEVAL level-0 node shape, 3 threads: 55.8 ms best of [58.003625, 57.45525, 55.797833999999995, 66.26233300000001, 64.5845]
+          3471838448  peak memory footprint
+=== 2026-11-20T01:16:36Z UNTIMED (rc 0): RECBENCH_QUERIES=82,5 RECBENCH_UNIT=4 target/release/examples/recbench-c1 qleaf target/q6 4
+QROW leaf rate 1/16: 82 queries, cap layer 5, unit 4 (counted, not replayed)
+QBUILD leaf slot with query groups: 1.91s wall 1.87s cpu, 1841 MB
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): gates 3279685 AND 609210 IMUL 0 BMUL 91771 ZERO 190990 rows(AND+BMUL+ZERO) 891971 words: const 2791 inout 512 witness 4672 internal 982894
+STAT leaf residue (transcript, both verifiers' sumchecks, cap layers, terminal codeword): operand terms AND 8530311 BMUL 2045131 ZERO 2228876: 12804318
+STAT leaf query group (4 queries): gates 209073 AND 67764 IMUL 0 BMUL 9296 ZERO 38507 rows(AND+BMUL+ZERO) 115567 words: const 120 inout 1044 witness 2048 internal 116607
+STAT leaf query group (4 queries): operand terms AND 1083232 BMUL 79764 ZERO 746124: 1909120
+QCOUNT leaf rate 1/16 82 queries cap 5 unit 4: 21 groups; residue AND 609210 BMUL 91771 words 987566; group AND 67764 (pad 131072) BMUL 9296 (pad 16384) words 119699 (pad 131072); slot AND 3298414 (2^22) BMUL 428747 (2^19) ZERO 1540217 words 3728177 (2^22), inout 512; terms group 1909120 residue 12804318
+QSHAPE level-0 node k=1: 67 variables (words 2^22, rows 2^22); terms read 20035626 = group 1909120 + residue 12804318 + main 5898792; main rows AND 267217 BMUL 1865 ZERO 62955
+QEVAL level-0 node shape, 3 threads: 61.4 ms best of [67.457958, 71.56675, 71.392041, 61.444333, 64.72779200000001]
+          3360804008  peak memory footprint
+=== 2026-11-20T01:16:45Z UNTIMED (rc 0): RECBENCH_SINGLE=1 RECBENCH_QUERIES=82,5 target/release/examples/recbench-c1 qleaf target/q6 4
+QROW leaf rate 1/16: 82 queries, cap layer 5, unit 2 (counted, not replayed)
+STAT leaf slot as a single circuit, 82 queries, cap 5: gates 7561334 AND 1998290 IMUL 0 BMUL 282027 ZERO 980177 rows(AND+BMUL+ZERO) 3260494 words: const 2819 inout 512 witness 46428 internal 3372653
+STAT leaf slot as a single circuit, 82 queries, cap 5: operand terms AND 30687531 BMUL 3678577 ZERO 17487556: 51853664
+          7300224952  peak memory footprint
+DONE j16-groups j16-single 2026-11-20T01:16:45Z
+=== 2026-11-20T01:22:11Z UNTIMED (rc 0): RECBENCH_SINGLE=1 RECBENCH_QUERIES=111,6 target/release/examples/recbench-c1 qleaf target/q6 3
+QROW leaf rate 1/8: 111 queries, cap layer 6, unit 2 (counted, not replayed)
+STAT leaf slot as a single circuit, 111 queries, cap 6: gates 8459486 AND 2205080 IMUL 0 BMUL 417603 ZERO 1106782 rows(AND+BMUL+ZERO) 3729465 words: const 3067 inout 512 witness 53612 internal 3864988
+STAT leaf slot as a single circuit, 111 queries, cap 6: operand terms AND 33981246 BMUL 4937968 ZERO 19772379: 58691593
+          7335647160  peak memory footprint
+=== 2026-11-20T01:22:19Z UNTIMED (rc 0): RECBENCH_SINGLE=1 RECBENCH_QUERIES=111,7 target/release/examples/recbench-c1 qleaf target/q6 3
+QROW leaf rate 1/8: 111 queries, cap layer 7, unit 2 (counted, not replayed)
+STAT leaf slot as a single circuit, 111 queries, cap 7: gates 8498156 AND 2158112 IMUL 0 BMUL 582771 ZERO 1085104 rows(AND+BMUL+ZERO) 3825987 words: const 3067 inout 512 witness 52484 internal 3961510
+STAT leaf slot as a single circuit, 111 queries, cap 7: operand terms AND 33201036 BMUL 5739238 ZERO 19256553: 58196827
+          7311595448  peak memory footprint
+=== 2026-11-20T01:22:27Z UNTIMED (rc 0): RECBENCH_SINGLE=1 RECBENCH_QUERIES=111,8 target/release/examples/recbench-c1 qleaf target/q6 3
+QROW leaf rate 1/8: 111 queries, cap layer 8, unit 2 (counted, not replayed)
+STAT leaf slot as a single circuit, 111 queries, cap 8: gates 8498156 AND 2158112 IMUL 0 BMUL 582771 ZERO 1085104 rows(AND+BMUL+ZERO) 3825987 words: const 3067 inout 512 witness 52484 internal 3961510
+STAT leaf slot as a single circuit, 111 queries, cap 8: operand terms AND 33201036 BMUL 5739238 ZERO 19256553: 58196827
+          7312431056  peak memory footprint
+DONE j8-single-caps 2026-11-20T01:22:27Z

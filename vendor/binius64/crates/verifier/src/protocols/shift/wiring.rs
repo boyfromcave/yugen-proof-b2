@@ -8,7 +8,7 @@ use binius_math::{
 		eq::eq_ind_zero,
 		sparse::{
 			GroupedSparseBitVector, SparseBitVector, evaluate_grouped_b1_multilinear_native,
-			evaluate_sparse_b1_multilinear, evaluate_sparse_b1_multilinear_native,
+			evaluate_sparse_b1_multilinear,
 		},
 	},
 };
@@ -184,9 +184,10 @@ impl WiringInfo {
 
 	/// The native evaluation as it was before VENDOR.md change 49 (the chunked evaluator, no
 	/// grouping), kept under this name only so that tests can compare the two value for value. No
-	/// verifier calls it.
-	#[doc(hidden)]
+	/// verifier calls it; compiled only for tests (feature `wiring-reference`).
+	#[cfg(any(test, feature = "wiring-reference"))]
 	pub fn call_native_chunked<F: BinaryField>(&self, vals: &[F]) -> F {
+		use binius_math::multilinear::sparse::evaluate_sparse_b1_multilinear_native;
 		let segments = [&self.public_segment, &self.hidden_segment];
 		self.eval(vals, |segment, point| evaluate_sparse_b1_multilinear_native(segments[segment], point))
 	}

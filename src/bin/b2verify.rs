@@ -70,7 +70,22 @@ fn missing_cpu_features() -> Option<&'static str> {
 }
 
 fn main() {
-	if let Some(need) = missing_cpu_features() {
+	let missing = missing_cpu_features();
+	// `b2verify cpu`: the start-up probe (ycashd runs it at init): `OK` and exit 0 when this CPU
+	// has what the build needs, a `FAIL cpu: ...` line on stdout and exit 2 otherwise.
+	if std::env::args().nth(1).as_deref() == Some("cpu") {
+		match missing {
+			None => {
+				println!("OK");
+				std::process::exit(0)
+			}
+			Some(need) => {
+				println!("FAIL cpu: this b2verify needs {need}; this CPU lacks it");
+				std::process::exit(2)
+			}
+		}
+	}
+	if let Some(need) = missing {
 		fail(&format!("this build needs {need}; this CPU lacks it"));
 	}
 	let a: Vec<String> = std::env::args().collect();

@@ -55,12 +55,14 @@ pub const fn m256_from_u128s(lo: u128, hi: u128) -> M256 {
 }
 
 impl M256 {
+	#[inline]
 	pub const fn from_equal_u128s(val: u128) -> Self {
 		Self::from_u128s(val, val)
 	}
 
 	/// Builds an `M256` from its two 128-bit halves (`low` is the least-significant 128 bits) in a
 	/// `const` context.
+	#[inline]
 	pub const fn from_u128s(lo: u128, hi: u128) -> Self {
 		Self(m256i_from_u128s(lo, hi))
 	}
@@ -74,6 +76,7 @@ impl From<__m256i> for M256 {
 }
 
 impl From<[u128; 2]> for M256 {
+	#[inline]
 	fn from(value: [u128; 2]) -> Self {
 		Self(unsafe {
 			_mm256_set_epi64x(
@@ -87,42 +90,49 @@ impl From<[u128; 2]> for M256 {
 }
 
 impl From<u128> for M256 {
+	#[inline]
 	fn from(value: u128) -> Self {
 		Self::from([value, 0])
 	}
 }
 
 impl From<u64> for M256 {
+	#[inline]
 	fn from(value: u64) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl From<u32> for M256 {
+	#[inline]
 	fn from(value: u32) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl From<u16> for M256 {
+	#[inline]
 	fn from(value: u16) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl From<u8> for M256 {
+	#[inline]
 	fn from(value: u8) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl<const N: usize> From<SmallU<N>> for M256 {
+	#[inline]
 	fn from(value: SmallU<N>) -> Self {
 		Self::from(value.val() as u128)
 	}
 }
 
 impl From<M128> for M256 {
+	#[inline]
 	fn from(value: M128) -> Self {
 		// Zero-extend the 128-bit value into the least-significant half.
 		Self::from([u128::from(value), 0])
@@ -130,6 +140,7 @@ impl From<M128> for M256 {
 }
 
 impl From<M256> for [u128; 2] {
+	#[inline]
 	fn from(value: M256) -> Self {
 		let lo = unsafe { _mm256_extracti128_si256::<0>(value.0) };
 		let hi = unsafe { _mm256_extracti128_si256::<1>(value.0) };
@@ -145,6 +156,7 @@ impl From<M256> for __m256i {
 }
 
 impl SerializeBytes for M256 {
+	#[inline]
 	fn serialize(&self, mut write_buf: impl BufMut) -> Result<(), SerializationError> {
 		assert_enough_space_for(&write_buf, std::mem::size_of::<Self>())?;
 
@@ -159,6 +171,7 @@ impl SerializeBytes for M256 {
 }
 
 impl DeserializeBytes for M256 {
+	#[inline]
 	fn deserialize(mut read_buf: impl Buf) -> Result<Self, SerializationError>
 	where
 		Self: Sized,
@@ -304,24 +317,28 @@ impl PartialEq for M256 {
 impl Eq for M256 {}
 
 impl PartialOrd for M256 {
+	#[inline]
 	fn partial_cmp(&self, other: &Self) -> Option<std::cmp::Ordering> {
 		Some(self.cmp(other))
 	}
 }
 
 impl Ord for M256 {
+	#[inline]
 	fn cmp(&self, other: &Self) -> std::cmp::Ordering {
 		<[u128; 2]>::from(*self).cmp(&<[u128; 2]>::from(*other))
 	}
 }
 
 impl std::hash::Hash for M256 {
+	#[inline]
 	fn hash<H: std::hash::Hasher>(&self, state: &mut H) {
 		<[u128; 2]>::from(*self).hash(state);
 	}
 }
 
 impl std::fmt::LowerHex for M256 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		// Most-significant 128 bits first, zero-padded to its full width.
 		let [low, high]: [u128; 2] = (*self).into();
@@ -330,6 +347,7 @@ impl std::fmt::LowerHex for M256 {
 }
 
 impl Distribution<M256> for StandardUniform {
+	#[inline]
 	fn sample<R: Rng + ?Sized>(&self, rng: &mut R) -> M256 {
 		let val: [u128; 2] = rng.random();
 		val.into()
@@ -337,6 +355,7 @@ impl Distribution<M256> for StandardUniform {
 }
 
 impl std::fmt::Display for M256 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		let data: [u128; 2] = (*self).into();
 		write!(f, "{data:02X?}")
@@ -344,6 +363,7 @@ impl std::fmt::Display for M256 {
 }
 
 impl std::fmt::Debug for M256 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		write!(f, "M256({self})")
 	}
@@ -355,11 +375,13 @@ impl Underlier for M256 {
 	const ONE: Self = { Self::from_u128s(1, 0) };
 	const ONES: Self = { Self::from_u128s(u128::MAX, u128::MAX) };
 
+	#[inline]
 	fn interleave(self, other: Self, log_block_len: usize) -> (Self, Self) {
 		let (a, b) = unsafe { interleave_bits(self.0, other.0, log_block_len) };
 		(Self(a), Self(b))
 	}
 
+	#[inline]
 	fn transpose(mut self, mut other: Self, log_block_len: usize) -> (Self, Self) {
 		let (a, b) = unsafe { transpose_bits(self.0, other.0, log_block_len) };
 		self.0 = a;
@@ -377,18 +399,21 @@ unsafe impl Send for M256 {}
 unsafe impl Sync for M256 {}
 
 impl<Scalar: BinaryField> From<__m256i> for PackedPrimitiveType<M256, Scalar> {
+	#[inline]
 	fn from(value: __m256i) -> Self {
 		Self::from(M256::from(value))
 	}
 }
 
 impl<Scalar: BinaryField> From<[u128; 2]> for PackedPrimitiveType<M256, Scalar> {
+	#[inline]
 	fn from(value: [u128; 2]) -> Self {
 		Self::from(M256::from(value))
 	}
 }
 
 impl<Scalar: BinaryField> From<PackedPrimitiveType<M256, Scalar>> for __m256i {
+	#[inline]
 	fn from(value: PackedPrimitiveType<M256, Scalar>) -> Self {
 		value.to_underlier().into()
 	}

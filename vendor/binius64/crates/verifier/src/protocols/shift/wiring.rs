@@ -7,10 +7,13 @@ use binius_math::{
 	multilinear::{
 		eq::eq_ind_zero,
 		sparse::{
-			SparseBitVector, evaluate_sparse_b1_multilinear, evaluate_sparse_b1_multilinear_native,
+			GroupedSparseBitVector, SparseBitVector, evaluate_grouped_b1_multilinear_native,
+			evaluate_sparse_b1_multilinear,
 		},
 	},
 };
+use std::sync::OnceLock;
+
 use getset::{CopyGetters, Getters};
 
 use super::LOG_SHIFT_COUNT;
@@ -71,6 +74,11 @@ pub struct WiringInfo {
 	/// The constraint-index variables: the length of `r_x`.
 	#[getset(get_copy = "pub")]
 	log_constraint_point: usize,
+	/// The two segments regrouped by constraint, then operand and shift, then word, for
+	/// [`FieldFn::call_native`] (Yugen local change, VENDOR.md change 49). Built on the first
+	/// native evaluation: it depends only on the matrix, and a holder that never evaluates
+	/// natively never pays for it.
+	grouped: OnceLock<[GroupedSparseBitVector; 2]>,
 }
 
 impl WiringInfo {
@@ -141,6 +149,7 @@ impl WiringInfo {
 			log_public_words,
 			log_segment_words,
 			log_constraint_point,
+			grouped: OnceLock::new(),
 		}
 	}
 
@@ -158,11 +167,33 @@ impl WiringInfo {
 			log_public_words,
 			log_segment_words,
 			log_constraint_point,
+			grouped: OnceLock::new(),
 		}
 	}
 
+	/// The segments regrouped for the native evaluation: the low field is an operand term's
+	/// column and shifts, the middle its word, the high its constraint.
+	fn grouped(&self) -> &[GroupedSparseBitVector; 2] {
+		self.grouped.get_or_init(|| {
+			[
+				GroupedSparseBitVector::new(&self.public_segment, LOG_TERM_BITS, self.log_public_words),
+				GroupedSparseBitVector::new(&self.hidden_segment, LOG_TERM_BITS, self.log_segment_words),
+			]
+		})
+	}
+
+	/// The native evaluation as it was before VENDOR.md change 49 (the chunked evaluator, no
+	/// grouping), kept under this name only so that tests can compare the two value for value. No
+	/// verifier calls it; compiled only for tests (feature `wiring-reference`).
+	#[cfg(any(test, feature = "wiring-reference"))]
+	pub fn call_native_chunked<F: BinaryField>(&self, vals: &[F]) -> F {
+		use binius_math::multilinear::sparse::evaluate_sparse_b1_multilinear_native;
+		let segments = [&self.public_segment, &self.hidden_segment];
+		self.eval(vals, |segment, point| evaluate_sparse_b1_multilinear_native(segments[segment], point))
+	}
+
 	/// Joins the two segments' evaluations at `r_segment`, each vector read by `eval`.
-	fn eval<E: FieldOps>(&self, vals: &[E], eval: impl Fn(&SparseBitVector, &[E]) -> E) -> E {
+	fn eval<E: FieldOps>(&self, vals: &[E], eval: impl Fn(usize, &[E]) -> E) -> E {
 		let (r_segment, point_hid) = vals.split_first().expect("the input leads with r_segment");
 		assert_eq!(point_hid.len(), self.hidden_segment.log_len());
 
@@ -170,19 +201,21 @@ impl WiringInfo {
 		let r_y_end = LOG_TERM_BITS + self.log_segment_words;
 		let point_pub = [&point_hid[..public_end], &point_hid[r_y_end..]].concat();
 		let public_eval =
-			eq_ind_zero(&point_hid[public_end..r_y_end]) * eval(&self.public_segment, &point_pub);
-		let hidden_eval = eval(&self.hidden_segment, point_hid);
+			eq_ind_zero(&point_hid[public_end..r_y_end]) * eval(0, &point_pub);
+		let hidden_eval = eval(1, point_hid);
 		extrapolate_line(public_eval, hidden_eval, r_segment.clone())
 	}
 }
 
 impl<F: BinaryField> FieldFn<F> for WiringInfo {
 	fn call<E: FieldOps<Scalar = F> + From<F>>(&self, vals: &[E]) -> E {
-		self.eval(vals, evaluate_sparse_b1_multilinear)
+		let segments = [&self.public_segment, &self.hidden_segment];
+		self.eval(vals, |segment, point| evaluate_sparse_b1_multilinear(segments[segment], point))
 	}
 
 	fn call_native(&self, vals: &[F]) -> F {
-		self.eval(vals, evaluate_sparse_b1_multilinear_native)
+		let grouped = self.grouped();
+		self.eval(vals, |segment, point| evaluate_grouped_b1_multilinear_native(&grouped[segment], point))
 	}
 }
 
@@ -319,6 +352,110 @@ mod tests {
 				assert_eq!(got, contract(&cs, inout, &vals), "{inout:?}, imul: {with_imul}");
 				assert_eq!(got, FieldFn::<B128>::call_native(&wiring, &vals));
 			}
+		}
+	}
+
+	/// The four evaluations of the wiring multilinear (the tensor's defining sum, the symbolic
+	/// `call`, the chunked native evaluation of the pin and the grouped one of change 49) agree
+	/// value for value.
+	fn assert_all_agree(cs: &ConstraintSystem, inout: InoutSegment, vals: &[B128]) {
+		let wiring = WiringInfo::new(cs, inout);
+		let grouped = FieldFn::<B128>::call_native(&wiring, vals);
+		assert_eq!(grouped, wiring.call_native_chunked(vals), "{inout:?}");
+		assert_eq!(grouped, FieldFn::<B128>::call::<B128>(&wiring, vals), "{inout:?}");
+		assert_eq!(grouped, contract(cs, inout, vals), "{inout:?}");
+	}
+
+	/// Differential test of change 49 over many random systems and points. `WIRING_DIFF_CASES`
+	/// sets the number of systems (default 200); each is checked under both inout layouts at
+	/// three points.
+	#[test]
+	fn grouped_and_chunked_agree_on_random_systems() {
+		let cases = std::env::var("WIRING_DIFF_CASES").ok().and_then(|s| s.parse().ok()).unwrap_or(200);
+		let mut rng = StdRng::seed_from_u64(49);
+		for case in 0..cases {
+			let cs = random_system(&mut rng, case % 2 == 0);
+			for inout in [InoutSegment::Public, InoutSegment::Hidden] {
+				let n = 1 + WiringInfo::new(&cs, inout).hidden_segment().log_len();
+				for _ in 0..3 {
+					assert_all_agree(&cs, inout, &random_scalars::<B128>(&mut rng, n));
+				}
+				// A vertex of the hypercube, where the multilinear reads one bit.
+				let vertex = (0..n).map(|_| if rng.random() { B128::ONE } else { B128::ZERO }).collect::<Vec<_>>();
+				assert_all_agree(&cs, inout, &vertex);
+			}
+		}
+	}
+
+	/// Structured edge cases: no term at all, one term, a term listed two and three times, the
+	/// largest shifts, the highest constraint and word index, public terms only.
+	#[test]
+	fn grouped_and_chunked_agree_on_edge_systems() {
+		let mut rng = StdRng::seed_from_u64(50);
+		let max_shift = Shift { variant: ShiftVariant::Rotr32, amount: (Word::BITS - 1) as u8 };
+		let term = |v: ValueIndex, s: [Shift; 2]| ShiftedValueIndex::new(v, s);
+		let mut systems = Vec::new();
+
+		systems.push(empty_system(3, 3));
+		let mut one = empty_system(0, 2);
+		one.and_constraints = vec![AndConstraint([vec![term(ValueIndex::private(1), [Shift::srl(7), Shift::srl(3)])], vec![], vec![]])];
+		systems.push(one);
+		for copies in [2, 3] {
+			let t = term(ValueIndex::private(0), [max_shift, max_shift]);
+			let mut cs = empty_system(1, 2);
+			cs.bmul_constraints = vec![BmulConstraint(array::from_fn(|i| if i == 5 { vec![t; copies] } else { vec![] }))];
+			systems.push(cs);
+		}
+		// The last of 2^6 constraints reading the last of 2^5 private words through the largest
+		// shifts, in every operation's last column.
+		let mut high = empty_system(6, 5);
+		let t = term(ValueIndex::private(31), [max_shift, max_shift]);
+		high.zero_constraints[63] = ZeroConstraint([vec![t]]);
+		high.and_constraints = vec![AndConstraint::default(); 64];
+		high.and_constraints[63] = AndConstraint([vec![], vec![], vec![t]]);
+		high.imul_constraints = vec![ImulConstraint::default(); 64];
+		high.imul_constraints[63] = ImulConstraint([vec![], vec![], vec![], vec![t]]);
+		systems.push(high);
+		// Constants and inout values only.
+		let mut public = empty_system(2, 0);
+		public.n_private = 0;
+		public.constants = vec![Word::ZERO, Word::ONE, Word::ALL_ONE];
+		public.n_inout = 3;
+		public.zero_constraints[3] = ZeroConstraint([vec![
+			term(ValueIndex::constant(2), [Shift::srl(1), max_shift]),
+			term(ValueIndex::inout(2), [max_shift, Shift::srl(0)]),
+		]]);
+		systems.push(public);
+
+		for cs in &systems {
+			for inout in [InoutSegment::Public, InoutSegment::Hidden] {
+				let n = 1 + WiringInfo::new(cs, inout).hidden_segment().log_len();
+				for _ in 0..8 {
+					assert_all_agree(cs, inout, &random_scalars::<B128>(&mut rng, n));
+				}
+			}
+		}
+	}
+
+	/// An address wider than 64 bits (2^16 constraints over 2^26 words), with terms at the
+	/// highest constraint and word: grouped and chunked agree.
+	#[test]
+	fn grouped_and_chunked_agree_above_64_address_bits() {
+		let mut rng = StdRng::seed_from_u64(51);
+		let mut cs = empty_system(16, 26);
+		let last = ValueIndex::private((1 << 26) - 1);
+		cs.zero_constraints[(1 << 16) - 1] = ZeroConstraint([vec![
+			ShiftedValueIndex::new(last, [Shift::srl(63), Shift::srl(0)]),
+			ShiftedValueIndex::new(ValueIndex::private(0), [Shift::srl(0), Shift::srl(1)]),
+		]]);
+		cs.zero_constraints[0] = ZeroConstraint([vec![ShiftedValueIndex::new(last, [Shift::srl(5), Shift::srl(5)])]]);
+		let wiring = WiringInfo::new(&cs, InoutSegment::Public);
+		assert!(wiring.hidden_segment().log_len() >= 64);
+		assert!(wiring.hidden_segment().indices().iter().any(|&i| i >> 63 != 0));
+		for _ in 0..8 {
+			let vals = random_scalars::<B128>(&mut rng, 1 + wiring.hidden_segment().log_len());
+			assert_eq!(FieldFn::<B128>::call_native(&wiring, &vals), wiring.call_native_chunked(&vals));
+			assert_eq!(FieldFn::<B128>::call_native(&wiring, &vals), FieldFn::<B128>::call::<B128>(&wiring, &vals));
 		}
 	}
 

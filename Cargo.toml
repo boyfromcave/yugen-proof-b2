@@ -52,7 +52,7 @@ recursion = ["dep:binius-recursion"]
 # (`NodeMain::build_sequential`) and the mutation switches of `pbatch::Rules` / `Ask::current`.
 # Enabled for tests, examples and benches by the self dev-dependency below; never in a
 # production build.
-differential = ["recursion"]
+differential = ["recursion", "binius-verifier/wiring-reference"]
 test-switches = ["recursion"]
 # The category 1 build: the 256-bit challenge field (VENDOR.md change 16) and the category 1
 # parameter rows (src/params.rs). Without it the build is the pin's field and 96-bit rows.

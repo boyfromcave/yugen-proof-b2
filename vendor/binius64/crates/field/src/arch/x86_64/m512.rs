@@ -29,6 +29,7 @@ use crate::{
 pub struct M512(pub(super) __m512i);
 
 impl M512 {
+	#[inline]
 	pub const fn from_equal_u128s(val: u128) -> Self {
 		unsafe { transmute_copy(&AlignedData([val, val, val, val])) }
 	}
@@ -42,6 +43,7 @@ impl From<__m512i> for M512 {
 }
 
 impl From<[u128; 4]> for M512 {
+	#[inline]
 	fn from(value: [u128; 4]) -> Self {
 		Self(unsafe {
 			_mm512_set_epi64(
@@ -59,42 +61,49 @@ impl From<[u128; 4]> for M512 {
 }
 
 impl From<u128> for M512 {
+	#[inline]
 	fn from(value: u128) -> Self {
 		Self::from([value, 0, 0, 0])
 	}
 }
 
 impl From<u64> for M512 {
+	#[inline]
 	fn from(value: u64) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl From<u32> for M512 {
+	#[inline]
 	fn from(value: u32) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl From<u16> for M512 {
+	#[inline]
 	fn from(value: u16) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl From<u8> for M512 {
+	#[inline]
 	fn from(value: u8) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl<const N: usize> From<SmallU<N>> for M512 {
+	#[inline]
 	fn from(value: SmallU<N>) -> Self {
 		Self::from(value.val() as u128)
 	}
 }
 
 impl From<M512> for [u128; 4] {
+	#[inline]
 	fn from(value: M512) -> Self {
 		let result: [u128; 4] = unsafe { transmute_copy(&value.0) };
 
@@ -110,6 +119,7 @@ impl From<M512> for __m512i {
 }
 
 impl SerializeBytes for M512 {
+	#[inline]
 	fn serialize(&self, mut write_buf: impl BufMut) -> Result<(), SerializationError> {
 		assert_enough_space_for(&write_buf, std::mem::size_of::<Self>())?;
 
@@ -124,6 +134,7 @@ impl SerializeBytes for M512 {
 }
 
 impl DeserializeBytes for M512 {
+	#[inline]
 	fn deserialize(mut read_buf: impl Buf) -> Result<Self, SerializationError>
 	where
 		Self: Sized,
@@ -313,18 +324,21 @@ impl PartialEq for M512 {
 impl Eq for M512 {}
 
 impl PartialOrd for M512 {
+	#[inline]
 	fn partial_cmp(&self, other: &Self) -> Option<std::cmp::Ordering> {
 		Some(self.cmp(other))
 	}
 }
 
 impl Ord for M512 {
+	#[inline]
 	fn cmp(&self, other: &Self) -> std::cmp::Ordering {
 		<[u128; 4]>::from(*self).cmp(&<[u128; 4]>::from(*other))
 	}
 }
 
 impl Distribution<M512> for StandardUniform {
+	#[inline]
 	fn sample<R: Rng + ?Sized>(&self, rng: &mut R) -> M512 {
 		let val: [u128; 4] = rng.random();
 		val.into()
@@ -332,6 +346,7 @@ impl Distribution<M512> for StandardUniform {
 }
 
 impl std::fmt::Display for M512 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		let data: [u128; 4] = (*self).into();
 		write!(f, "{data:02X?}")
@@ -339,6 +354,7 @@ impl std::fmt::Display for M512 {
 }
 
 impl std::fmt::Debug for M512 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		write!(f, "M512({self})")
 	}
@@ -384,18 +400,21 @@ unsafe impl Send for M512 {}
 unsafe impl Sync for M512 {}
 
 impl<Scalar: BinaryField> From<__m512i> for PackedPrimitiveType<M512, Scalar> {
+	#[inline]
 	fn from(value: __m512i) -> Self {
 		Self::from(M512::from(value))
 	}
 }
 
 impl<Scalar: BinaryField> From<[u128; 4]> for PackedPrimitiveType<M512, Scalar> {
+	#[inline]
 	fn from(value: [u128; 4]) -> Self {
 		Self::from(M512::from(value))
 	}
 }
 
 impl<Scalar: BinaryField> From<PackedPrimitiveType<M512, Scalar>> for __m512i {
+	#[inline]
 	fn from(value: PackedPrimitiveType<M512, Scalar>) -> Self {
 		value.to_underlier().into()
 	}

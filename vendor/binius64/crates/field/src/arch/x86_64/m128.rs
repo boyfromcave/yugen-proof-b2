@@ -52,42 +52,49 @@ impl From<__m128i> for M128 {
 }
 
 impl From<u128> for M128 {
+	#[inline]
 	fn from(value: u128) -> Self {
 		Self(m128i_from_u128(value))
 	}
 }
 
 impl From<u64> for M128 {
+	#[inline]
 	fn from(value: u64) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl From<u32> for M128 {
+	#[inline]
 	fn from(value: u32) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl From<u16> for M128 {
+	#[inline]
 	fn from(value: u16) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl From<u8> for M128 {
+	#[inline]
 	fn from(value: u8) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl<const N: usize> From<SmallU<N>> for M128 {
+	#[inline]
 	fn from(value: SmallU<N>) -> Self {
 		Self::from(value.val() as u128)
 	}
 }
 
 impl From<M128> for u128 {
+	#[inline]
 	fn from(value: M128) -> Self {
 		const {
 			assert!(
@@ -112,6 +119,7 @@ impl From<M128> for __m128i {
 }
 
 impl SerializeBytes for M128 {
+	#[inline]
 	fn serialize(&self, mut write_buf: impl BufMut) -> Result<(), SerializationError> {
 		assert_enough_space_for(&write_buf, std::mem::size_of::<Self>())?;
 
@@ -123,6 +131,7 @@ impl SerializeBytes for M128 {
 }
 
 impl DeserializeBytes for M128 {
+	#[inline]
 	fn deserialize(mut read_buf: impl Buf) -> Result<Self, SerializationError>
 	where
 		Self: Sized,
@@ -199,6 +208,7 @@ impl BitXorAssign for M128 {
 impl Not for M128 {
 	type Output = Self;
 
+	#[inline]
 	fn not(self) -> Self::Output {
 		const ONES: M128 = M128::from_u128(u128::MAX);
 
@@ -267,6 +277,7 @@ impl Shl<usize> for M128 {
 }
 
 impl PartialEq for M128 {
+	#[inline]
 	fn eq(&self, other: &Self) -> bool {
 		unsafe {
 			let neq = _mm_xor_si128(self.0, other.0);
@@ -278,36 +289,42 @@ impl PartialEq for M128 {
 impl Eq for M128 {}
 
 impl PartialOrd for M128 {
+	#[inline]
 	fn partial_cmp(&self, other: &Self) -> Option<std::cmp::Ordering> {
 		Some(self.cmp(other))
 	}
 }
 
 impl Ord for M128 {
+	#[inline]
 	fn cmp(&self, other: &Self) -> std::cmp::Ordering {
 		u128::from(*self).cmp(&u128::from(*other))
 	}
 }
 
 impl std::hash::Hash for M128 {
+	#[inline]
 	fn hash<H: std::hash::Hasher>(&self, state: &mut H) {
 		u128::from(*self).hash(state);
 	}
 }
 
 impl std::fmt::LowerHex for M128 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		std::fmt::LowerHex::fmt(&u128::from(*self), f)
 	}
 }
 
 impl Distribution<M128> for StandardUniform {
+	#[inline]
 	fn sample<R: Rng + ?Sized>(&self, rng: &mut R) -> M128 {
 		M128(rng.random())
 	}
 }
 
 impl std::fmt::Display for M128 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		let data: u128 = (*self).into();
 		write!(f, "{data:02X?}")
@@ -315,6 +332,7 @@ impl std::fmt::Display for M128 {
 }
 
 impl std::fmt::Debug for M128 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		write!(f, "M128({self})")
 	}
@@ -348,18 +366,21 @@ unsafe impl Send for M128 {}
 unsafe impl Sync for M128 {}
 
 impl<Scalar: BinaryField> From<__m128i> for PackedPrimitiveType<M128, Scalar> {
+	#[inline]
 	fn from(value: __m128i) -> Self {
 		M128::from(value).into()
 	}
 }
 
 impl<Scalar: BinaryField> From<u128> for PackedPrimitiveType<M128, Scalar> {
+	#[inline]
 	fn from(value: u128) -> Self {
 		M128::from(value).into()
 	}
 }
 
 impl<Scalar: BinaryField> From<PackedPrimitiveType<M128, Scalar>> for __m128i {
+	#[inline]
 	fn from(value: PackedPrimitiveType<M128, Scalar>) -> Self {
 		value.to_underlier().into()
 	}

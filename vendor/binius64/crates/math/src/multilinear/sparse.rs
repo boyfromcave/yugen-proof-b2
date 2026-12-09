@@ -122,6 +122,207 @@ pub fn evaluate_sparse_b1_multilinear_native<F: Field>(bits: &SparseBitVector, p
 	F::reduce(wide)
 }
 
+/// A bit vector's set bits regrouped for [`evaluate_grouped_b1_multilinear_native`] (Yugen local
+/// change, VENDOR.md change 49).
+///
+/// Each index is read as three fields, low to high: `low` (`low_bits` wide), `mid` (`mid_bits`
+/// wide) and `high` (the rest). The set bits are stored sorted by `(high, low, mid)` and grouped
+/// twice: by `high`, and within it by `low`. Each field's distinct values are stored once, and a
+/// term refers to its `low` and `mid` values by their position among them.
+///
+/// The grouping depends only on the vector, so a holder builds it once and evaluates it at many
+/// points.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct GroupedSparseBitVector {
+	log_len: usize,
+	low_bits: usize,
+	mid_bits: usize,
+	/// The distinct `low` values, ascending.
+	low_values: Vec<u128>,
+	/// The distinct `mid` values, ascending.
+	mid_values: Vec<u128>,
+	/// The distinct `high` values, ascending: one per high group.
+	high_values: Vec<u128>,
+	/// Per high group, the end (exclusive) of its run of `(high, low)` groups.
+	high_ends: Vec<u32>,
+	/// Per `(high, low)` group, the position of its `low` value in `low_values`.
+	pair_low: Vec<u32>,
+	/// Per `(high, low)` group, the end (exclusive) of its run of terms.
+	pair_ends: Vec<u32>,
+	/// Per term, the position of its `mid` value in `mid_values`.
+	term_mid: Vec<u32>,
+}
+
+impl GroupedSparseBitVector {
+	/// Regroups `bits` with the field widths `low_bits` and `mid_bits`.
+	///
+	/// # Panics
+	///
+	/// Panics if `low_bits + mid_bits > bits.log_len()` or there are `2^32` or more set bits.
+	pub fn new(bits: &SparseBitVector, low_bits: usize, mid_bits: usize) -> Self {
+		let log_len = bits.log_len;
+		assert!(low_bits + mid_bits <= log_len, "the low and mid fields must fit the index");
+		assert!(bits.indices.len() < u32::MAX as usize, "too many set bits");
+		let split = |index: u128| {
+			let low = index & mask(low_bits);
+			let mid = (index >> low_bits) & mask(mid_bits);
+			let high = index >> (low_bits + mid_bits);
+			(high, low, mid)
+		};
+		let distinct = |mut values: Vec<u128>| {
+			values.sort_unstable();
+			values.dedup();
+			values
+		};
+		let low_values = distinct(bits.indices.iter().map(|&i| split(i).1).collect());
+		let mid_values = distinct(bits.indices.iter().map(|&i| split(i).2).collect());
+		let position = |values: &[u128], value: u128| {
+			values.binary_search(&value).expect("the value was collected") as u32
+		};
+
+		// Each index re-packed as `high | low | mid`, high bits first, so one sort of 128-bit keys
+		// orders the terms by `(high, low, mid)`.
+		let pack = |index: u128| {
+			let (high, low, mid) = split(index);
+			(high << (low_bits + mid_bits)) | (low << mid_bits) | mid
+		};
+		let unpack = |key: u128| {
+			let mid = key & mask(mid_bits);
+			let low = (key >> mid_bits) & mask(low_bits);
+			let high = key >> (low_bits + mid_bits);
+			(high, low, mid)
+		};
+		let mut keys = bits.indices.iter().map(|&i| pack(i)).collect::<Vec<_>>();
+		keys.sort_unstable();
+
+		let mut high_values = Vec::new();
+		let mut high_ends = Vec::new();
+		let mut pair_low = Vec::new();
+		let mut pair_ends = Vec::new();
+		let mut term_mid = Vec::with_capacity(keys.len());
+		let mut previous_low = 0;
+		for (n, &key) in keys.iter().enumerate() {
+			let (high, low, mid) = unpack(key);
+			let new_high = high_values.last() != Some(&high);
+			if new_high {
+				if !high_values.is_empty() {
+					high_ends.push(pair_low.len() as u32);
+				}
+				high_values.push(high);
+			}
+			if new_high || previous_low != low {
+				if !pair_low.is_empty() {
+					pair_ends.push(n as u32);
+				}
+				pair_low.push(position(&low_values, low));
+			}
+			previous_low = low;
+			term_mid.push(position(&mid_values, mid));
+		}
+		if !keys.is_empty() {
+			high_ends.push(pair_low.len() as u32);
+			pair_ends.push(keys.len() as u32);
+		}
+		Self {
+			log_len,
+			low_bits,
+			mid_bits,
+			low_values,
+			mid_values,
+			high_values,
+			high_ends,
+			pair_low,
+			pair_ends,
+			term_mid,
+		}
+	}
+
+	/// Returns the base-2 logarithm of the vector's length.
+	pub const fn log_len(&self) -> usize {
+		self.log_len
+	}
+
+	/// The number of set bits, `(high, low)` groups and high groups.
+	pub fn counts(&self) -> (usize, usize, usize) {
+		(self.term_mid.len(), self.pair_low.len(), self.high_values.len())
+	}
+}
+
+const fn mask(bits: usize) -> u128 {
+	if bits >= 128 { u128::MAX } else { (1u128 << bits) - 1 }
+}
+
+/// The equality indicator `eq(point, v)` at each of `values`, each of `point.len()` bits.
+///
+/// The coordinates are split into chunks as in [`evaluate_sparse_b1_multilinear`], so a value
+/// costs one product per chunk after the first.
+fn eq_at_values<F: Field>(values: &[u128], point: &[F]) -> Vec<F> {
+	let chunks = chunk_ranges(values.len(), point.len())
+		.into_iter()
+		.map(|range| {
+			let tensor = eq_ind_partial_eval_scalars(&point[range.clone()]);
+			(range, tensor)
+		})
+		.collect::<Vec<_>>();
+	values
+		.iter()
+		.map(|&value| {
+			chunks
+				.iter()
+				.map(|(range, tensor)| lookup(value, range, tensor))
+				.reduce(|acc, x| acc * x)
+				.expect("there is at least one chunk")
+		})
+		.collect()
+}
+
+/// Evaluates the multilinear extension of a regrouped bit vector natively in the field `F`.
+///
+/// Returns exactly [`evaluate_sparse_b1_multilinear_native`] of the vector it was built from:
+/// the equality indicator factors over the three fields,
+///
+/// ```text
+/// Σ_k eq(point, k) = Σ_high eq_h(high) · Σ_low eq_l(low) · Σ_mid eq_m(mid)
+/// ```
+///
+/// with the sums over the set bits of each group, and the order of a sum of field elements does
+/// not change its value. The innermost sum is additions only; there is one unreduced product per
+/// `(high, low)` group and one per high group, of the reduced group sum.
+///
+/// # Preconditions
+///
+/// * `point.len()` must equal `bits.log_len()`
+pub fn evaluate_grouped_b1_multilinear_native<F: Field>(
+	bits: &GroupedSparseBitVector,
+	point: &[F],
+) -> F {
+	assert_eq!(point.len(), bits.log_len, "point must have log_len coordinates");
+	let (low_point, rest) = point.split_at(bits.low_bits);
+	let (mid_point, high_point) = rest.split_at(bits.mid_bits);
+	let eq_low = eq_at_values(&bits.low_values, low_point);
+	let eq_mid = eq_at_values(&bits.mid_values, mid_point);
+	let eq_high = eq_at_values(&bits.high_values, high_point);
+
+	let mut total = <F as binius_field::WideMul>::Output::default();
+	let mut pair = 0usize;
+	let mut term = 0usize;
+	for (high, &high_end) in bits.high_ends.iter().enumerate() {
+		let mut high_sum = <F as binius_field::WideMul>::Output::default();
+		for pair_index in pair..high_end as usize {
+			let pair_end = bits.pair_ends[pair_index] as usize;
+			let mid_sum = bits.term_mid[term..pair_end]
+				.iter()
+				.map(|&mid| eq_mid[mid as usize])
+				.sum::<F>();
+			term = pair_end;
+			high_sum += F::wide_mul(eq_low[bits.pair_low[pair_index] as usize], mid_sum);
+		}
+		pair = high_end as usize;
+		total += F::wide_mul(eq_high[high], F::reduce(high_sum));
+	}
+	F::reduce(total)
+}
+
 /// Splits the point into chunks and expands each into its equality-indicator tensor.
 fn expand_chunks<E: FieldOps>(bits: &SparseBitVector, point: &[E]) -> Vec<(Range<usize>, Vec<E>)> {
 	assert_eq!(point.len(), bits.log_len, "point must have log_len coordinates");
@@ -291,6 +492,66 @@ mod tests {
 			.map(|&index| eq_ind(&point, &index_to_hypercube_point(log_len, index as usize)))
 			.sum::<B128>();
 		assert_eq!(evaluate_sparse_b1_multilinear(&bits, &point), naive);
+	}
+
+	/// The regrouped evaluation returns the chunked one's value bit for bit, for every split of
+	/// the index into three fields (empty fields included) and every density.
+	#[rstest]
+	#[case::empty(0, 8)]
+	#[case::zero_vars(1, 0)]
+	#[case::one_bit(1, 16)]
+	#[case::few_bits(8, 12)]
+	#[case::some_bits(64, 12)]
+	#[case::many_bits(1024, 12)]
+	#[case::dense(4096, 12)]
+	#[case::wide(500, 40)]
+	fn grouped_matches_chunked(#[case] n_set: usize, #[case] log_len: usize) {
+		let mut rng = StdRng::seed_from_u64(1);
+		for _ in 0..3 {
+			let bits = random_bits(&mut rng, n_set, log_len.min(63));
+			let point = random_scalars::<B128>(&mut rng, log_len.min(63));
+			let expected = evaluate_sparse_b1_multilinear_native(&bits, &point);
+			for low in 0..=bits.log_len() {
+				for mid in 0..=bits.log_len() - low {
+					let grouped = GroupedSparseBitVector::new(&bits, low, mid);
+					assert_eq!(grouped.counts().0, bits.indices().len());
+					assert_eq!(evaluate_grouped_b1_multilinear_native(&grouped, &point), expected);
+				}
+			}
+		}
+	}
+
+	/// Clustered indices (few distinct values per field, many shared groups), as a wiring matrix
+	/// has them, at a boolean point too.
+	#[test]
+	fn grouped_matches_chunked_on_clustered_bits() {
+		let mut rng = StdRng::seed_from_u64(2);
+		let log_len = 30;
+		let indices = iter::repeat_with(|| {
+			let low = rng.random_range(0..4u128) << 3;
+			let mid = rng.random_range(0..16u128);
+			let high = rng.random_range(0..64u128);
+			low | mid << 10 | high << 20
+		})
+		.take(5000)
+		.collect();
+		let bits = SparseBitVector::new(log_len, indices);
+		for point in [
+			random_scalars::<B128>(&mut rng, log_len),
+			index_to_hypercube_point::<B128>(log_len, bits.indices()[7] as usize),
+		] {
+			let expected = evaluate_sparse_b1_multilinear_native(&bits, &point);
+			for (low, mid) in [(10, 10), (0, 0), (20, 10), (5, 17), (0, 30)] {
+				let grouped = GroupedSparseBitVector::new(&bits, low, mid);
+				assert_eq!(evaluate_grouped_b1_multilinear_native(&grouped, &point), expected);
+			}
+		}
+	}
+
+	#[test]
+	#[should_panic(expected = "the low and mid fields must fit the index")]
+	fn grouped_rejects_fields_wider_than_the_index() {
+		GroupedSparseBitVector::new(&SparseBitVector::new(4, vec![1]), 3, 2);
 	}
 
 	#[test]

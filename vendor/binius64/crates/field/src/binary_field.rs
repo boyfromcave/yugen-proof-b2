@@ -59,6 +59,7 @@ macro_rules! binary_field {
 		// can take an ergonomic constructor type independent of the underlier (e.g.
 		// `Ghash128b::new` takes `u128` even though its underlier is `M128`).
 		impl $name {
+			#[inline]
 			pub const fn val(self) -> $typ {
 				self.0
 			}
@@ -70,12 +71,14 @@ macro_rules! binary_field {
 
 		// Serialization forwards to the underlier.
 		impl binius_utils::SerializeBytes for $name {
+			#[inline]
 			fn serialize(&self, write_buf: impl binius_utils::bytes::BufMut) -> Result<(), binius_utils::SerializationError> {
 				self.0.serialize(write_buf)
 			}
 		}
 
 		impl binius_utils::DeserializeBytes for $name {
+			#[inline]
 			fn deserialize(read_buf: impl binius_utils::bytes::Buf) -> Result<Self, binius_utils::SerializationError> {
 				Ok(Self(binius_utils::DeserializeBytes::deserialize(read_buf)?))
 			}
@@ -88,6 +91,7 @@ macro_rules! binary_field {
 		impl Neg for $name {
 			type Output = Self;
 
+			#[inline]
 			fn neg(self) -> Self::Output {
 				self
 			}
@@ -97,6 +101,7 @@ macro_rules! binary_field {
 			type Output = Self;
 
 			#[allow(clippy::suspicious_arithmetic_impl)]
+			#[inline]
 			fn add(self, rhs: Self) -> Self::Output {
 				$name(self.0 ^ rhs.0)
 			}
@@ -106,6 +111,7 @@ macro_rules! binary_field {
 			type Output = Self;
 
 			#[allow(clippy::suspicious_arithmetic_impl)]
+			#[inline]
 			fn add(self, rhs: &Self) -> Self::Output {
 				$name(self.0 ^ rhs.0)
 			}
@@ -115,6 +121,7 @@ macro_rules! binary_field {
 			type Output = Self;
 
 			#[allow(clippy::suspicious_arithmetic_impl)]
+			#[inline]
 			fn sub(self, rhs: Self) -> Self::Output {
 				$name(self.0 ^ rhs.0)
 			}
@@ -124,6 +131,7 @@ macro_rules! binary_field {
 			type Output = Self;
 
 			#[allow(clippy::suspicious_arithmetic_impl)]
+			#[inline]
 			fn sub(self, rhs: &Self) -> Self::Output {
 				$name(self.0 ^ rhs.0)
 			}
@@ -132,66 +140,77 @@ macro_rules! binary_field {
 		impl Mul<&Self> for $name {
 			type Output = Self;
 
+			#[inline]
 			fn mul(self, rhs: &Self) -> Self::Output {
 				self * *rhs
 			}
 		}
 
 		impl AddAssign<Self> for $name {
+			#[inline]
 			fn add_assign(&mut self, rhs: Self) {
 				*self = *self + rhs;
 			}
 		}
 
 		impl AddAssign<&Self> for $name {
+			#[inline]
 			fn add_assign(&mut self, rhs: &Self) {
 				*self = *self + *rhs;
 			}
 		}
 
 		impl SubAssign<Self> for $name {
+			#[inline]
 			fn sub_assign(&mut self, rhs: Self) {
 				*self = *self - rhs;
 			}
 		}
 
 		impl SubAssign<&Self> for $name {
+			#[inline]
 			fn sub_assign(&mut self, rhs: &Self) {
 				*self = *self - *rhs;
 			}
 		}
 
 		impl MulAssign<Self> for $name {
+			#[inline]
 			fn mul_assign(&mut self, rhs: Self) {
 				*self = *self * rhs;
 			}
 		}
 
 		impl MulAssign<&Self> for $name {
+			#[inline]
 			fn mul_assign(&mut self, rhs: &Self) {
 				*self = *self * rhs;
 			}
 		}
 
 		impl Sum<Self> for $name {
+			#[inline]
 			fn sum<I: Iterator<Item=Self>>(iter: I) -> Self {
 				iter.fold(Self::ZERO, |acc, x| acc + x)
 			}
 		}
 
 		impl<'a> Sum<&'a Self> for $name {
+			#[inline]
 			fn sum<I: Iterator<Item=&'a Self>>(iter: I) -> Self {
 				iter.fold(Self::ZERO, |acc, x| acc + x)
 			}
 		}
 
 		impl Product<Self> for $name {
+			#[inline]
 			fn product<I: Iterator<Item=Self>>(iter: I) -> Self {
 				iter.fold(Self::ONE, |acc, x| acc * x)
 			}
 		}
 
 		impl<'a> Product<&'a Self> for $name {
+			#[inline]
 			fn product<I: Iterator<Item=&'a Self>>(iter: I) -> Self {
 				iter.fold(Self::ONE, |acc, x| acc * x)
 			}
@@ -205,6 +224,7 @@ macro_rules! binary_field {
 			const ORDER_EXPONENT: usize = <$typ as $crate::underlier::Underlier>::BITS;
 			const MULTIPLICATIVE_GENERATOR: $name = $name($gen);
 
+			#[inline]
 			fn double(&self) -> Self {
 				Self::ZERO
 			}
@@ -271,10 +291,12 @@ macro_rules! binary_field {
 		}
 
 		impl $crate::PackedField for $name {
+			#[inline]
 			fn interleave(self, _other: Self, _log_block_len: usize) -> (Self, Self) {
 				panic!("cannot interleave when WIDTH = 1");
 			}
 
+			#[inline]
 			fn unzip(self, _other: Self, _log_block_len: usize) -> (Self, Self) {
 				panic!("cannot transpose when WIDTH = 1");
 			}
@@ -291,18 +313,21 @@ macro_rules! binary_field {
 		}
 
 		impl ::rand::distr::Distribution<$name> for ::rand::distr::StandardUniform {
+			#[inline]
 			fn sample<R: ::rand::Rng + ?Sized>(&self, rng: &mut R) -> $name {
 				$name(::rand::distr::StandardUniform.sample(rng))
 			}
 		}
 
 		impl Display for $name {
+			#[inline]
 			fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
 				write!(f, "0x{repr:0>width$x}", repr=self.val(), width=Self::N_BITS.max(4) / 4)
 			}
 		}
 
 		impl Debug for $name {
+			#[inline]
 			fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
 				let structure_name = std::any::type_name::<$name>().split("::").last().expect("exist");
 
@@ -315,12 +340,14 @@ macro_rules! binary_field {
 		}
 
 		impl From<$typ> for $name {
+			#[inline]
 			fn from(val: $typ) -> Self {
 				return Self(val)
 			}
 		}
 
 		impl From<$name> for $typ {
+			#[inline]
 			fn from(val: $name) -> Self {
 				return val.0
 			}
@@ -576,6 +603,7 @@ pub(crate) use impl_field_extension;
 binary_field!(pub BinaryField1b(U1), U1::new(0x1), U1::new(0x1));
 
 impl BinaryField1b {
+	#[inline]
 	pub const fn new(value: U1) -> Self {
 		Self(value)
 	}
@@ -613,6 +641,7 @@ pub(crate) mod tests {
 	};
 
 	#[test]
+	#[inline]
 	fn test_gf2_add() {
 		assert_eq!(BinaryField1b::from(0) + BinaryField1b::from(0), BinaryField1b::from(0));
 		assert_eq!(BinaryField1b::from(0) + BinaryField1b::from(1), BinaryField1b::from(1));
@@ -621,6 +650,7 @@ pub(crate) mod tests {
 	}
 
 	#[test]
+	#[inline]
 	fn test_gf2_sub() {
 		assert_eq!(BinaryField1b::from(0) - BinaryField1b::from(0), BinaryField1b::from(0));
 		assert_eq!(BinaryField1b::from(0) - BinaryField1b::from(1), BinaryField1b::from(1));
@@ -629,6 +659,7 @@ pub(crate) mod tests {
 	}
 
 	#[test]
+	#[inline]
 	fn test_gf2_mul() {
 		assert_eq!(BinaryField1b::from(0) * BinaryField1b::from(0), BinaryField1b::from(0));
 		assert_eq!(BinaryField1b::from(0) * BinaryField1b::from(1), BinaryField1b::from(0));
@@ -636,6 +667,7 @@ pub(crate) mod tests {
 		assert_eq!(BinaryField1b::from(1) * BinaryField1b::from(1), BinaryField1b::from(1));
 	}
 
+	#[inline]
 	pub(crate) fn is_binary_field_valid_generator<F: BinaryField>() -> bool {
 		// Binary fields should contain a multiplicative subgroup of size 2^n - 1
 		let mut order = if F::N_BITS == 128 {
@@ -698,6 +730,7 @@ pub(crate) mod tests {
 	}
 
 	#[test]
+	#[inline]
 	fn test_multiplicative_generators() {
 		assert!(is_binary_field_valid_generator::<BinaryField1b>());
 		assert!(is_binary_field_valid_generator::<Rijndael8b>());
@@ -706,6 +739,7 @@ pub(crate) mod tests {
 
 	/// The absolute trace $\operatorname{Tr}(x) = \sum_{i=0}^{n-1} x^{2^i}$, computed by repeated
 	/// squaring rather than by any property of the field's representation.
+	#[inline]
 	fn trace<F: BinaryField>(x: F) -> F {
 		let mut acc = F::ZERO;
 		let mut square = x;
@@ -721,7 +755,9 @@ pub(crate) mod tests {
 	/// A wrong constant would not fail loudly on its own: the Gao-Mateer basis it seeds asserts
 	/// $\beta_0 = 1$, so it would surface as a panic deep inside NTT setup rather than here.
 	#[test]
+	#[inline]
 	fn test_trace_one_elements() {
+		#[inline]
 		fn check<F: BinaryField>() {
 			assert_eq!(trace(F::TRACE_ONE_ELEMENT), F::ONE);
 		}
@@ -735,6 +771,7 @@ pub(crate) mod tests {
 	/// the helper above, so a `trace` that silently computed something else could not make the
 	/// previous test pass.
 	#[test]
+	#[inline]
 	fn test_trace_lands_in_the_prime_subfield() {
 		for value in 0..=u8::MAX {
 			let t = trace(Rijndael8b::new(value));
@@ -743,6 +780,7 @@ pub(crate) mod tests {
 	}
 
 	#[test]
+	#[inline]
 	fn test_field_degrees() {
 		assert_eq!(BinaryField1b::N_BITS, 1);
 		assert_eq!(Rijndael8b::N_BITS, 8);
@@ -750,6 +788,7 @@ pub(crate) mod tests {
 	}
 
 	#[test]
+	#[inline]
 	fn test_field_formatting() {
 		assert_eq!(format!("{}", BinaryField1b::from(1)), "0x1");
 		assert_eq!(format!("{}", Rijndael8b::from(3)), "0x03");
@@ -757,6 +796,7 @@ pub(crate) mod tests {
 	}
 
 	#[test]
+	#[inline]
 	fn test_inverse_on_zero() {
 		assert!(BinaryField1b::ZERO.invert_or_zero().is_zero());
 		assert!(Rijndael8b::ZERO.invert_or_zero().is_zero());
@@ -765,6 +805,7 @@ pub(crate) mod tests {
 
 	proptest! {
 		#[test]
+		#[inline]
 		fn test_inverse_8b(val in 1u8..) {
 			let x = Rijndael8b::new(val);
 			// Safety: `val` is in `1..`, so `x` is non-zero.
@@ -773,6 +814,7 @@ pub(crate) mod tests {
 		}
 
 		#[test]
+		#[inline]
 		fn test_inverse_128b(val in 1u128..) {
 			let x = Ghash128b::from(val);
 			// Safety: `val` is in `1..`, so `x` is non-zero.
@@ -784,6 +826,7 @@ pub(crate) mod tests {
 	/// Checks the `TryFrom` conversion narrowing an extension field element to its subfield:
 	/// elements embedded from the subfield must round-trip, and elements with a nonzero
 	/// coefficient outside the subfield must be rejected.
+	#[inline]
 	fn assert_subfield_extraction<FSub: Field, F: ExtensionField<FSub>>() {
 		assert_eq!(TryInto::<FSub>::try_into(F::from(FSub::ZERO)).ok(), Some(FSub::ZERO));
 
@@ -805,6 +848,7 @@ pub(crate) mod tests {
 	}
 
 	#[test]
+	#[inline]
 	fn test_subfield_extraction() {
 		assert_subfield_extraction::<BinaryField1b, Ghash128b>();
 		assert_subfield_extraction::<BinaryField1b, Rijndael8b>();
@@ -813,6 +857,7 @@ pub(crate) mod tests {
 	}
 
 	#[test]
+	#[inline]
 	fn test_serialization() {
 		let mut buffer = BytesMut::new();
 		let b1 = BinaryField1b::from(0x1);

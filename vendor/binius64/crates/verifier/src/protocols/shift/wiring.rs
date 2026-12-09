@@ -7,10 +7,13 @@ use binius_math::{
 	multilinear::{
 		eq::eq_ind_zero,
 		sparse::{
-			SparseBitVector, evaluate_sparse_b1_multilinear, evaluate_sparse_b1_multilinear_native,
+			GroupedSparseBitVector, SparseBitVector, evaluate_grouped_b1_multilinear_native,
+			evaluate_sparse_b1_multilinear,
 		},
 	},
 };
+use std::sync::OnceLock;
+
 use getset::{CopyGetters, Getters};
 
 use super::LOG_SHIFT_COUNT;
@@ -71,6 +74,11 @@ pub struct WiringInfo {
 	/// The constraint-index variables: the length of `r_x`.
 	#[getset(get_copy = "pub")]
 	log_constraint_point: usize,
+	/// The two segments regrouped by constraint, then operand and shift, then word, for
+	/// [`FieldFn::call_native`] (Yugen local change, VENDOR.md change 49). Built on the first
+	/// native evaluation: it depends only on the matrix, and a holder that never evaluates
+	/// natively never pays for it.
+	grouped: OnceLock<[GroupedSparseBitVector; 2]>,
 }
 
 impl WiringInfo {
@@ -141,6 +149,7 @@ impl WiringInfo {
 			log_public_words,
 			log_segment_words,
 			log_constraint_point,
+			grouped: OnceLock::new(),
 		}
 	}
 
@@ -158,11 +167,23 @@ impl WiringInfo {
 			log_public_words,
 			log_segment_words,
 			log_constraint_point,
+			grouped: OnceLock::new(),
 		}
 	}
 
+	/// The segments regrouped for the native evaluation: the low field is an operand term's
+	/// column and shifts, the middle its word, the high its constraint.
+	fn grouped(&self) -> &[GroupedSparseBitVector; 2] {
+		self.grouped.get_or_init(|| {
+			[
+				GroupedSparseBitVector::new(&self.public_segment, LOG_TERM_BITS, self.log_public_words),
+				GroupedSparseBitVector::new(&self.hidden_segment, LOG_TERM_BITS, self.log_segment_words),
+			]
+		})
+	}
+
 	/// Joins the two segments' evaluations at `r_segment`, each vector read by `eval`.
-	fn eval<E: FieldOps>(&self, vals: &[E], eval: impl Fn(&SparseBitVector, &[E]) -> E) -> E {
+	fn eval<E: FieldOps>(&self, vals: &[E], eval: impl Fn(usize, &[E]) -> E) -> E {
 		let (r_segment, point_hid) = vals.split_first().expect("the input leads with r_segment");
 		assert_eq!(point_hid.len(), self.hidden_segment.log_len());
 
@@ -170,19 +191,21 @@ impl WiringInfo {
 		let r_y_end = LOG_TERM_BITS + self.log_segment_words;
 		let point_pub = [&point_hid[..public_end], &point_hid[r_y_end..]].concat();
 		let public_eval =
-			eq_ind_zero(&point_hid[public_end..r_y_end]) * eval(&self.public_segment, &point_pub);
-		let hidden_eval = eval(&self.hidden_segment, point_hid);
+			eq_ind_zero(&point_hid[public_end..r_y_end]) * eval(0, &point_pub);
+		let hidden_eval = eval(1, point_hid);
 		extrapolate_line(public_eval, hidden_eval, r_segment.clone())
 	}
 }
 
 impl<F: BinaryField> FieldFn<F> for WiringInfo {
 	fn call<E: FieldOps<Scalar = F> + From<F>>(&self, vals: &[E]) -> E {
-		self.eval(vals, evaluate_sparse_b1_multilinear)
+		let segments = [&self.public_segment, &self.hidden_segment];
+		self.eval(vals, |segment, point| evaluate_sparse_b1_multilinear(segments[segment], point))
 	}
 
 	fn call_native(&self, vals: &[F]) -> F {
-		self.eval(vals, evaluate_sparse_b1_multilinear_native)
+		let grouped = self.grouped();
+		self.eval(vals, |segment, point| evaluate_grouped_b1_multilinear_native(&grouped[segment], point))
 	}
 }
 

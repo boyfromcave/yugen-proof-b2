@@ -29,26 +29,31 @@ use crate::{
 pub struct M128(uint64x2_t);
 
 impl M128 {
+	#[inline]
 	pub const fn from_le_bytes(bytes: [u8; 16]) -> Self {
 		Self(unsafe { std::mem::transmute::<u128, uint64x2_t>(u128::from_le_bytes(bytes)) })
 	}
 
+	#[inline]
 	pub const fn from_be_bytes(bytes: [u8; 16]) -> Self {
 		Self(unsafe { std::mem::transmute::<u128, uint64x2_t>(u128::from_be_bytes(bytes)) })
 	}
 
+	#[inline]
 	pub const fn from_u128(value: u128) -> Self {
 		Self(unsafe { std::mem::transmute::<u128, uint64x2_t>(value) })
 	}
 }
 
 impl Default for M128 {
+	#[inline]
 	fn default() -> Self {
 		Self(unsafe { vdupq_n_u64(0) })
 	}
 }
 
 impl PartialEq for M128 {
+	#[inline]
 	fn eq(&self, other: &Self) -> bool {
 		unsafe {
 			let cmp = vceqq_u64(self.0, other.0);
@@ -60,24 +65,28 @@ impl PartialEq for M128 {
 impl Eq for M128 {}
 
 impl PartialOrd for M128 {
+	#[inline]
 	fn partial_cmp(&self, other: &Self) -> Option<std::cmp::Ordering> {
 		Some(self.cmp(other))
 	}
 }
 
 impl Ord for M128 {
+	#[inline]
 	fn cmp(&self, other: &Self) -> std::cmp::Ordering {
 		u128::from(*self).cmp(&u128::from(*other))
 	}
 }
 
 impl std::hash::Hash for M128 {
+	#[inline]
 	fn hash<H: std::hash::Hasher>(&self, state: &mut H) {
 		u128::from(*self).hash(state);
 	}
 }
 
 impl std::fmt::LowerHex for M128 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		std::fmt::LowerHex::fmt(&u128::from(*self), f)
 	}
@@ -87,115 +96,137 @@ unsafe impl Zeroable for M128 {}
 unsafe impl Pod for M128 {}
 
 impl From<M128> for u128 {
+	#[inline]
 	fn from(value: M128) -> Self {
 		unsafe { vreinterpretq_p128_u64(value.0) }
 	}
 }
 impl From<M128> for uint8x16_t {
+	#[inline]
 	fn from(value: M128) -> Self {
 		unsafe { vreinterpretq_u8_u64(value.0) }
 	}
 }
 impl From<M128> for uint16x8_t {
+	#[inline]
 	fn from(value: M128) -> Self {
 		unsafe { vreinterpretq_u16_u64(value.0) }
 	}
 }
 impl From<M128> for uint32x4_t {
+	#[inline]
 	fn from(value: M128) -> Self {
 		unsafe { vreinterpretq_u32_u64(value.0) }
 	}
 }
 impl From<M128> for uint64x2_t {
+	#[inline]
 	fn from(value: M128) -> Self {
 		value.0
 	}
 }
 impl From<M128> for poly8x16_t {
+	#[inline]
 	fn from(value: M128) -> Self {
 		unsafe { vreinterpretq_p8_u64(value.0) }
 	}
 }
 impl From<M128> for poly16x8_t {
+	#[inline]
 	fn from(value: M128) -> Self {
 		unsafe { vreinterpretq_p16_u64(value.0) }
 	}
 }
 impl From<M128> for poly64x2_t {
+	#[inline]
 	fn from(value: M128) -> Self {
 		unsafe { vreinterpretq_p64_u64(value.0) }
 	}
 }
 
 impl From<u128> for M128 {
+	#[inline]
 	fn from(value: u128) -> Self {
 		Self(unsafe { vreinterpretq_u64_p128(value) })
 	}
 }
 impl From<u64> for M128 {
+	#[inline]
 	fn from(value: u64) -> Self {
 		Self::from(value as u128)
 	}
 }
 impl From<u32> for M128 {
+	#[inline]
 	fn from(value: u32) -> Self {
 		Self::from(value as u128)
 	}
 }
 impl From<u16> for M128 {
+	#[inline]
 	fn from(value: u16) -> Self {
 		Self::from(value as u128)
 	}
 }
 impl From<u8> for M128 {
+	#[inline]
 	fn from(value: u8) -> Self {
 		Self::from(value as u128)
 	}
 }
 
 impl<const N: usize> From<SmallU<N>> for M128 {
+	#[inline]
 	fn from(value: SmallU<N>) -> Self {
 		Self::from(value.val() as u128)
 	}
 }
 
 impl From<uint8x16_t> for M128 {
+	#[inline]
 	fn from(value: uint8x16_t) -> Self {
 		Self(unsafe { vreinterpretq_u64_u8(value) })
 	}
 }
 impl From<uint16x8_t> for M128 {
+	#[inline]
 	fn from(value: uint16x8_t) -> Self {
 		Self(unsafe { vreinterpretq_u64_u16(value) })
 	}
 }
 impl From<uint32x4_t> for M128 {
+	#[inline]
 	fn from(value: uint32x4_t) -> Self {
 		Self(unsafe { vreinterpretq_u64_u32(value) })
 	}
 }
 impl From<uint64x2_t> for M128 {
+	#[inline]
 	fn from(value: uint64x2_t) -> Self {
 		Self(value)
 	}
 }
 impl From<poly8x16_t> for M128 {
+	#[inline]
 	fn from(value: poly8x16_t) -> Self {
 		Self(unsafe { vreinterpretq_u64_p8(value) })
 	}
 }
 impl From<poly16x8_t> for M128 {
+	#[inline]
 	fn from(value: poly16x8_t) -> Self {
 		Self(unsafe { vreinterpretq_u64_p16(value) })
 	}
 }
 impl From<poly64x2_t> for M128 {
+	#[inline]
 	fn from(value: poly64x2_t) -> Self {
 		Self(unsafe { vreinterpretq_u64_p64(value) })
 	}
 }
 
 impl SerializeBytes for M128 {
+	#[inline]
 	fn serialize(&self, mut write_buf: impl BufMut) -> Result<(), SerializationError> {
 		assert_enough_space_for(&write_buf, std::mem::size_of::<Self>())?;
 
@@ -206,6 +237,7 @@ impl SerializeBytes for M128 {
 }
 
 impl DeserializeBytes for M128 {
+	#[inline]
 	fn deserialize(mut read_buf: impl Buf) -> Result<Self, SerializationError>
 	where
 		Self: Sized,
@@ -253,6 +285,7 @@ impl BitAnd for M128 {
 }
 
 impl BitAndAssign for M128 {
+	#[inline]
 	fn bitand_assign(&mut self, rhs: Self) {
 		*self = *self & rhs;
 	}
@@ -268,6 +301,7 @@ impl BitOr for M128 {
 }
 
 impl BitOrAssign for M128 {
+	#[inline]
 	fn bitor_assign(&mut self, rhs: Self) {
 		*self = *self | rhs;
 	}
@@ -283,6 +317,7 @@ impl BitXor for M128 {
 }
 
 impl BitXorAssign for M128 {
+	#[inline]
 	fn bitxor_assign(&mut self, rhs: Self) {
 		*self = *self ^ rhs;
 	}
@@ -307,12 +342,14 @@ impl Shl<usize> for M128 {
 }
 
 impl Distribution<M128> for StandardUniform {
+	#[inline]
 	fn sample<R: Rng + ?Sized>(&self, rng: &mut R) -> M128 {
 		M128::from(rng.random::<u128>())
 	}
 }
 
 impl std::fmt::Display for M128 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		let data: u128 = (*self).into();
 		write!(f, "{data:02X?}")
@@ -320,6 +357,7 @@ impl std::fmt::Display for M128 {
 }
 
 impl std::fmt::Debug for M128 {
+	#[inline]
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		write!(f, "M128({self})")
 	}
@@ -413,12 +451,14 @@ impl Underlier for M128 {
 }
 
 impl<Scalar: BinaryField> From<u128> for PackedPrimitiveType<M128, Scalar> {
+	#[inline]
 	fn from(value: u128) -> Self {
 		Self::from(M128::from(value))
 	}
 }
 
 impl<Scalar: BinaryField> From<PackedPrimitiveType<M128, Scalar>> for u128 {
+	#[inline]
 	fn from(value: PackedPrimitiveType<M128, Scalar>) -> Self {
 		value.to_underlier().into()
 	}

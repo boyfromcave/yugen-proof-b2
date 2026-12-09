@@ -42,7 +42,37 @@ fn fail(msg: &str) -> ! {
 	std::process::exit(2)
 }
 
+/// The CPU features a build with ycash6's helper flags (`contrib/yugen-leafverify/.cargo/config.toml`)
+/// is compiled for: on x86-64 PCLMULQDQ and SSE4.1, on aarch64 Linux AES and PMULL. Only checked when
+/// the build enabled them; read from the CPU, not with `is_x86_feature_detected!` (which answers
+/// from the build's own flags). A CPU without them would stop on an illegal instruction mid-check.
+fn missing_cpu_features() -> Option<&'static str> {
+	#[cfg(all(target_arch = "x86_64", target_feature = "pclmulqdq"))]
+	{
+		// CPUID leaf 1, ECX: bit 1 PCLMULQDQ, bit 19 SSE4.1.
+		let ecx = std::arch::x86_64::__cpuid(1).ecx;
+		if ecx & (1 << 1) == 0 || ecx & (1 << 19) == 0 {
+			return Some("x86-64 with PCLMULQDQ and SSE4.1");
+		}
+	}
+	#[cfg(all(target_arch = "aarch64", target_os = "linux", target_feature = "aes"))]
+	{
+		unsafe extern "C" {
+			fn getauxval(kind: std::os::raw::c_ulong) -> std::os::raw::c_ulong;
+		}
+		const AT_HWCAP: std::os::raw::c_ulong = 16;
+		let hwcap = unsafe { getauxval(AT_HWCAP) };
+		if hwcap & (1 << 3) == 0 || hwcap & (1 << 4) == 0 {
+			return Some("aarch64 with AES and PMULL");
+		}
+	}
+	None
+}
+
 fn main() {
+	if let Some(need) = missing_cpu_features() {
+		fail(&format!("this build needs {need}; this CPU lacks it"));
+	}
 	let a: Vec<String> = std::env::args().collect();
 	if a.len() < 5 {
 		fail("usage: b2verify node|root <plan dir> <rate> <auth mode> <kind> <inout> <proof> [<digest>] | b2verify batch <plan dir> <rate> <auth mode> <job file>");

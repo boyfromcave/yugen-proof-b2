@@ -19,7 +19,7 @@ fn main() {
 	let mut rng = StdRng::seed_from_u64(1);
 	let segs = [(w.public_segment(), w.log_public_words()), (w.hidden_segment(), w.log_segment_words())];
 	let t = Instant::now();
-	let grouped = segs.map(|(s, lw)| GroupedSparseBitVector::new(s, 4 + 2 * 9, lw) // wiring.rs LOG_TERM_BITS);
+	let grouped = segs.map(|(s, lw)| GroupedSparseBitVector::new(s, 4 + 2 * 9, lw));
 	println!("grouping, once per worker: {:.3} s", t.elapsed().as_secs_f64());
 	for ((s, _), g) in segs.iter().zip(&grouped) {
 		let (terms, pairs, highs) = g.counts();

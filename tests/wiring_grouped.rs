@@ -47,3 +47,24 @@ fn the_grouped_wiring_evaluation_is_the_chunked_one_on_the_wallet_leaf() {
 	check_segment(w.public_segment(), w.log_public_words(), &mut rng);
 	check_segment(w.hidden_segment(), w.log_segment_words(), &mut rng);
 }
+
+/// End to end through `WiringInfo`: the native call the verifier makes (`call_native`, grouped,
+/// built behind its `OnceLock`) against the pin's chunked path and the symbolic `call`, on the
+/// wallet leaf's matrix. `WIRING_LEAF_POINTS` sets the number of random points (default 20).
+#[test]
+fn the_wallet_leaf_wiring_call_native_is_the_chunked_one() {
+	use binius_field::util::FieldFn;
+	let st = statement04::build(None);
+	let leaf = ZkLeaf::setup(WALLET_MODE0, st.circuit.constraint_system(), 3);
+	let w = leaf.verifier.inner_iop_verifier().wiring();
+	let n: usize = std::env::var("WIRING_LEAF_POINTS").ok().and_then(|s| s.parse().ok()).unwrap_or(20);
+	let mut rng = StdRng::seed_from_u64(52);
+	for i in 0..n {
+		let vals = random_point(&mut rng, 1 + w.hidden_segment().log_len());
+		let grouped = FieldFn::<F>::call_native(w, &vals);
+		assert_eq!(grouped, w.call_native_chunked(&vals));
+		if i < 2 {
+			assert_eq!(grouped, FieldFn::<F>::call::<F>(w, &vals));
+		}
+	}
+}

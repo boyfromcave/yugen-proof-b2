@@ -548,6 +548,26 @@ mod tests {
 		}
 	}
 
+	/// Indices above 63 bits, up to the widest the type allows (127), with every field empty in
+	/// turn and splits on both sides of bit 64.
+	#[test]
+	fn grouped_matches_chunked_above_63_bits() {
+		let mut rng = StdRng::seed_from_u64(3);
+		for log_len in [64, 65, 100, 127] {
+			let indices = iter::repeat_with(|| rng.random::<u128>() & ((1u128 << log_len) - 1))
+				.take(300)
+				.chain([(1u128 << log_len) - 1, 1u128 << (log_len - 1), 0])
+				.collect();
+			let bits = SparseBitVector::new(log_len, indices);
+			let point = random_scalars::<B128>(&mut rng, log_len);
+			let expected = evaluate_sparse_b1_multilinear_native(&bits, &point);
+			for (low, mid) in [(0, 0), (22, 26), (0, log_len), (log_len, 0), (log_len - 40, 40), (63, 1), (1, 63)] {
+				let grouped = GroupedSparseBitVector::new(&bits, low, mid);
+				assert_eq!(evaluate_grouped_b1_multilinear_native(&grouped, &point), expected, "{log_len} {low} {mid}");
+			}
+		}
+	}
+
 	#[test]
 	#[should_panic(expected = "the low and mid fields must fit the index")]
 	fn grouped_rejects_fields_wider_than_the_index() {

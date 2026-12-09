@@ -45,7 +45,7 @@ The features fix the field and the parameter row; a verifier built without them 
   `REJECT <label>: <reason>`, the same line the one-shot call prints (the label ends with the
   proof path, so a caller can match an answer to its job). A malformed job line answers
   `REJECT job: <reason>`; a panic while checking answers `REJECT <label>: panic` and the process
-  keeps serving (the verifier is read-only). EOF on stdin ends it with exit 0; a plan or build
+  then exits 3 (the caller starts a new one). EOF on stdin ends it with exit 0; a plan or build
   error exits 2 before `READY`. One job at a time: run N processes for N workers. Each process
   holds the root verifier's footprint (below) for its whole life.
 
@@ -62,8 +62,7 @@ chain, `bench/results/b2verify-20261124.txt`):
 | `node` (one kind loaded) | 5.25 GB | 6.6 GB |
 | `root` (all four shapes, `W*`, leaf families) | 9.57 GB | 9.4 GB |
 | `batch` with a root job (21 proofs, shapes held once) | 9.57 GB | 9.4 GB |
-
-| `serve` (root verifier held, node and root jobs) | 8.9 GB peak (heavy-slot) | |
+| `serve` (root verifier held, node and root jobs; physical footprint sampled once a second) | 8.9-9.0 GB | |
 
 `batch` with no root job loads one `NodeVerifier` per kind used (each about the `node` figure). A
 batch with any root job loads the root verifier, which serves every kind at the root's footprint.

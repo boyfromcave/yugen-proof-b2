@@ -115,8 +115,8 @@ fn answer(j: &Job, check: impl FnOnce(&Job, &[binius_core::word::Word], &[u8]) -
 /// footprint: 9.57 GB, "Footprint" in docs/b2verify.md), prints `READY`, then reads one job a line
 /// on stdin (the `batch` job form, `node|root <kind> <inout> <proof> [<digest hex>]`) and answers
 /// each with exactly one flushed stdout line: `ACCEPT <label>` or `REJECT <label>: <reason>`, as the
-/// one-shot calls print. A malformed job line and a panic while checking are `REJECT` lines (the
-/// process keeps serving: the verifier is read-only). EOF on stdin ends it with exit 0. A plan or
+/// one-shot calls print. A malformed job line is a `REJECT` line; a panic while checking answers
+/// `REJECT <label>: panic` and then exits 3 (its state is not relied on after a panic). EOF on stdin ends it with exit 0. A plan or
 /// build error exits 2 before `READY`. One job at a time: run N processes for N workers.
 fn serve(dir: &str, rate: usize, mode: u8) {
 	use std::io::{BufRead, Write};
@@ -140,8 +140,14 @@ fn serve(dir: &str, rate: usize, mode: u8) {
 			}))
 			.unwrap_or_else(|_| format!("REJECT {}: panic", label(&j))),
 		};
+		let panicked = reply.ends_with(": panic");
 		if writeln!(out, "{reply}").and_then(|_| out.flush()).is_err() {
 			break;
+		}
+		// The verifier's state after a panic is not relied on: answer, then exit (the caller
+		// starts a new process).
+		if panicked {
+			std::process::exit(3);
 		}
 	}
 }
